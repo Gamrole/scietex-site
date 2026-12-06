@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scietex Learn prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday learning for 11 to 18 year olds: bright, clear, never childish
+   IDEA a student's highlighted notebook and desk: highlighter yellow, graph paper, four objects for four subjects
+   PICTURE the desk strip: graph card, flask, book stack and globe, each a door into its subject
+   COLOUR white ground, highlighter yellow fields, ink black; subject colours blue, orange, pink, violet
+   TYPE Lexend (a typeface designed for reading fluency) for display and text
+   LAYOUT title and grade picker over the full-width desk; phones stack title, desk, picker */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121319);--ink:light-dark(#15161d,#eef0f6);--mute:light-dark(#585c6b,#a7acba);--line:light-dark(#e2e4eb,#2b2d38);--card:light-dark(#f5f6f9,#1b1d26);--hi:light-dark(#ffd23f,#3a3110);--hiink:light-dark(#15161d,#ffe27a);--desk:light-dark(#f2c21b,#2a230b);--m:light-dark(#2f54eb,#8aa2ff);--s:light-dark(#d9480f,#ff9a62);--e:light-dark(#c2255c,#f783ac);--h:light-dark(#6741d9,#a891ff);--ok:light-dark(#2b8a3e,#69db7c);--bad:light-dark(#c92a2a,#ff8787)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Lexend,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--m);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+h1,h2,h3{line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,52px);font-weight:800}
+h2{font-size:clamp(24px,3vw,32px);font-weight:700}
+h3{font-size:19px;font-weight:700}
+p{margin:0 0 12px}
+.mute{color:var(--mute)}
+.small{font-size:14px}
+/* header */
+.top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:14px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:20px;text-decoration:none;letter-spacing:-.02em}
+.logo b{background:linear-gradient(transparent 55%,var(--hi) 55%);padding:0 2px}
+.nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav a{text-decoration:none;padding:8px 10px;border-radius:8px;font-weight:500;font-size:15px}
+.nav a:hover,.nav a.on{background:var(--card)}
+.nav a.on{box-shadow:inset 0 -3px 0 var(--c,var(--ink))}
+.find{position:relative;flex:1 1 200px;max-width:340px;margin-left:auto}
+.find input{width:100%;height:44px;border:1.5px solid var(--line);border-radius:22px;padding:0 16px;font-size:16px;background:var(--card)}
+.res{position:absolute;top:50px;left:0;right:0;background:var(--bg);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px #0002;max-height:60vh;overflow:auto;display:none}
+.res.show{display:block}
+.res a{display:block;padding:10px 14px;text-decoration:none;border-bottom:1px solid var(--line)}
+.res a:hover{background:var(--card)}
+.res span{display:block;font-size:13px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border-radius:22px;border:0;background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn:hover{filter:brightness(1.15)}
+/* home */
+.hero{background:var(--hi);color:var(--hiink);padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+.hero p{font-size:18px;max-width:34em}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.pick button{width:48px;height:48px;border-radius:50%;border:2px solid currentColor;background:transparent;font-weight:700;cursor:pointer}
+.pick button[aria-pressed=true]{background:var(--hiink);color:var(--hi)}
+.desk{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:20px;border-bottom:14px solid var(--desk)}
+.obj{display:flex;flex-direction:column;align-items:center;text-decoration:none;padding-top:8px;border-radius:14px 14px 0 0;transition:transform .2s}
+.obj:hover{transform:translateY(-6px)}
+.obj svg{width:100%;max-width:240px;height:auto;display:block}
+.obj b{font-size:clamp(16px,2vw,22px);padding:4px 14px;background:var(--bg);color:var(--ink);border-radius:20px 20px 0 0}
+.row{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.cc{display:block;text-decoration:none;border:1.5px solid var(--line);border-radius:14px;padding:16px 18px;background:var(--bg);position:relative}
+.cc:hover{border-color:var(--c)}
+.cc .tag{display:inline-block;font-size:13px;font-weight:700;color:var(--c);margin-bottom:4px}
+.cc .gr{font-size:13px;color:var(--mute)}
+.cc.match{background:color-mix(in srgb,var(--c) 7%,var(--bg))}
+.bar{height:8px;border-radius:4px;background:var(--line);overflow:hidden;margin-top:10px}
+.bar i{display:block;height:100%;background:var(--c,var(--ok));border-radius:4px}
+.cont{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:18px;align-items:center;border:1.5px solid var(--line);border-radius:16px;padding:18px;background:var(--card)}
+.thumb{width:120px;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:var(--m)}
+.thumb svg{width:100%;height:100%;display:block}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.steps div{border-top:4px solid var(--c);padding-top:14px}
+.steps svg{width:44px;height:44px;margin-bottom:6px}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.panel{border-radius:16px;padding:24px;background:var(--card)}
+/* subject + course */
+.subhead{background:var(--c);color:#fff}
+.subhead .wrap{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:24px;align-items:center}
+.subhead p{font-size:18px;max-width:36em;opacity:.95}
+.subhead svg{width:100%;height:auto}
+.crumb{font-size:14px;margin-bottom:10px;display:flex;gap:6px;flex-wrap:wrap}
+.crumb a{text-decoration:none;opacity:.9}
+.crumb a:hover{text-decoration:underline}
+.grp{margin:26px 0 12px;font-size:15px;color:var(--mute);font-weight:500}
+.cwrap{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:32px;align-items:start}
+.unit{border:1.5px solid var(--line);border-radius:14px;margin-bottom:14px;overflow:hidden}
+.unit summary{display:flex;justify-content:space-between;gap:12px;padding:16px 18px;cursor:pointer;list-style:none;background:var(--card)}
+.unit summary::-webkit-details-marker{display:none}
+.unit summary b{font-size:17px}
+.unit ol{list-style:none;margin:0;padding:6px 0}
+.unit li a{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 18px;text-decoration:none;min-height:44px}
+.unit li a:hover{background:var(--card)}
+.dot{width:22px;height:22px;border-radius:6px;border:2px solid var(--line)}
+.dot.st{border-color:var(--c);background:color-mix(in srgb,var(--c) 25%,transparent)}
+.dot.fa{border-color:var(--c);background:linear-gradient(135deg,var(--c) 50%,transparent 50%)}
+.dot.ma{border-color:var(--c);background:var(--c)}
+.lab{font-size:13px;color:var(--mute);white-space:nowrap}
+.side{position:sticky;top:84px;display:grid;gap:14px}
+.legend{display:grid;gap:8px;font-size:14px}
+.legend span{display:flex;align-items:center;gap:10px}
+.ring{font-size:44px;font-weight:800;line-height:1}
+/* lesson */
+.lwrap{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:36px;align-items:start}
+.vid{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#0e1020;color:#fff}
+.vid svg.po{position:absolute;inset:0;width:100%;height:100%}
+.play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:76px;height:76px;border-radius:50%;border:0;background:var(--hi);cursor:pointer;box-shadow:0 6px 20px #0006}
+.play::after{content:"";position:absolute;left:31px;top:24px;border-left:22px solid #15161d;border-top:14px solid transparent;border-bottom:14px solid transparent}
+.vbar{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;padding:10px 14px;background:linear-gradient(transparent,#000a);font-size:14px}
+.vmsg{position:absolute;inset:0;display:none;place-items:center;text-align:center;padding:24px;background:#0e1020ee}
+.vid.on .vmsg{display:grid}
+.vid.on .play{display:none}
+.read{font-size:17px;max-width:44em}
+.read h3{margin:26px 0 8px}
+.eq{font-size:20px;font-weight:500;padding:14px 18px;border-left:5px solid var(--c);background:var(--card);border-radius:0 10px 10px 0;margin:14px 0;overflow-x:auto}
+.tool{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:20px;align-items:center;border:1.5px solid var(--line);border-radius:16px;padding:16px;margin:18px 0}
+.fig{position:relative;min-height:300px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig text{font:600 14px Lexend,sans-serif;paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+label.rg{display:block;font-size:15px;margin-bottom:12px}
+input[type=range]{width:100%;accent-color:var(--c);height:32px}
+.big{font-size:34px;font-weight:800;line-height:1.1;white-space:nowrap}
+.q{border:1.5px solid var(--line);border-radius:16px;padding:20px;margin-bottom:16px}
+.q.ok{border-color:var(--ok)}
+.qn{font-size:14px;color:var(--mute);margin-bottom:4px}
+.qp{font-size:18px;font-weight:500;margin-bottom:14px}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:14px}
+.opt{min-height:48px;text-align:left;padding:10px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);cursor:pointer}
+.opt[aria-checked=true]{border-color:var(--c);background:color-mix(in srgb,var(--c) 10%,var(--bg));box-shadow:inset 0 0 0 1.5px var(--c)}
+.num{height:48px;width:min(220px,100%);border:1.5px solid var(--line);border-radius:12px;padding:0 14px;font-size:18px;margin-bottom:14px;display:block;background:var(--bg)}
+.qa{display:flex;gap:10px;flex-wrap:wrap}
+.fb{margin-top:12px;font-weight:500}
+.fb.good{color:var(--ok)}
+.fb.no{color:var(--bad)}
+.why{margin-top:8px;padding:12px 14px;background:var(--card);border-radius:10px;font-size:15px}
+.meter{display:flex;gap:6px;margin:8px 0 18px}
+.meter i{flex:1;height:10px;border-radius:5px;background:var(--line)}
+.meter i.y{background:var(--ok)}
+.uplist a{display:flex;gap:10px;align-items:center;padding:8px 6px;text-decoration:none;border-radius:8px;font-size:15px}
+.uplist a.cur{background:var(--card);font-weight:700}
+.stub{border:2px dashed var(--line);border-radius:14px;padding:20px;color:var(--mute)}
+/* footer, notes */
+footer{background:var(--hi);color:var(--hiink);margin-top:40px}
+footer .wrap{display:grid;grid-template-columns:1.4fr repeat(3,minmax(0,1fr));gap:24px}
+footer a{display:block;text-decoration:none;padding:3px 0;font-size:15px}
+footer a:hover{text-decoration:underline}
+.gbtn{position:fixed;right:16px;bottom:16px;z-index:30;background:var(--ink);color:var(--bg);border:0;border-radius:24px;min-height:48px;padding:0 18px;font-weight:700;cursor:pointer;box-shadow:0 6px 20px #0004}
+.gpan{position:fixed;right:16px;bottom:74px;z-index:30;width:min(400px,calc(100vw - 32px));max-height:70vh;overflow:auto;background:var(--bg);border:1.5px solid var(--line);border-radius:16px;padding:18px 20px;box-shadow:0 12px 40px #0004;display:none}
+.gpan.show{display:block}
+.gpan ol{padding-left:20px;margin:8px 0;font-size:15px}
+.gpan li{margin-bottom:8px}
+.chip{display:inline-block;font-size:13px;font-weight:700;padding:1px 8px;border-radius:10px;background:var(--hi);color:var(--hiink);vertical-align:middle}
+.toast{position:fixed;left:50%;top:76px;transform:translateX(-50%);z-index:40;background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:12px;display:none;max-width:90vw}
+.toast.show{display:block}
+@media(max-width:900px){.cwrap,.lwrap{grid-template-columns:minmax(0,1fr)}.side{position:static}.tool{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.desk{grid-template-columns:repeat(2,minmax(0,1fr));border-bottom-width:10px}.split,.steps{grid-template-columns:minmax(0,1fr)}.subhead .wrap{grid-template-columns:minmax(0,1fr) 120px}footer .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.find{max-width:none;order:3;flex-basis:100%}}
+@media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}.cont{grid-template-columns:minmax(0,1fr)}.thumb{width:100%}.nav a{padding:8px 7px}.subhead .wrap{grid-template-columns:minmax(0,1fr)}.subhead svg{display:none}}
+@media(prefers-reduced-motion:reduce){.obj{transition:none}.obj:hover{transform:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#home" aria-label="Scietex Learn home"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="3" y="15" width="24" height="9" rx="2" fill="var(--hi)"/><path d="M7 21 21 5l4 4-14 16H7z" fill="var(--ink)"/><path d="M21 5l4 4 2-2-4-4z" fill="var(--m)"/></svg><span>Scietex <b>Learn</b></span></a>
+  <nav class="nav" id="nav"></nav>
+  <div class="find"><input id="q" type="search" placeholder="Search courses and lessons" aria-label="Search courses and lessons" autocomplete="off"><div class="res" id="res"></div></div>
+  <button class="btn ghost" id="signin">Sign in</button>
+</div></header>
+<main id="app"></main>
+<footer class="band"><div class="wrap">
+  <div><div class="logo" style="margin-bottom:8px"><span>Scietex <b style="background:none">Learn</b></span></div><p class="small">Free lessons, videos and practice for grades 6 to 12.</p><p class="small">Prototype: courses, lessons and progress shown here are samples.</p></div>
+  <div><h3 style="font-size:16px;margin-bottom:6px">Learn</h3><a href="#math">Math</a><a href="#science">Science</a><a href="#english">English</a><a href="#history">History</a></div>
+  <div><h3 style="font-size:16px;margin-bottom:6px">About</h3><a href="#home" data-soon>Our mission</a><a href="#home" data-soon>For teachers</a><a href="#home" data-soon>For parents</a></div>
+  <div><h3 style="font-size:16px;margin-bottom:6px">Help</h3><a href="#home" data-soon>Help center</a><a href="#home" data-soon>Accessibility</a><a href="#home" data-soon>Contact us</a></div>
+</div></footer>
+<button class="gbtn" id="gbtn" aria-expanded="false" aria-controls="gpan">Design guesses</button>
+<div class="gpan" id="gpan" role="dialog" aria-label="Design guesses">
+  <h3>Guesses to confirm</h3>
+  <p class="small mute">Each choice below is a guess about what you want. Tell me which to keep or change.</p>
+  <ol>
+    <li><b>Name and look.</b> "Scietex Learn", with a highlighter-yellow notebook style and Lexend, a font made for easy reading.</li>
+    <li><b>Course list.</b> US-style courses: grade 6 to 8 math, then Algebra 1, Geometry, Biology, Chemistry and so on.</li>
+    <li><b>Structure.</b> Subject, then course, then unit, then lesson. Every lesson has a video, a reading and practice questions.</li>
+    <li><b>Mastery.</b> Four levels per lesson (Not started, Attempted, Familiar, Mastered) set by the practice score.</li>
+    <li><b>Grade picker.</b> Students pick a grade to see their courses first; nothing is hidden.</li>
+    <li><b>Accounts.</b> Free, no ads, learning works without signing in. Sign in would save progress across devices; here progress stays in this browser.</li>
+    <li><b>Videos.</b> The slot is empty. Videos could be your own recordings or YouTube embeds.</li>
+    <li><b>Not yet included.</b> Teacher and parent dashboards, points or streaks, other languages.</li>
+  </ol>
+  <button class="btn ghost" id="reset">Reset sample progress</button>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script>
+{
+const SUB=[
+ {id:'math',name:'Math',v:'--m',blurb:'From ratios and negative numbers to precalculus and statistics, one step at a time.',courses:[
+  ['grade-6-math','Grade 6 math',[6],'Ratios and rates|Fractions and decimals|Negative numbers|Expressions|Area and volume|Data and statistics'],
+  ['grade-7-math','Grade 7 math',[7],'Proportional relationships|Rational numbers|Equations and inequalities|Geometry|Probability'],
+  ['grade-8-math','Grade 8 math',[8],'Exponents and roots|Linear equations|Functions|Transformations|Pythagorean theorem'],
+  ['algebra-1','Algebra 1',[8,9],''],
+  ['geometry','Geometry',[9,10],'Tools of geometry|Congruence|Similarity|Right triangles and trigonometry|Circles|Area and volume'],
+  ['algebra-2','Algebra 2',[10,11],'Polynomials|Rational expressions|Exponential and logarithmic functions|Trigonometric functions|Sequences and series'],
+  ['precalculus','Precalculus',[11,12],'Functions review|Trigonometry|Vectors|Complex numbers|Limits'],
+  ['statistics','Statistics and probability',[11,12],'Displaying data|Summarizing data|Probability|Sampling|Inference']]},
+ {id:'science',name:'Science',v:'--s',blurb:'How the living world, matter and energy work, with experiments you can follow on screen.',courses:[
+  ['earth-space','Earth and space science',[6],'Earth in space|Rocks and minerals|Plate tectonics|Weather and climate|Earth\'s resources'],
+  ['life-science','Life science',[7],'Living things|Cells|Body systems|Genetics basics|Ecosystems'],
+  ['physical-science','Physical science',[8],'Matter and its properties|Forces and motion|Energy|Waves|Chemical reactions'],
+  ['biology','Biology',[9,10],''],
+  ['chemistry','Chemistry',[10,11],'Atoms and the periodic table|Chemical bonds|Reactions and stoichiometry|Gases|Acids and bases'],
+  ['physics','Physics',[11,12],'Motion in one and two dimensions|Newton\'s laws|Work and energy|Electricity|Waves and light']]},
+ {id:'english',name:'English',v:'--e',blurb:'Reading closely, writing clearly and building the vocabulary to do both.',courses:[
+  ['reading-6','Reading and vocabulary',[6],'Finding the main idea|Context clues|Story elements|Informational texts|Word roots'],
+  ['grammar-writing','Grammar and writing',[7,8],'Parts of speech|Sentence structure|Punctuation|Paragraphs|The argument essay'],
+  ['literature','Literature',[9,10],'Short stories|Poetry|Drama|The novel|Writing about literature'],
+  ['rhetoric','Essay writing and rhetoric',[11,12],'Rhetorical situation|Evidence and reasoning|Style and tone|Synthesis essays|Research writing']]},
+ {id:'history',name:'History',v:'--h',blurb:'The people, places and ideas that shaped the world and how we govern ourselves.',courses:[
+  ['ancient-world','The ancient world',[6],'Early humans|Mesopotamia and Egypt|Ancient India and China|Ancient Greece|Rome'],
+  ['medieval-world','The medieval world',[7],'Byzantium and Islam|Medieval Europe|African kingdoms|The Americas|Renaissance and Reformation'],
+  ['us-history','US history',[8,11],'Colonies and revolution|The Constitution|Expansion and Civil War|Industrial America|The 20th century'],
+  ['modern-world','Modern world history',[10],'Age of revolutions|Industrialization|Imperialism|World wars|The Cold War and after'],
+  ['civics','US government and civics',[12],'Foundations|Congress|The presidency|The courts|Civil rights and liberties']]}
+];
+const DETAIL={
+ 'algebra-1':[['Expressions and equations',['Variables and expressions','Solving one-step equations','Solving multi-step equations','Unit quiz']],['Linear equations and graphs',['The coordinate plane','Finding slope','Slope-intercept form','Graphing lines from equations','Unit quiz']],['Systems of equations',['Solving by graphing','Substitution','Elimination','Unit quiz']],['Inequalities',['One-variable inequalities','Compound inequalities','Graphing two-variable inequalities','Unit quiz']],['Functions',['What is a function?','Function notation','Domain and range','Unit quiz']],['Quadratics',['Graphs of parabolas','Factoring','The quadratic formula','Unit quiz']]],
+ 'biology':[['Studying life',['Characteristics of life','The scientific method','Unit quiz']],['Cells',['Cell theory and the microscope','Parts of a cell','Photosynthesis','Cellular respiration','Unit quiz']],['Genetics',['DNA structure','Mendel and inheritance','Punnett squares','Unit quiz']],['Evolution',['Natural selection','Evidence for evolution','Unit quiz']],['Ecology',['Food webs','Cycles of matter','Populations','Unit quiz']]]
+};
+const LES={
+ 'l-algebra-1-2-2':{min:'7:40',poster:'slope',tool:'slope',
+  read:`<p>Slope tells you how steep a line is and which way it tilts. Pick any two points on a line. The <b>rise</b> is how far you move up or down to get from one to the other. The <b>run</b> is how far you move across.</p><div class="eq">slope = rise ÷ run = (y₂ − y₁) ÷ (x₂ − x₁)</div><h3>Try it</h3><p>Move the sliders to change the second point. The first point stays at (1, 2).</p>@TOOL@<h3>Worked example</h3><p>Find the slope through (2, 1) and (6, 9). The rise is 9 − 1 = 8 and the run is 6 − 2 = 4, so the slope is 8 ÷ 4 = <b>2</b>. Every step of 1 to the right goes up 2.</p><h3>What the sign tells you</h3><p>A positive slope climbs from left to right. A negative slope falls. A horizontal line has slope 0, because its rise is 0. A vertical line has an undefined slope, because its run is 0 and you can't divide by 0.</p><h3>Common mistake</h3><p>Subtract in the same order on top and bottom. If you start with y₂ − y₁, the run must be x₂ − x₁, not x₁ − x₂.</p>`,
+  qs:[{t:'n',q:'What is the slope of the line through (1, 3) and (4, 9)?',a:2,hint:'Rise is 9 − 3. Run is 4 − 1.',why:'Rise = 6 and run = 3, so slope = 6 ÷ 3 = 2.'},
+   {t:'m',q:'A line falls as you move from left to right. Its slope is:',o:['Positive','Negative','Zero','Undefined'],a:1,hint:'Falling means the rise is below zero.',why:'Going right, y gets smaller, so the rise is negative while the run is positive.'},
+   {t:'n',q:'Find the slope through (−2, 5) and (2, −3).',a:-2,hint:'Rise is −3 − 5. Run is 2 − (−2).',why:'Rise = −8 and run = 4, so slope = −8 ÷ 4 = −2.'},
+   {t:'m',q:'What is the slope of the line y = 4?',o:['4','0','1','Undefined'],a:1,hint:'y never changes on this line.',why:'y = 4 is horizontal. The rise between any two points is 0, so the slope is 0.'},
+   {t:'m',q:'Which pair of points makes a line with slope 1/2?',o:['(0, 0) and (1, 2)','(0, 0) and (2, 1)','(2, 3) and (4, 1)','(1, 5) and (1, 9)'],a:1,hint:'You need a rise of 1 for every run of 2.',why:'From (0, 0) to (2, 1) the rise is 1 and the run is 2, so the slope is 1/2.'}]},
+ 'l-biology-2-3':{min:'9:15',poster:'leaf',
+  read:`<p>Plants, algae and some bacteria make their own food. In <b>photosynthesis</b> they use light energy to turn carbon dioxide and water into glucose, a sugar that stores energy, and they release oxygen.</p><div class="eq">6CO₂ + 6H₂O + light energy → C₆H₁₂O₆ + 6O₂</div><h3>Where it happens</h3><p>Photosynthesis takes place in <b>chloroplasts</b>. They are packed with chlorophyll, a green pigment that absorbs red and blue light and reflects green. That is why leaves look green.</p><h3>Two stages</h3><p><b>Light-dependent reactions</b> happen in the thylakoid membranes. Light energy splits water molecules, which releases oxygen and makes the energy carriers ATP and NADPH.</p><p><b>The Calvin cycle</b> happens in the stroma, the fluid around the thylakoids. It uses ATP and NADPH to fix carbon from CO₂ into sugar.</p><h3>Why it matters</h3><p>Almost every food chain starts with photosynthesis, and it produces the oxygen in the air you breathe.</p>`,
+  qs:[{t:'m',q:'Which part of a plant cell carries out photosynthesis?',o:['Mitochondrion','Chloroplast','Nucleus','Cell wall'],a:1,hint:'Look for the organelle that holds chlorophyll.',why:'Chloroplasts contain chlorophyll and the membranes where photosynthesis happens.'},
+   {t:'m',q:'The oxygen that plants release comes from which molecule?',o:['Carbon dioxide','Glucose','Water','Chlorophyll'],a:2,hint:'Think about which molecule light energy splits.',why:'In the light-dependent reactions, water molecules are split and their oxygen is released.'},
+   {t:'n',q:'How many molecules of CO₂ are used to make one molecule of glucose?',a:6,hint:'Check the coefficient in front of CO₂ in the equation.',why:'The balanced equation uses 6CO₂ for each C₆H₁₂O₆, one carbon atom per CO₂.'},
+   {t:'m',q:'Where does the Calvin cycle take place?',o:['Thylakoid membrane','Stroma','Cytoplasm','Vacuole'],a:1,hint:'It is the fluid around the thylakoids.',why:'The Calvin cycle runs in the stroma, using ATP and NADPH from the light reactions.'}]}
+};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const SEED={'l-algebra-1-1-1':{s:'ma'},'l-algebra-1-1-2':{s:'ma'},'l-algebra-1-1-3':{s:'fa'},'l-algebra-1-1-4':{s:'fa'},'l-algebra-1-2-1':{s:'ma'},'l-algebra-1-2-2':{seen:1,ok:[1,1,0,0,0]},'l-biology-1-1':{s:'ma'},'l-biology-1-2':{s:'st'}};
+let P=store.get('stx-p',null)||JSON.parse(JSON.stringify(SEED));
+let G=store.get('stx-g',8);
+const save=()=>store.set('stx-p',P);
+const C={};SUB.forEach(s=>s.courses.forEach(c=>C[c[0]]={id:c[0],name:c[1],gr:c[2],sub:s,units:DETAIL[c[0]]||c[3].split('|').map(u=>[u,[u+': the big idea',u+': worked examples','Practice set','Unit quiz']])}));
+const grTxt=g=>g.length>1?`Grades ${g[0]} and ${g[1]}`:`Grade ${g[0]}`;
+const lid=(c,u,k)=>`l-${c}-${u}-${k}`;
+const parseL=id=>{const p=id.slice(2).split('-');const k=+p.pop(),u=+p.pop();return {c:C[p.join('-')],u,k}};
+function stat(id){const r=P[id];if(!r)return '';if(r.s)return r.s;const L=LES[id];if(L&&r.ok){const n=r.ok.filter(Boolean).length;if(n===L.qs.length)return 'ma';if(n>=L.qs.length/2)return 'fa'}return r.seen?'st':''}
+const SN={'':'Not started',st:'Attempted',fa:'Familiar',ma:'Mastered'};
+function cProg(c){let t=0,d=0;c.units.forEach((u,i)=>u[1].forEach((l,k)=>{t++;const s=stat(lid(c.id,i+1,k+1));d+=s==='ma'?1:s==='fa'?.5:s==='st'?.2:0}));return Math.round(d/t*100)}
+function nextL(c){for(let i=0;i<c.units.length;i++)for(let k=0;k<c.units[i][1].length;k++){if(stat(lid(c.id,i+1,k+1))!=='ma')return [i+1,k+1]}return [1,1]}
+/* drawings */
+const ART={
+ math:`<svg viewBox="0 0 220 170" aria-hidden="true"><defs><pattern id="gp" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M10 0H0V10" fill="none" stroke="#c4cff7"/></pattern></defs><ellipse cx="110" cy="162" rx="90" ry="7" fill="#000" opacity=".14"/><g transform="rotate(-6 110 95)"><rect x="34" y="34" width="150" height="122" rx="6" fill="#fff"/><rect x="34" y="34" width="150" height="122" rx="6" fill="url(#gp)"/><path d="M50 140H172M50 140V46" stroke="#15161d" stroke-width="2"/><path d="M58 132 166 56" stroke="#2f54eb" stroke-width="6" stroke-linecap="round"/><path d="M84 114H126V84" fill="none" stroke="#d9480f" stroke-width="3" stroke-dasharray="6 4"/><circle cx="84" cy="114" r="6" fill="#15161d"/><circle cx="126" cy="84" r="6" fill="#15161d"/></g><path d="M128 162a44 44 0 0 1 88 0z" fill="#2f54eb"/><path d="M142 162a30 30 0 0 1 60 0z" fill="#ffd23f"/><path d="M172 120v8M150 128l4 6M194 128l-4 6" stroke="#fff" stroke-width="3"/></svg>`,
+ science:`<svg viewBox="0 0 220 170" aria-hidden="true"><ellipse cx="110" cy="162" rx="80" ry="7" fill="#000" opacity=".14"/><path d="M92 18h36v8h-5v40l42 74a10 10 0 0 1-9 15H64a10 10 0 0 1-9-15l42-74V26h-5z" fill="#fff"/><path d="M75 104h70l20 36a10 10 0 0 1-9 15H64a10 10 0 0 1-9-15z" fill="#d9480f"/><path d="M75 104h70l6 11H69z" fill="#ff8a4c"/><path d="M92 18h36v8h-5v40l42 74a10 10 0 0 1-9 15H64a10 10 0 0 1-9-15l42-74V26h-5z" fill="none" stroke="#15161d" stroke-width="4" stroke-linejoin="round"/><circle cx="96" cy="128" r="7" fill="#fff" opacity=".8"/><circle cx="118" cy="138" r="5" fill="#fff" opacity=".8"/><circle cx="110" cy="88" r="5" fill="#ff8a4c"/><circle cx="104" cy="58" r="4" fill="#ff8a4c"/><path d="M104 40v60" stroke="#fff" stroke-width="6" opacity=".6" stroke-linecap="round"/></svg>`,
+ english:`<svg viewBox="0 0 220 170" aria-hidden="true"><ellipse cx="110" cy="162" rx="92" ry="7" fill="#000" opacity=".14"/><rect x="26" y="126" width="168" height="32" rx="4" fill="#c2255c"/><rect x="34" y="131" width="152" height="22" fill="#fff3f7"/><path d="M34 137h152M34 143h152M34 149h152" stroke="#f3c9d8"/><rect x="40" y="96" width="140" height="30" rx="4" fill="#15161d"/><rect x="48" y="101" width="126" height="20" fill="#f7f1e6"/><rect x="40" y="96" width="18" height="30" fill="#2f2f3a"/><path d="M58 50h112a6 6 0 0 1 6 6v40H58z" fill="#f783ac"/><path d="M58 50h112a6 6 0 0 1 6 6v40H58z" fill="none" stroke="#c2255c" stroke-width="3"/><rect x="50" y="50" width="14" height="46" rx="3" fill="#c2255c"/><path d="M80 66h70M80 76h50" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M150 96v24l6-6 6 6V96z" fill="#ffd23f"/></svg>`,
+ history:`<svg viewBox="0 0 220 170" aria-hidden="true"><ellipse cx="110" cy="162" rx="60" ry="7" fill="#000" opacity=".14"/><path d="M70 160h80l-8-12H78z" fill="#15161d"/><rect x="106" y="128" width="8" height="22" fill="#15161d"/><circle cx="110" cy="76" r="54" fill="#6741d9"/><path d="M76 50c10-8 24-6 30 2s-2 16 6 22-2 18-12 14-8-12-18-14-14-16-6-24zM124 34c10 2 22 10 24 20s-8 10-14 6-16-6-14-14zM130 92c8-2 18 4 16 14s-14 18-20 12-4-24 4-26z" fill="#a891ff"/><path d="M56 76a54 54 0 0 0 108 0" fill="none" stroke="#4a2db3" stroke-width="10" opacity=".35"/><path d="M48 76a62 62 0 0 0 124 0" fill="none" stroke="#15161d" stroke-width="5"/><circle cx="90" cy="54" r="10" fill="#fff" opacity=".25"/></svg>`
+};
+const POSTER={
+ slope:`<svg class="po" viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="640" height="360" fill="#16205a"/><g stroke="#2a3a8f">${Array.from({length:17},(_,i)=>`<path d="M${i*40} 0V360"/>`).join('')}${Array.from({length:10},(_,i)=>`<path d="M0 ${i*40}H640"/>`).join('')}</g><path d="M120 320 520 40" stroke="#8aa2ff" stroke-width="10" stroke-linecap="round"/><path d="M200 264H400V124" fill="none" stroke="#ffd23f" stroke-width="6" stroke-dasharray="14 10"/><circle cx="200" cy="264" r="12" fill="#fff"/><circle cx="400" cy="124" r="12" fill="#fff"/><text x="300" y="300" fill="#ffd23f" font-size="30" font-weight="700" text-anchor="middle" font-family="Lexend">run</text><text x="420" y="200" fill="#ffd23f" font-size="30" font-weight="700" font-family="Lexend">rise</text></svg>`,
+ leaf:`<svg class="po" viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="640" height="360" fill="#0f3d2a"/><circle cx="560" cy="60" r="70" fill="#ffd23f"/><g stroke="#ffd23f" stroke-width="6" stroke-linecap="round"><path d="M480 110 400 160M520 140 460 210M450 80 360 110"/></g><path d="M110 300C110 160 250 70 380 90 360 230 250 320 110 300z" fill="#40c057"/><path d="M110 300 360 100" stroke="#2b8a3e" stroke-width="8"/><path d="M170 250l40-80M230 200l20-80M290 150l10-50M170 250l90 10M230 200l90 0" stroke="#2b8a3e" stroke-width="4"/><g font-family="Lexend" font-weight="700" font-size="26" fill="#fff"><text x="40" y="70">CO₂ in</text><text x="40" y="350" font-size="24">H₂O in</text><text x="430" y="300">O₂ out</text></g></svg>`,
+ plain:c=>`<svg class="po" viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="640" height="360" fill="${c}"/><rect width="640" height="360" fill="#000" opacity=".35"/><circle cx="520" cy="80" r="140" fill="#fff" opacity=".08"/><circle cx="90" cy="320" r="110" fill="#fff" opacity=".06"/></svg>`
+};
+const subColor=s=>`var(${s.v})`;
+const card=(c,showSub)=>{const p=cProg(c);return `<a class="cc ${c.gr.includes(G)?'match':''}" style="--c:${subColor(c.sub)}" href="#c-${c.id}"><span class="tag">${showSub?c.sub.name:grTxt(c.gr)}</span><h3>${c.name}</h3><div class="gr">${showSub?grTxt(c.gr)+' · ':''}${c.units.length} units</div>${p?`<div class="bar"><i style="width:${p}%"></i></div><div class="gr" style="margin-top:4px">${p}% complete</div>`:''}</a>`};
+function home(){
+ const mine=Object.values(C).filter(c=>c.gr.includes(G));
+ const c=C['algebra-1'],[u,k]=nextL(c),nl=lid(c.id,u,k);
+ return `<section class="band hero"><div class="wrap"><div><h1>Free lessons for grades 6 to 12</h1><p style="margin-top:14px">Short videos, clear explanations and practice that tells you right away how you did. Pick your grade to see your courses first.</p></div>
+ <div><div class="small" style="font-weight:700">I'm in grade <span class="chip">Guess: grade picker</span></div><div class="pick" role="group" aria-label="Your grade">${[6,7,8,9,10,11,12].map(g=>`<button data-g="${g}" aria-pressed="${g===G}">${g}</button>`).join('')}</div></div>
+ <nav class="desk" aria-label="Subjects">${SUB.map(s=>`<a class="obj" href="#${s.id}">${ART[s.id]}<b>${s.name}</b></a>`).join('')}</nav></div></section>
+ <section class="band"><div class="wrap"><h2 style="margin-bottom:14px">Pick up where you left off</h2>
+ <div class="cont" style="--c:var(--m)"><div class="thumb">${POSTER.slope}</div><div><div class="small mute">${c.name} · Unit ${u}: ${c.units[u-1][0]}</div><h3 style="margin:2px 0 4px">${c.units[u-1][1][k-1]}</h3><div class="small mute">Sample progress, stored in this browser</div></div><a class="btn" href="#${nl}">Continue</a></div></div></section>
+ <section class="band" style="padding-top:0"><div class="wrap"><h2>Courses for grade ${G}</h2><p class="mute" style="margin:6px 0 16px">${mine.length} courses across all four subjects. <a href="#subjects">See every course</a></p><div class="row">${mine.map(c=>card(c,1)).join('')}</div></div></section>
+ <section class="band" style="background:var(--card)"><div class="wrap"><h2 style="margin-bottom:20px">How every lesson works</h2><div class="steps">
+ <div style="--c:var(--m)"><svg viewBox="0 0 44 44"><rect x="2" y="8" width="40" height="28" rx="6" fill="var(--m)"/><path d="M18 15v14l12-7z" fill="#fff"/></svg><h3>Watch</h3><p class="mute">A short video, usually under 10 minutes, walks through the idea with drawings and examples.</p></div>
+ <div style="--c:var(--s)"><svg viewBox="0 0 44 44"><rect x="8" y="2" width="28" height="40" rx="4" fill="var(--s)"/><path d="M14 12h16M14 19h16M14 26h10" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg><h3>Read</h3><p class="mute">The same idea in writing, with a worked example, the usual mistakes and something to try.</p></div>
+ <div style="--c:var(--e)"><svg viewBox="0 0 44 44"><rect x="4" y="4" width="36" height="36" rx="8" fill="var(--e)"/><path d="M13 22l7 7 12-14" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Practice</h3><p class="mute">Questions with hints and full explanations. Get them right to move a lesson toward Mastered.</p></div></div></div></section>
+ <section class="band"><div class="wrap split"><div class="panel"><h3>For teachers</h3><p class="mute" style="margin-top:8px">Assign lessons and see which skills your class has mastered. Planned for a later version.</p><a class="btn ghost" href="#home" data-soon>Learn more</a></div><div class="panel"><h3>For parents</h3><p class="mute" style="margin-top:8px">Follow your child's progress and get a weekly summary. Planned for a later version.</p><a class="btn ghost" href="#home" data-soon>Learn more</a></div></div></section>`}
+function subjects(){return `<section class="band" style="background:var(--hi);color:var(--hiink)"><div class="wrap"><h1>All subjects</h1><p style="margin-top:10px;font-size:18px">${Object.keys(C).length} courses. Highlighted ones match grade ${G}.</p></div></section><section class="band"><div class="wrap">${SUB.map(s=>`<div style="margin-bottom:34px"><h2 style="margin-bottom:14px"><a href="#${s.id}" style="text-decoration:none;color:${subColor(s)}">${s.name}</a></h2><div class="row">${s.courses.map(c=>card(C[c[0]])).join('')}</div></div>`).join('')}</div></section>`}
+function subject(s){const cs=s.courses.map(c=>C[c[0]]);const ms=cs.filter(c=>c.gr[0]<=8),hs=cs.filter(c=>c.gr[0]>8);
+ return `<section class="band subhead" style="--c:${subColor(s)}"><div class="wrap"><div><div class="crumb"><a href="#home">Home</a>›<a href="#subjects">Subjects</a></div><h1>${s.name}</h1><p style="margin-top:12px">${s.blurb}</p></div>${ART[s.id]}</div></section>
+ <section class="band" style="--c:${subColor(s)}"><div class="wrap"><div class="grp">Middle school, grades 6 to 8</div><div class="row">${ms.map(c=>card(c)).join('')}</div><div class="grp">High school, grades 9 to 12</div><div class="row">${hs.map(c=>card(c)).join('')}</div></div></section>`}
+function course(c){const col=subColor(c.sub),p=cProg(c),[nu,nk]=nextL(c),full=!!DETAIL[c.id];
+ return `<section class="band subhead" style="--c:${col}"><div class="wrap"><div><div class="crumb"><a href="#home">Home</a>›<a href="#${c.sub.id}">${c.sub.name}</a></div><h1>${c.name}</h1><p style="margin-top:12px">${grTxt(c.gr)} · ${c.units.length} units · ${c.units.reduce((a,u)=>a+u[1].length,0)} lessons</p><a class="btn" style="background:#fff;color:#15161d;margin-top:8px" href="#${lid(c.id,nu,nk)}">${p?'Continue':'Start course'}</a></div>${ART[c.sub.id]}</div></section>
+ <section class="band" style="--c:${col}"><div class="wrap cwrap"><div>${full?'':`<p class="stub" style="margin-bottom:16px">This course is an outline. Unit names are real topics; the lessons inside use a placeholder pattern until content is written.</p>`}
+ ${c.units.map((u,i)=>{const st=u[1].map((l,k)=>stat(lid(c.id,i+1,k+1)));const m=st.filter(x=>x==='ma').length;return `<details class="unit" ${i+1===nu?'open':''}><summary><span><span class="small mute">Unit ${i+1}</span><br><b>${u[0]}</b></span><span class="lab">${m} of ${u[1].length} mastered</span></summary><ol>${u[1].map((l,k)=>`<li><a href="#${lid(c.id,i+1,k+1)}"><span class="dot ${st[k]}"></span><span>${l}</span><span class="lab">${SN[st[k]]}</span></a></li>`).join('')}</ol></details>`}).join('')}</div>
+ <aside class="side"><div class="panel"><div class="small mute">Course progress</div><div class="ring">${p}%</div><div class="bar"><i style="width:${p}%"></i></div></div><div class="panel"><h3 style="margin-bottom:10px">Mastery levels <span class="chip">Guess</span></h3><div class="legend">${['','st','fa','ma'].map(s=>`<span><i class="dot ${s}"></i>${SN[s]}</span>`).join('')}</div><p class="small mute" style="margin:10px 0 0">Familiar means half the practice right. Mastered means all of it.</p></div></aside></div></section>`}
+function lesson(id){const {c,u,k}=parseL(id);if(!c||!c.units[u-1]||!c.units[u-1][1][k-1])return null;
+ const L=LES[id],col=subColor(c.sub),title=c.units[u-1][1][k-1];P[id]=P[id]||{};if(!P[id].seen&&!P[id].s){P[id].seen=1;save()}
+ const up=c.units[u-1][1];const nx=k<up.length?lid(c.id,u,k+1):u<c.units.length?lid(c.id,u+1,1):'';
+ const poster=L?POSTER[L.poster]:POSTER.plain(col);
+ const tool=`<div class="tool"><div class="fig"><svg id="sl" role="img" aria-label="Line through two points with rise and run marked"></svg></div><div><label class="rg">Run: <b id="rv"></b><input type="range" id="run" min="1" max="8" value="4"></label><label class="rg">Rise: <b id="iv"></b><input type="range" id="rise" min="-2" max="8" value="6"></label><div class="small mute">Slope</div><div class="big" id="sv"></div><div class="small mute" id="sd"></div></div></div>`;
+ return `<section class="band" style="--c:${col};padding-bottom:0"><div class="wrap"><div class="crumb"><a href="#home">Home</a>›<a href="#${c.sub.id}">${c.sub.name}</a>›<a href="#c-${c.id}">${c.name}</a>›<span class="mute">Unit ${u}</span></div><h1 style="font-size:clamp(28px,4vw,44px)">${title}</h1></div></section>
+ <section class="band" style="--c:${col}"><div class="wrap lwrap"><div>
+ <div class="vid" id="vid">${poster}<button class="play" id="play" aria-label="Play video"></button><div class="vbar"><span>Video lesson</span><span>${L?L.min:'about 8:00'}</span></div><div class="vmsg"><div><h3 style="margin-bottom:8px">Video slot</h3><p style="max-width:30em">The lesson video plays here. <span class="chip">Guess</span> it could be your own recording or a YouTube embed, with captions and a transcript.</p></div></div></div>
+ <h2 style="margin:32px 0 12px">Read</h2>${L?`<div class="read">${L.read.replace('@TOOL@',L.tool?tool:'')}</div>`:`<div class="stub">The written explanation for this lesson goes here: the idea in plain words, a worked example, common mistakes and something to try. The full sample lessons are <a href="#l-algebra-1-2-2">Finding slope</a> and <a href="#l-biology-2-3">Photosynthesis</a>.</div>`}
+ <h2 style="margin:32px 0 6px">Practice</h2>${L?`<div class="small mute">Mastery: <b id="ml"></b></div><div class="meter" id="meter"></div><div id="qs"></div>`:`<div class="stub">Practice questions go here, with hints and explanations.</div><button class="btn" style="margin-top:14px" id="markdone">Mark as done</button>`}
+ ${nx?`<div style="margin-top:24px"><a class="btn" href="#${nx}">Next lesson</a></div>`:''}</div>
+ <aside class="side"><div class="panel"><div class="small mute">Unit ${u}</div><h3 style="margin-bottom:8px">${c.units[u-1][0]}</h3><div class="uplist">${up.map((l,j)=>{const lj=lid(c.id,u,j+1);return `<a href="#${lj}" class="${j+1===k?'cur':''}"><span class="dot ${stat(lj)}"></span>${l}</a>`}).join('')}</div></div></aside></div></section>`}
+function notFound(){return `<section class="band"><div class="wrap"><h1>Page not found</h1><p style="margin-top:12px"><a href="#home">Back to home</a></p></div></section>`}
+/* lesson behaviours */
+function frac(a,b){const g=(x,y)=>y?g(y,x%y):x;const d=Math.abs(g(a,b))||1;return b/d===1?String(a/d):`${a/d}/${b/d}`}
+function bindSlope(){const s=$('#sl');if(!s)return;const run=$('#run'),rise=$('#rise');
+ const draw=()=>{const W=s.clientWidth,H=s.clientHeight,n=Math.min(W,H)-40,ox=(W-n)/2+10,oy=(H-n)/2+10,X=x=>ox+x*n/10,Y=y=>oy+n-y*n/10,r=+run.value,i=+rise.value,ax=1,ay=2,bx=ax+r,by=ay+i,m=i/r;
+  let g='';for(let t=0;t<=10;t++)g+=`<path d="M${X(t)} ${Y(0)}V${Y(10)}M${X(0)} ${Y(t)}H${X(10)}" stroke="var(--line)"/>`;
+  const y0=ay-m*ax,y10=ay+m*(10-ax);
+  s.innerHTML=`<defs><clipPath id="cp"><rect x="${X(0)}" y="${Y(10)}" width="${n}" height="${n}"/></clipPath></defs>${g}<path d="M${X(0)} ${Y(0)}H${X(10)}M${X(0)} ${Y(0)}V${Y(10)}" stroke="var(--mute)" stroke-width="2"/><path clip-path="url(#cp)" d="M${X(0)} ${Y(y0)}L${X(10)} ${Y(y10)}" stroke="var(--c)" stroke-width="5" stroke-linecap="round"/><path d="M${X(ax)} ${Y(ay)}H${X(bx)}V${Y(by)}" fill="none" stroke="var(--s)" stroke-width="3" stroke-dasharray="7 5"/><circle cx="${X(ax)}" cy="${Y(ay)}" r="7" fill="var(--ink)"/><circle cx="${X(bx)}" cy="${Y(by)}" r="7" fill="var(--ink)"/><text x="${(X(ax)+X(bx))/2}" y="${Y(ay)+(i>=0?22:-12)}" text-anchor="middle" fill="var(--s)">run ${r}</text><text x="${X(bx)+10}" y="${(Y(ay)+Y(by))/2+5}" fill="var(--s)">rise ${i}</text><text x="${X(bx)+(bx>8?-10:10)}" y="${Y(by)-12}" text-anchor="${bx>8?'end':'start'}" fill="var(--ink)">(${bx}, ${by})</text>`;
+  $('#rv').textContent=r;$('#iv').textContent=i;$('#sv').textContent=`${i} ÷ ${r} = ${frac(i,r)}`;$('#sd').textContent=i===0?'Flat line: slope 0':(i>0?'Climbs':'Falls')+` ${Math.abs(m).toFixed(2).replace(/\.?0+$/,'')} for each step right`};
+ run.oninput=rise.oninput=draw;const ro=new ResizeObserver(draw);ro.observe(s)}
+function numVal(t){t=t.trim().replace(/[−–]/g,'-');if(/^-?\d+(\.\d+)?\s*\/\s*-?\d+(\.\d+)?$/.test(t)){const [a,b]=t.split('/').map(Number);return b?a/b:NaN}return t===''?NaN:Number(t)}
+function bindPractice(id){const L=LES[id],box=$('#qs');if(!L||!box)return;const r=P[id];r.ok=r.ok||L.qs.map(()=>0);const pick={};
+ const meter=()=>{$('#meter').innerHTML=L.qs.map((q,i)=>`<i class="${r.ok[i]?'y':''}"></i>`).join('');$('#ml').textContent=SN[stat(id)]+` (${r.ok.filter(Boolean).length} of ${L.qs.length} right)`};
+ box.innerHTML=L.qs.map((q,i)=>`<div class="q ${r.ok[i]?'ok':''}" id="q${i}"><div class="qn">Question ${i+1} of ${L.qs.length}</div><div class="qp">${q.q}</div>${q.t==='m'?`<div class="opts" role="radiogroup" aria-label="Answers">${q.o.map((o,j)=>`<button class="opt" role="radio" aria-checked="false" data-q="${i}" data-o="${j}">${o}</button>`).join('')}</div>`:`<input class="num" id="n${i}" inputmode="decimal" placeholder="Your answer" aria-label="Your answer">`}<div class="qa"><button class="btn" data-chk="${i}">Check</button><button class="btn ghost" data-hint="${i}">Hint</button></div><div class="fb" id="f${i}" aria-live="polite">${r.ok[i]?'Correct.':''}</div><div id="w${i}">${r.ok[i]?`<div class="why">${q.why}</div>`:''}</div></div>`).join('');
+ box.onclick=e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.o!=null){const i=b.dataset.q;pick[i]=+b.dataset.o;box.querySelectorAll(`[data-q="${i}"]`).forEach(x=>x.setAttribute('aria-checked',x===b))}
+  if(b.dataset.hint!=null){const i=+b.dataset.hint;$('#w'+i).innerHTML=`<div class="why"><b>Hint:</b> ${L.qs[i].hint}</div>`}
+  if(b.dataset.chk!=null){const i=+b.dataset.chk,q=L.qs[i],f=$('#f'+i);let ans=q.t==='m'?pick[i]:numVal($('#n'+i).value);
+   if(ans==null||Number.isNaN(ans)){f.className='fb no';f.textContent=q.t==='m'?'Choose an answer first.':'Type a number, like 3, -2 or 1/2.';return}
+   const good=q.t==='m'?ans===q.a:Math.abs(ans-q.a)<1e-9;
+   if(good){r.ok[i]=1;save();f.className='fb good';f.textContent='Correct.';$('#q'+i).classList.add('ok');$('#w'+i).innerHTML=`<div class="why">${q.why}</div>`;meter()}
+   else{f.className='fb no';f.textContent='Not quite. Try again, or take a hint.'}}};
+ meter()}
+/* router */
+const app=$('#app');
+function route(){const h=location.hash.slice(1)||'home';let html=null,cur='';
+ if(h==='home')html=home();else if(h==='subjects'){html=subjects();cur='subjects'}
+ else if(SUB.find(s=>s.id===h)){html=subject(SUB.find(s=>s.id===h));cur=h}
+ else if(h.startsWith('c-')&&C[h.slice(2)]){const c=C[h.slice(2)];html=course(c);cur=c.sub.id}
+ else if(h.startsWith('l-')){html=lesson(h);if(html)cur=parseL(h).c.sub.id}
+ app.innerHTML=html||notFound();
+ $('#nav').innerHTML=[['subjects','All subjects'],...SUB.map(s=>[s.id,s.name])].map(([id,n])=>{const s=SUB.find(x=>x.id===id);return `<a href="#${id}" class="${id===cur?'on':''}" style="${s?'--c:'+subColor(s):''}">${n}</a>`}).join('');
+ if(h.startsWith('l-')&&html){bindSlope();bindPractice(h)}
+ window.scrollTo(0,0)}
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('show'),2600)}
+document.addEventListener('click',e=>{const g=e.target.closest('[data-g]');if(g){G=+g.dataset.g;store.set('stx-g',G);route();return}
+ if(e.target.closest('[data-soon]')){e.preventDefault();toast('Not part of this prototype yet.');return}
+ if(e.target.closest('#play')){$('#vid').classList.add('on');return}
+ if(e.target.closest('#markdone')){const id=location.hash.slice(1);P[id]={s:'ma'};save();toast('Marked as mastered.');route();return}
+ if(!e.target.closest('.find'))$('#res').classList.remove('show')});
+$('#signin').onclick=()=>toast('Accounts are not built yet. Progress is saved in this browser.');
+$('#gbtn').onclick=()=>{const p=$('#gpan'),o=p.classList.toggle('show');$('#gbtn').setAttribute('aria-expanded',o)};
+$('#reset').onclick=()=>{P=JSON.parse(JSON.stringify(SEED));save();route();toast('Sample progress restored.')};
+const IDX=[];Object.values(C).forEach(c=>{IDX.push([c.name,c.sub.name+' · '+grTxt(c.gr),'c-'+c.id]);if(DETAIL[c.id])c.units.forEach((u,i)=>u[1].forEach((l,k)=>{if(l!=='Unit quiz')IDX.push([l,c.name+' · Unit '+(i+1),lid(c.id,i+1,k+1)])}))});
+$('#q').oninput=e=>{const v=e.target.value.trim().toLowerCase(),r=$('#res');if(!v){r.classList.remove('show');return}
+ const m=IDX.filter(x=>x[0].toLowerCase().includes(v)||x[1].toLowerCase().includes(v)).slice(0,8);
+ r.innerHTML=m.length?m.map(x=>`<a href="#${x[2]}">${x[0]}<span>${x[1]}</span></a>`).join(''):`<a href="#subjects">No matches for "${esc(e.target.value)}"<span>Browse all subjects</span></a>`;r.classList.add('show')};
+$('#res').onclick=()=>{$('#res').classList.remove('show');$('#q').value=''};
+window.addEventListener('hashchange',route);
+route();
+}
+</script>
+</body>
+</html>
