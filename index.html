@@ -170,7 +170,7 @@ footer a:hover{text-decoration:underline}
 </div></header>
 <main id="app"></main>
 <footer class="band"><div class="wrap">
-  <div><div class="logo" style="margin-bottom:8px"><span>Scietex <b style="background:none">Academy</b></span></div><p class="small">Free lessons, videos and practice for grades 6 to 12.</p><p class="small">Prototype: courses, lessons and progress shown here are samples.</p></div>
+  <div><div class="logo" style="margin-bottom:8px"><span>Scietex <b style="background:none">Academy</b></span></div><p class="small">Free lessons, videos and practice for grades 7 to 12.</p><p class="small">Prototype: courses, lessons and progress shown here are samples.</p></div>
   <div><h3 style="font-size:16px;margin-bottom:6px">Learn</h3><a href="#math">Math</a><a href="#science">Science</a><a href="#english">English</a><a href="#history">History</a></div>
   <div><h3 style="font-size:16px;margin-bottom:6px">About</h3><a href="#home" data-soon>Our mission</a><a href="#home" data-soon>For teachers</a><a href="#home" data-soon>For parents</a></div>
   <div><h3 style="font-size:16px;margin-bottom:6px">Help</h3><a href="#home" data-soon>Help center</a><a href="#home" data-soon>Accessibility</a><a href="#home" data-soon>Contact us</a></div>
@@ -181,7 +181,7 @@ footer a:hover{text-decoration:underline}
   <p class="small mute">Each choice below is a guess about what you want. Tell me which to keep or change.</p>
   <ol>
     <li><b>Name and look.</b> "Scietex Academy", with a highlighter-yellow notebook style and Lexend, a font made for easy reading.</li>
-    <li><b>Course list.</b> US-style courses: grade 6 to 8 math, then Algebra 1, Geometry, Biology, Chemistry and so on.</li>
+    <li><b>Course list.</b> US-style courses: grade 7 and 8 math, then Algebra 1, Geometry, Biology, Chemistry and so on.</li>
     <li><b>Structure.</b> Subject, then course, then unit, then lesson. Every lesson has a video, a reading and practice questions.</li>
     <li><b>Mastery.</b> Four levels per lesson (Not started, Attempted, Familiar, Mastered) set by the practice score.</li>
     <li><b>Grade picker.</b> Students pick a grade to see their courses first; nothing is hidden.</li>
@@ -196,7 +196,6 @@ footer a:hover{text-decoration:underline}
 {
 const SUB=[
  {id:'math',name:'Math',v:'--m',blurb:'From ratios and negative numbers to precalculus and statistics, one step at a time.',courses:[
-  ['grade-6-math','Grade 6 math',[6],'Ratios and rates|Fractions and decimals|Negative numbers|Expressions|Area and volume|Data and statistics'],
   ['grade-7-math','Grade 7 math',[7],'Proportional relationships|Rational numbers|Equations and inequalities|Geometry|Probability'],
   ['grade-8-math','Grade 8 math',[8],'Exponents and roots|Linear equations|Functions|Transformations|Pythagorean theorem'],
   ['algebra-1','Algebra 1',[8,9],''],
@@ -205,19 +204,16 @@ const SUB=[
   ['precalculus','Precalculus',[11,12],'Functions review|Trigonometry|Vectors|Complex numbers|Limits'],
   ['statistics','Statistics and probability',[11,12],'Displaying data|Summarizing data|Probability|Sampling|Inference']]},
  {id:'science',name:'Science',v:'--s',blurb:'How the living world, matter and energy work, with experiments you can follow on screen.',courses:[
-  ['earth-space','Earth and space science',[6],'Earth in space|Rocks and minerals|Plate tectonics|Weather and climate|Earth\'s resources'],
   ['life-science','Life science',[7],'Living things|Cells|Body systems|Genetics basics|Ecosystems'],
   ['physical-science','Physical science',[8],'Matter and its properties|Forces and motion|Energy|Waves|Chemical reactions'],
   ['biology','Biology',[9,10],''],
   ['chemistry','Chemistry',[10,11],'Atoms and the periodic table|Chemical bonds|Reactions and stoichiometry|Gases|Acids and bases'],
   ['physics','Physics',[11,12],'Motion in one and two dimensions|Newton\'s laws|Work and energy|Electricity|Waves and light']]},
  {id:'english',name:'English',v:'--e',blurb:'Reading closely, writing clearly and building the vocabulary to do both.',courses:[
-  ['reading-6','Reading and vocabulary',[6],'Finding the main idea|Context clues|Story elements|Informational texts|Word roots'],
   ['grammar-writing','Grammar and writing',[7,8],'Parts of speech|Sentence structure|Punctuation|Paragraphs|The argument essay'],
   ['literature','Literature',[9,10],'Short stories|Poetry|Drama|The novel|Writing about literature'],
   ['rhetoric','Essay writing and rhetoric',[11,12],'Rhetorical situation|Evidence and reasoning|Style and tone|Synthesis essays|Research writing']]},
  {id:'history',name:'History',v:'--h',blurb:'The people, places and ideas that shaped the world and how we govern ourselves.',courses:[
-  ['ancient-world','The ancient world',[6],'Early humans|Mesopotamia and Egypt|Ancient India and China|Ancient Greece|Rome'],
   ['medieval-world','The medieval world',[7],'Byzantium and Islam|Medieval Europe|African kingdoms|The Americas|Renaissance and Reformation'],
   ['us-history','US history',[8,11],'Colonies and revolution|The Constitution|Expansion and Civil War|Industrial America|The 20th century'],
   ['modern-world','Modern world history',[10],'Age of revolutions|Industrialization|Imperialism|World wars|The Cold War and after'],
@@ -247,7 +243,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 const SEED={'l-algebra-1-1-1':{s:'ma'},'l-algebra-1-1-2':{s:'ma'},'l-algebra-1-1-3':{s:'fa'},'l-algebra-1-1-4':{s:'fa'},'l-algebra-1-2-1':{s:'ma'},'l-algebra-1-2-2':{seen:1,ok:[1,1,0,0,0]},'l-biology-1-1':{s:'ma'},'l-biology-1-2':{s:'st'}};
 let P=store.get('stx-p',null)||JSON.parse(JSON.stringify(SEED));
-let G=store.get('stx-g',8);
+let G=store.get('stx-g',8);if(G<7)G=8;
 const save=()=>store.set('stx-p',P);
 const C={};SUB.forEach(s=>s.courses.forEach(c=>C[c[0]]={id:c[0],name:c[1],gr:c[2],sub:s,units:DETAIL[c[0]]||c[3].split('|').map(u=>[u,[u+': the big idea',u+': worked examples','Practice set','Unit quiz']])}));
 const grTxt=g=>g.length>1?`Grades ${g[0]} and ${g[1]}`:`Grade ${g[0]}`;
@@ -274,8 +270,8 @@ const card=(c,showSub)=>{const p=cProg(c);return `<a class="cc ${c.gr.includes(G
 function home(){
  const mine=Object.values(C).filter(c=>c.gr.includes(G));
  const c=C['algebra-1'],[u,k]=nextL(c),nl=lid(c.id,u,k);
- return `<section class="band hero"><div class="wrap"><div><h1>Free lessons for grades 6 to 12</h1><p style="margin-top:14px">Short videos, clear explanations and practice that tells you right away how you did. Pick your grade to see your courses first.</p></div>
- <div><div class="small" style="font-weight:700">I'm in grade <span class="chip">Guess: grade picker</span></div><div class="pick" role="group" aria-label="Your grade">${[6,7,8,9,10,11,12].map(g=>`<button data-g="${g}" aria-pressed="${g===G}">${g}</button>`).join('')}</div></div>
+ return `<section class="band hero"><div class="wrap"><div><h1>Free lessons for grades 7 to 12</h1><p style="margin-top:14px">Short videos, clear explanations and practice that tells you right away how you did. Pick your grade to see your courses first.</p></div>
+ <div><div class="small" style="font-weight:700">I'm in grade <span class="chip">Guess: grade picker</span></div><div class="pick" role="group" aria-label="Your grade">${[7,8,9,10,11,12].map(g=>`<button data-g="${g}" aria-pressed="${g===G}">${g}</button>`).join('')}</div></div>
  <nav class="desk" aria-label="Subjects">${SUB.map(s=>`<a class="obj" href="#${s.id}">${ART[s.id]}<b>${s.name}</b></a>`).join('')}</nav></div></section>
  <section class="band"><div class="wrap"><h2 style="margin-bottom:14px">Pick up where you left off</h2>
  <div class="cont" style="--c:var(--m)"><div class="thumb">${POSTER.slope}</div><div><div class="small mute">${c.name} · Unit ${u}: ${c.units[u-1][0]}</div><h3 style="margin:2px 0 4px">${c.units[u-1][1][k-1]}</h3><div class="small mute">Sample progress, stored in this browser</div></div><a class="btn" href="#${nl}">Continue</a></div></div></section>
@@ -288,7 +284,7 @@ function home(){
 function subjects(){return `<section class="band" style="background:var(--hi);color:var(--hiink)"><div class="wrap"><h1>All subjects</h1><p style="margin-top:10px;font-size:18px">${Object.keys(C).length} courses. Highlighted ones match grade ${G}.</p></div></section><section class="band"><div class="wrap">${SUB.map(s=>`<div style="margin-bottom:34px"><h2 style="margin-bottom:14px"><a href="#${s.id}" style="text-decoration:none;color:${subColor(s)}">${s.name}</a></h2><div class="row">${s.courses.map(c=>card(C[c[0]])).join('')}</div></div>`).join('')}</div></section>`}
 function subject(s){const cs=s.courses.map(c=>C[c[0]]);const ms=cs.filter(c=>c.gr[0]<=8),hs=cs.filter(c=>c.gr[0]>8);
  return `<section class="band subhead" style="--c:${subColor(s)}"><div class="wrap"><div><div class="crumb"><a href="#home">Home</a>›<a href="#subjects">Subjects</a></div><h1>${s.name}</h1><p style="margin-top:12px">${s.blurb}</p></div>${ART[s.id]}</div></section>
- <section class="band" style="--c:${subColor(s)}"><div class="wrap"><div class="grp">Middle school, grades 6 to 8</div><div class="row">${ms.map(c=>card(c)).join('')}</div><div class="grp">High school, grades 9 to 12</div><div class="row">${hs.map(c=>card(c)).join('')}</div></div></section>`}
+ <section class="band" style="--c:${subColor(s)}"><div class="wrap"><div class="grp">Middle school, grades 7 and 8</div><div class="row">${ms.map(c=>card(c)).join('')}</div><div class="grp">High school, grades 9 to 12</div><div class="row">${hs.map(c=>card(c)).join('')}</div></div></section>`}
 function course(c){const col=subColor(c.sub),p=cProg(c),[nu,nk]=nextL(c),full=!!DETAIL[c.id];
  return `<section class="band subhead" style="--c:${col}"><div class="wrap"><div><div class="crumb"><a href="#home">Home</a>›<a href="#${c.sub.id}">${c.sub.name}</a></div><h1>${c.name}</h1><p style="margin-top:12px">${grTxt(c.gr)} · ${c.units.length} units · ${c.units.reduce((a,u)=>a+u[1].length,0)} lessons</p><a class="btn" style="background:#fff;color:#15161d;margin-top:8px" href="#${lid(c.id,nu,nk)}">${p?'Continue':'Start course'}</a></div>${ART[c.sub.id]}</div></section>
  <section class="band" style="--c:${col}"><div class="wrap cwrap"><div>${full?'':`<p class="stub" style="margin-bottom:16px">This course is an outline. Unit names are real topics; the lessons inside use a placeholder pattern until content is written.</p>`}
