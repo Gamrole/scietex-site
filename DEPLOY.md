@@ -1,4 +1,4 @@
-# Putting Scietex Learn on scietex.com
+# Putting Scietex Academy on scietex.com
 
 The site is static files (index.html, 404.html, robots.txt, CNAME). Any static host works.
 robots.txt currently asks search engines not to index the site while it is a prototype.
