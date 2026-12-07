@@ -1,0 +1,79 @@
+<p>So far the fluids in this unit have been at rest. Now we let them move. Fluids flow because of differences in pressure: a fluid moves from a region of higher pressure towards a region of lower pressure. Wind, for example, is large masses of air moving from high-pressure to low-pressure areas of the atmosphere. In this section we describe the two main kinds of flow, define flow rate, derive the equation of continuity, and meet Bernoulli's principle. This reading follows textbook section 3.4 (pages 103–106).</p>
+
+<h3>Steady (laminar) and turbulent flow</h3>
+<h4>Steady flow</h4>
+<p>Flow is <b>steady</b>, or <b>laminar</b>, when each small piece of the fluid follows a smooth path and the paths of neighbouring pieces never cross (textbook Figure 3.22). The fluid moves in neat layers that slide past each other. In steady flow every particle that arrives at a given point has the same velocity as the ones before it. Laminar flow happens when the fluid moves slowly, especially through narrow pipes. Honey poured slowly from a spoon, or water trickling gently from a tap, are good examples.</p>
+<h4>Turbulent flow</h4>
+<p>Above a certain <b>critical speed</b>, the flow becomes <b>turbulent</b>: irregular and chaotic, full of small whirlpools called eddies. Neighbouring layers of fluid cross and mix in a zigzag way. Turbulence is likely when the fluid moves fast, especially through wide pipes. Think of a fast river around rocks, smoke rising smoothly from a candle and then suddenly breaking into swirls, or a tap turned on full.</p>
+<table class="stack"><tr><th></th><th>Laminar (steady)</th><th>Turbulent</th></tr>
+<tr><td>Paths of particles</td><td>Smooth, never cross</td><td>Irregular, cross and mix</td></tr>
+<tr><td>Velocity at a point</td><td>Constant in time</td><td>Changes all the time</td></tr>
+<tr><td>Usually happens when</td><td>Speed is low, pipe narrow</td><td>Speed is high, pipe wide</td></tr></table>
+
+<h3>Viscosity</h3>
+<p>When one solid slides over another, friction acts. In a fluid there is a similar internal friction between layers moving at different speeds. This is called <b>viscosity</b>. Honey and engine oil have high viscosity; water and air have low viscosity. Viscosity turns some of the fluid's kinetic energy into internal (thermal) energy, just as friction slows a block sliding on a rough floor. In this section we mostly treat fluids as having negligible viscosity.</p>
+
+<h3>Streamlines and tubes of flow</h3>
+<p>The path followed by a particle of fluid in steady flow is called a <b>streamline</b>. At every point, the particle's velocity is along the tangent to the streamline (textbook Figure 3.23). Where streamlines crowd together, the fluid is moving faster; where they spread apart, it is moving slower. A bundle of streamlines forms a <b>tube of flow</b>. In laminar flow no fluid crosses the sides of this tube; if it did, streamlines would cross and the flow would be turbulent.</p>
+
+<h3>Flow rate</h3>
+<p>The <b>flow rate</b> Q is the volume of fluid passing a point (through a given cross-section) per unit time (textbook Figure 3.24):</p>
+<div class="eq">Q = V / t</div>
+<p>The SI unit is m³/s. Litres per second (L/s) and litres per minute (L/min) are also common; 1 L = 10⁻³ m³.</p>
+<p>Flow rate is also linked to the speed of the fluid. In a time t, fluid moving at average speed v through a pipe of cross-section A travels a distance vt, so the volume passing is V = A v t. Dividing by t:</p>
+<div class="eq">Q = A v</div>
+<h4>Worked example 1: a water tank</h4>
+<p>A pump fills a 2000 L tank at an average rate of 12.0 L/min. How long does it take? t = V/Q = 2000 / 12.0 ≈ 167 min, about 2 hours 47 minutes.</p>
+<h4>Worked example 2: the heart</h4>
+<p>The heart pumps blood at roughly 5.0 L/min. How much blood does it pump in one year?</p>
+<ul>
+<li>Minutes in a year: 365 × 24 × 60 = 5.26 × 10⁵ min.</li>
+<li>V = Q t = 5.0 × 5.26 × 10⁵ = 2.63 × 10⁶ L = 2.63 × 10³ m³.</li>
+</ul>
+<p>That is enough to fill an Olympic swimming pool more than once.</p>
+
+<h3>The equation of continuity</h3>
+<p>Picture an incompressible fluid (one whose density cannot change) flowing through a pipe that gets narrower (textbook Figure 3.25). Fluid cannot pile up or disappear anywhere in the pipe, so in any given time the same volume must pass every cross-section. The flow rate Q is the same all along the pipe. For two points 1 and 2:</p>
+<div class="eq">A<sub>1</sub> v<sub>1</sub> = A<sub>2</sub> v<sub>2</sub></div>
+<p>This is the <b>equation of continuity</b>. A is the cross-sectional area and v the average speed at each point. Where the pipe is narrow, the fluid goes fast; where it is wide, the fluid goes slow. For a round pipe A = πr², so the speed changes with the square of the radius: halve the radius and the speed becomes four times larger.</p>
+<p>Everyday examples: putting your thumb over the end of a hose makes the water spray faster and farther; a wide, slow river speeds up where its banks narrow; blood moves slowly in the huge total cross-section of the capillaries and faster in the aorta. (The PhET "Fluid Pressure and Flow" simulation lets you see this.)</p>
+<p>Liquids are nearly incompressible, so the equation works well for all liquids. Gases can be squeezed, so it must be used with care for gases that are being compressed or expanded.</p>
+<h4>Worked example 3: hose and nozzle</h4>
+<p>A garden hose of radius 1.00 cm is fitted with a nozzle of radius 0.300 cm. Water flows at 0.400 L/s. Find the speed (a) in the hose and (b) in the nozzle.</p>
+<ul>
+<li>Q = 0.400 L/s = 4.00 × 10⁻⁴ m³/s.</li>
+<li>(a) A<sub>1</sub> = π(0.0100)² = 3.14 × 10⁻⁴ m². v<sub>1</sub> = Q/A<sub>1</sub> = 4.00 × 10⁻⁴ / 3.14 × 10⁻⁴ ≈ 1.27 m/s.</li>
+<li>(b) Using continuity: v<sub>2</sub> = v<sub>1</sub>(A<sub>1</sub>/A<sub>2</sub>) = v<sub>1</sub>(r<sub>1</sub>/r<sub>2</sub>)² = 1.27 × (1.00/0.300)² ≈ 14.1 m/s.</li>
+</ul>
+<p>The radius ratio is 3.33, so the speed goes up by 3.33² ≈ 11 times.</p>
+
+<h3>Bernoulli's principle</h3>
+<p>Hold a sheet of paper by one edge just under your lips so it droops (textbook Figure 3.26), then blow across the top of it. Instead of being pushed down, the paper rises. The fast-moving air above the paper pushes on it with less pressure than the still air below.</p>
+<p><b>Bernoulli's principle:</b> the pressure a fluid exerts on a surface decreases as the speed of the fluid moving across that surface increases.</p>
+<p>Combined with continuity this gives a useful rule: where a pipe narrows, the fluid speeds up and its pressure drops. (A full equation version of this idea, Bernoulli's equation, links pressure, speed and height; the textbook keeps to the principle at this level.)</p>
+<h4>Bernoulli in living things</h4>
+<ul>
+<li><b>Blood flow:</b> the pressure of blood against a vessel wall depends on how fast it moves; faster-moving blood presses less on the wall.</li>
+<li><b>Snoring:</b> air rushing through the narrow gap above the soft palate (at the back of the roof of the mouth) has lower pressure than the still air beneath it. The higher pressure below pushes the palate shut, the airflow stops, the pressures even out and the passage opens again. This rapid opening and closing makes the snoring sound (textbook Figure 3.27).</li>
+<li><b>Music:</b> pressure differences from moving air are also essential in wind instruments such as the washint (flute).</li>
+</ul>
+
+<h3>Check your understanding</h3>
+<ul>
+<li>Describe two differences between laminar and turbulent flow, with an example of each.</li>
+<li>What is viscosity, and what happens to the kinetic energy it removes?</li>
+<li>Water flows at 3.0 m/s through a pipe of cross-section 0.020 m². What is the flow rate? (Answer: 0.060 m³/s.)</li>
+<li>A pipe's radius halves. By what factor does the water speed change? (Answer: it becomes 4 times larger.)</li>
+<li>Why does a sheet of paper rise when you blow over it?</li>
+</ul>
+
+<h3>Summary</h3>
+<ul>
+<li>Fluids flow from high pressure to low pressure.</li>
+<li>Laminar (steady) flow: smooth layers, paths never cross, at low speed. Turbulent flow: irregular eddies, above a critical speed.</li>
+<li>Viscosity is internal friction in a fluid; it turns kinetic energy into internal energy.</li>
+<li>A streamline is the path of a fluid particle; velocity is tangent to it.</li>
+<li>Flow rate Q = V/t = Av, measured in m³/s.</li>
+<li>Equation of continuity for an incompressible fluid: A<sub>1</sub>v<sub>1</sub> = A<sub>2</sub>v<sub>2</sub>; narrower means faster.</li>
+<li>Bernoulli's principle: faster-moving fluid exerts lower pressure.</li>
+</ul>
