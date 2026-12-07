@@ -1,0 +1,79 @@
+<p>The electricity from a power station leaves at hundreds of thousands of volts, but the socket in your home gives 220 V, and your phone battery charges at about 5 V. The device that changes one voltage into another is the <b>transformer</b>. This section explains how it works, how to calculate its output, and where you find transformers in everyday life. This reading follows textbook section 4.6 (pages 131–133).</p>
+
+<h3>What a transformer does</h3>
+<p>A <b>transformer</b> is an electrical device that transfers electrical energy from one circuit to another by <b>electromagnetic induction</b>. It is used to:</p>
+<ul>
+<li><b>step up</b> a voltage: a <b>step-up transformer</b> turns a low input (primary) voltage into a higher output (secondary) voltage;</li>
+<li><b>step down</b> a voltage: a <b>step-down transformer</b> turns a high input voltage into a lower output voltage.</li>
+</ul>
+<p>It changes the voltage without changing the <b>frequency</b> of the supply (textbook Figure 4.13).</p>
+
+<h3>How it is built</h3>
+<p>A transformer is simply two coils of insulated wire wound on the same iron core (textbook Figure 4.14). The core is often a square ring, with the coils on opposite sides.</p>
+<ul>
+<li>The <b>primary coil</b> (N<sub>P</sub> turns) is connected to the input supply.</li>
+<li>The <b>secondary coil</b> (N<sub>S</sub> turns) is connected to the output.</li>
+<li>The two coils are <b>not</b> connected electrically. They are linked only <b>magnetically</b>, through the core, which guides the magnetic flux of one coil through the other.</li>
+</ul>
+
+<h3>How it works</h3>
+<ol>
+<li>The primary coil is fed with <b>alternating current (AC)</b>, a current whose size and direction keep changing at a fixed frequency (50 Hz in Ethiopia).</li>
+<li>This changing current makes a magnetic flux in the core that also keeps changing in size and direction.</li>
+<li>The core carries this changing flux through the secondary coil.</li>
+<li>By Faraday's law, the changing flux induces an alternating emf in the secondary coil.</li>
+</ol>
+<p>Because induction needs a <i>changing</i> flux, a transformer does <b>not work with steady direct current (DC)</b>. A battery connected to the primary would make a constant flux, so no emf would be induced in the secondary (except for a brief moment when the current is switched on or off).</p>
+
+<h3>The turns ratio</h3>
+<p>Each turn of both coils has the same changing flux through it, so each turn has the same emf. The voltage on each coil is therefore proportional to its number of turns:</p>
+<div class="eq">V<sub>S</sub> / V<sub>P</sub> = N<sub>S</sub> / N<sub>P</sub></div>
+<p>N<sub>P</sub>/N<sub>S</sub> is called the <b>turns ratio</b> (or ratio of transformation).</p>
+<ul>
+<li>If N<sub>S</sub> &gt; N<sub>P</sub>, the voltage goes up: <b>step-up</b>.</li>
+<li>If N<sub>S</sub> &lt; N<sub>P</sub>, the voltage goes down: <b>step-down</b>.</li>
+</ul>
+
+<h3>Power, current and efficiency</h3>
+<p>A transformer cannot create energy. In an ideal (100% efficient) transformer, the power out equals the power in:</p>
+<div class="eq">V<sub>P</sub> I<sub>P</sub> = V<sub>S</sub> I<sub>S</sub> &nbsp;&nbsp;⇒&nbsp;&nbsp; I<sub>S</sub> / I<sub>P</sub> = N<sub>P</sub> / N<sub>S</sub></div>
+<p>So when the voltage is stepped up, the current is stepped down by the same factor, and vice versa. This is why power lines use very high voltages: the same power can be sent with a much smaller current, and a smaller current wastes far less energy heating the wires.</p>
+<p>Real transformers lose a little energy as heat in the coils and core. Their <b>efficiency</b> is:</p>
+<div class="eq">η = (output power / input power) × 100%</div>
+<p>Large transformers running at a steady AC voltage and frequency can reach about 98% efficiency.</p>
+
+<h3>Worked examples</h3>
+<h4>Worked example 1: a step-up transformer</h4>
+<p>A transformer has 400 primary turns and 6000 secondary turns. The input is 220 V. What is the output? V<sub>S</sub> = V<sub>P</sub>(N<sub>S</sub>/N<sub>P</sub>) = 220 × 6000/400 = 3300 V. It is a step-up transformer.</p>
+<h4>Worked example 2: currents in a step-down transformer</h4>
+<p>A transformer has 1500 primary turns and 500 secondary turns. The primary current is 2.0 A. Assuming it is ideal, what is the secondary current? I<sub>S</sub> = I<sub>P</sub>(N<sub>P</sub>/N<sub>S</sub>) = 2.0 × 1500/500 = 6.0 A. The voltage is divided by 3, so the current is multiplied by 3.</p>
+<h4>Worked example 3: turns ratio for a charger</h4>
+<p>What turns ratio steps 220 V down to 11 V? N<sub>P</sub>/N<sub>S</sub> = 220/11 = 20, so the primary needs 20 times as many turns as the secondary.</p>
+<h4>Worked example 4: efficiency</h4>
+<p>A transformer takes in 500 W and delivers 485 W. η = 485/500 × 100% = 97%. The missing 15 W becomes heat.</p>
+
+<h3>Transformers in everyday life</h3>
+<p>Transformers are found throughout electricity generation, transmission and distribution, and inside many appliances.</p>
+<ul>
+<li><b>Phone and laptop chargers</b> (textbook Figures 4.15 and 4.16): the wall socket's 220 V would destroy the low-voltage electronics in a phone or laptop, so the charger steps it down to a safe low voltage. It also contains a <b>rectifier</b> that converts the AC to the DC that batteries need (you will study rectifiers in Unit 5).</li>
+<li><b>Microwave ovens</b> use a step-up transformer to produce the high voltage needed to make microwaves.</li>
+<li><b>Power grid:</b> step-up transformers at power stations raise the voltage for long-distance lines; step-down transformers at substations and on poles near homes bring it back down to 220 V.</li>
+</ul>
+
+<h3>Check your understanding</h3>
+<ul>
+<li>A transformer has 1200 primary loops and 1000 secondary loops; the primary current is 4 A. Find the secondary current. (Answer: 4.8 A.)</li>
+<li>What turns ratio steps 110 V down to 20 V? (Answer: 5.5 : 1.)</li>
+<li>Explain why a transformer cannot change the voltage of a DC supply.</li>
+<li>Why is electricity sent across the country at very high voltage?</li>
+<li>What two jobs does a phone charger do?</li>
+</ul>
+
+<h3>Summary</h3>
+<ul>
+<li>A transformer transfers energy between two coils on a shared iron core by electromagnetic induction. It steps voltage up or down without changing frequency.</li>
+<li>It needs AC; a steady DC gives no changing flux and so no output.</li>
+<li>V<sub>S</sub>/V<sub>P</sub> = N<sub>S</sub>/N<sub>P</sub>. For an ideal transformer V<sub>P</sub>I<sub>P</sub> = V<sub>S</sub>I<sub>S</sub>.</li>
+<li>Efficiency η = output power/input power × 100%, up to about 98%.</li>
+<li>Uses: power grid, chargers (with a rectifier), microwave ovens.</li>
+</ul>
