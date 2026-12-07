@@ -519,7 +519,7 @@ function lesson(id){const {c,u,k}=parseL(id);if(!c||!c.units[u-1]||!c.units[u-1]
  <aside class="side"><div class="panel"><div class="small mute">Unit ${u}</div><h3 style="margin-bottom:8px">${c.units[u-1][0]}</h3><div class="uplist">${up.map((l,j)=>{const lj=lid(c.id,u,j+1);return `<a href="#${lj}" class="${j+1===k?'cur':''}"><span class="dot ${stat(lj)}"></span>${l}</a>`}).join('')}</div></div></aside></div></section>`}
 function notFound(){return `<section class="band"><div class="wrap"><h1>Page not found</h1><p style="margin-top:12px"><a href="#home">Back to home</a></p></div></section>`}
 /* lesson behaviours */
-function loadRead(id){const L=LES[id],el=$('#rd');if(!L||!L.rf||!el)return;fetch('lessons/'+id+'.html').then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{if(location.hash.slice(1)===id)el.innerHTML=t}).catch(()=>{if(location.hash.slice(1)===id)el.innerHTML=L.read})}
+function loadRead(id){const L=LES[id],el=$('#rd');if(!L||!L.rf||!el)return;if(!window.fetch){el.innerHTML=L.read;return}fetch('lessons/'+id+'.html').then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{if(location.hash.slice(1)===id)el.innerHTML=t}).catch(()=>{if(location.hash.slice(1)===id)el.innerHTML=L.read})}
 function frac(a,b){const g=(x,y)=>y?g(y,x%y):x;const d=Math.abs(g(a,b))||1;return b/d===1?String(a/d):`${a/d}/${b/d}`}
 function bindSlope(){const s=$('#sl');if(!s)return;const run=$('#run'),rise=$('#rise');
  const draw=()=>{const W=s.clientWidth,H=s.clientHeight,n=Math.min(W,H)-40,ox=(W-n)/2+10,oy=(H-n)/2+10,X=x=>ox+x*n/10,Y=y=>oy+n-y*n/10,r=+run.value,i=+rise.value,ax=1,ay=2,bx=ax+r,by=ay+i,m=i/r;
