@@ -1,0 +1,79 @@
+<p>In the last section we described rotation: how fast an object turns and how quickly that changes. Now we ask <i>why</i> it turns. In straight-line motion, a force causes acceleration. In rotation, the role of force is played by <b>torque</b>, and the role of mass is played by <b>moment of inertia</b>. Together they give a rotational version of Newton's second law.</p>
+
+<h3>Torque: the turning effect of a force</h3>
+<p>Think about opening a door. Pushing near the hinge barely moves it; pushing at the handle swings it easily; pushing straight towards the hinge does nothing at all. The turning effect depends on three things: the size of the force F, the distance r from the axis (pivot) to where the force acts, and the angle θ between r and F. The <b>torque</b> τ (tau) is:</p>
+<div class="eq">τ = r F sin θ</div>
+<ul>
+<li>The SI unit of torque is the <b>newton-metre (N·m)</b>.</li>
+<li>Torque is greatest when the force is at right angles to r (sin 90° = 1).</li>
+<li>Torque is zero when the force points straight along r, towards or away from the axis (sin 0° = 0).</li>
+<li>The quantity r sin θ is the perpendicular distance from the axis to the line of the force, called the <b>lever arm</b> or moment arm. So τ = F × lever arm.</li>
+</ul>
+
+<h4>Direction of torque</h4>
+<p>Torque is a vector that points along the axis of rotation, found with the right-hand rule: curl your fingers in the direction the force tends to turn the object, and your thumb points in the direction of the torque. In flat problems we simply call anticlockwise torques <b>positive</b> and clockwise torques <b>negative</b>.</p>
+
+<h4>Worked example 1: net torque</h4>
+<p>A bar is pivoted at O. Three forces act on it: 12 N at 2.0 m from O, at right angles, turning it clockwise; 10 N at 3.0 m, at right angles, turning it anticlockwise; and 20 N at 4.0 m, at 30° to the bar, turning it anticlockwise.</p>
+<p>τ₁ = −(2.0 × 12) = −24 N·m (clockwise)</p>
+<p>τ₂ = +(3.0 × 10) = +30 N·m</p>
+<p>τ₃ = +(4.0 × 20 × sin 30°) = +40 N·m</p>
+<p>Net torque = −24 + 30 + 40 = <b>+46 N·m</b>, so the bar turns anticlockwise.</p>
+
+<h3>Moment of inertia: rotational inertia</h3>
+<p>Mass measures how hard it is to change an object's straight-line motion. The <b>moment of inertia</b> I measures how hard it is to change its rotation. The larger I is, the more an object resists speeding up or slowing down its spin.</p>
+<p>For a single small mass m moving in a circle of radius r around an axis:</p>
+<div class="eq">I = m r²</div>
+<p>For several masses, add up the contribution of each:</p>
+<div class="eq">I = Σ mᵢ rᵢ² = m₁r₁² + m₂r₂² + m₃r₃² + …</div>
+<ul>
+<li>The unit of moment of inertia is <b>kg·m²</b>.</li>
+<li>Moment of inertia is a scalar.</li>
+<li>It depends not only on the mass but on <b>where the mass is</b> relative to the axis. Because r is squared, mass far from the axis counts much more than mass near it.</li>
+<li>The same object has different moments of inertia about different axes.</li>
+</ul>
+<p>This is why a figure skater spins faster when she pulls her arms in: her moment of inertia drops. It is also why a tightrope walker carries a long pole: its large moment of inertia makes it harder for the walker to topple.</p>
+
+<h4>Worked example 2: three particles</h4>
+<p>Three small masses are fixed on a light rod that turns about an axis through one end: 2 kg at 0.5 m, 1 kg at 1.0 m and 3 kg at 2.0 m from the axis.</p>
+<p>I = 2 × 0.5² + 1 × 1.0² + 3 × 2.0² = 0.5 + 1 + 12 = <b>13.5 kg·m²</b>.</p>
+<p>Notice how the 3 kg mass, being farthest out, contributes almost all of it.</p>
+
+<h3>Newton's second law for rotation</h3>
+<p>When several forces act on a rotating object, add their torques with signs to get the net torque, Στ. By analogy with F = ma, replacing force with torque, mass with moment of inertia, and linear acceleration with angular acceleration:</p>
+<div class="eq">Στ = I α</div>
+<p>The angular acceleration of an object is directly proportional to the net torque on it and inversely proportional to its moment of inertia. A larger torque spins it up faster; a larger moment of inertia makes it respond more slowly.</p>
+
+<table class="stack" style="width:100%;border-collapse:collapse;margin:10px 0"><thead><tr><th style="text-align:left">Linear</th><th style="text-align:left">Rotational</th></tr></thead><tbody>
+<tr><td>force F</td><td>torque τ</td></tr>
+<tr><td>mass m</td><td>moment of inertia I</td></tr>
+<tr><td>acceleration a</td><td>angular acceleration α</td></tr>
+<tr><td>F = m a</td><td>τ = I α</td></tr>
+</tbody></table>
+
+<h4>Worked example 3: finding moment of inertia</h4>
+<p>A torque of 30 N·m gives a wheel an angular acceleration of 12 rad/s². Its moment of inertia is I = τ ÷ α = 30 ÷ 12 = <b>2.5 kg·m²</b>.</p>
+
+<h4>Worked example 4: a motor and flywheel</h4>
+<p>A motor gives a constant torque of 60 N·m to a flywheel with I = 0.2 kg·m². The motor's maximum speed is 120 rad/s.</p>
+<p>(a) Angular acceleration: α = 60 ÷ 0.2 = <b>300 rad/s²</b>.</p>
+<p>(b) Time to reach full speed from rest: t = (ω − ω₀) ÷ α = 120 ÷ 300 = <b>0.4 s</b>.</p>
+
+<h4>Worked example 5: a disc speeding up</h4>
+<p>A disc with I = 3 kg·m² speeds up from 4 rad/s to 10 rad/s under a net torque of 9 N·m. How long does this take?</p>
+<p>α = 9 ÷ 3 = 3 rad/s², so t = (10 − 4) ÷ 3 = <b>2 s</b>.</p>
+
+<h3>Everyday torque</h3>
+<ul>
+<li>A long spanner loosens a stiff nut more easily than a short one, because the lever arm is longer.</li>
+<li>Door handles are placed far from the hinges for the same reason.</li>
+<li>Pedalling a bicycle is easiest when the pedal is horizontal, where your downward push is perpendicular to the crank.</li>
+<li>A seesaw balances when the clockwise and anticlockwise torques are equal, so a lighter child must sit farther from the pivot.</li>
+</ul>
+
+<h3>Summary</h3>
+<ul>
+<li>Torque is the turning effect of a force: τ = rF sin θ, in N·m. Anticlockwise is positive, clockwise negative.</li>
+<li>Moment of inertia measures resistance to changes in rotation: I = Σ m r², in kg·m². It depends on how mass is distributed around the axis.</li>
+<li>Newton's second law for rotation: Στ = I α.</li>
+</ul>

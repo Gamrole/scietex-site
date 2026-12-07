@@ -1,0 +1,92 @@
+<p><b>Rotational motion</b> is the motion of an object turning in a circle around a fixed line called the <b>axis of rotation</b>. The Earth spinning on its axis, a ceiling fan, the flywheel of a sewing machine and the wheels of a car are all examples. An object can turn in two senses: <b>clockwise</b> or <b>anticlockwise</b> (also called counterclockwise).</p>
+<p>In this section we describe rotation with angles instead of distances, define angular velocity and angular acceleration, derive the equations for constant angular acceleration, and connect angular quantities to the ordinary linear speed and acceleration of points on the object.</p>
+
+<h3>Rigid bodies</h3>
+<p>We study <b>rigid bodies</b>: objects whose shape never changes. However large the forces on them, the distance between any two of their particles stays the same. Real wheels and discs are very nearly rigid. Because a rigid body cannot bend, every particle in it turns through the same angle in the same time, so a single angle describes the rotation of the whole object.</p>
+
+<h3>Angular displacement</h3>
+<p>Picture a compact disc spinning about an axis through its centre O. A particle P on the disc stays at a fixed distance r from O and moves around a circle of radius r. As P moves from point A to point B, the line from O to P sweeps through an angle Δθ. This angle is the <b>angular displacement</b> of the disc.</p>
+<p>Angles in rotation are usually measured in <b>radians</b>. One radian is the angle at the centre of a circle when the arc length equals the radius. A full turn is 2π radians:</p>
+<div class="eq">1 revolution = 360° = 2π rad &nbsp;&nbsp;&nbsp; 1 rad ≈ 57.3°</div>
+<p>To convert revolutions to radians, multiply by 2π. To convert degrees to radians, multiply by π/180.</p>
+
+<h3>Angular velocity</h3>
+<p>A disc spinning quickly turns through a large angle in a short time; a slow one takes longer. The <b>average angular velocity</b> ω (omega) is the angular displacement divided by the time taken:</p>
+<div class="eq">ω(av) = Δθ ÷ Δt &nbsp;&nbsp;&nbsp; (unit: rad/s)</div>
+<p>Rotation rates are often given in revolutions per minute (rpm). To convert: ω (rad/s) = rpm × 2π ÷ 60. For example, 600 rpm = 600 × 2π ÷ 60 ≈ 62.8 rad/s.</p>
+
+<h3>Angular acceleration</h3>
+<p>If the angular velocity changes from ω₀ to ω in a time Δt, the object has an <b>angular acceleration</b> α (alpha):</p>
+<div class="eq">α = (ω − ω₀) ÷ Δt &nbsp;&nbsp;&nbsp; (unit: rad/s²)</div>
+
+<h3>Direction of ω and α</h3>
+<p>Angular velocity and angular acceleration are vectors. For rotation about a fixed axis, their direction is taken <b>along the axis</b>, given by the <b>right-hand rule</b>: curl the fingers of your right hand in the direction of rotation and your thumb points in the direction of ω. A wheel turning anticlockwise as you look at it has ω pointing towards you.</p>
+<p>α points the same way as ω when the rotation is speeding up, and the opposite way when it is slowing down.</p>
+
+<h3>Equations for constant angular acceleration</h3>
+<p>When α is constant, rotation obeys equations that look exactly like the equations of motion in a straight line. Starting from the definition of α:</p>
+<div class="eq">ω = ω₀ + α t</div>
+<p>For constant α, the average angular velocity is halfway between the start and end values, ω(av) = (ω₀ + ω) ÷ 2, so Δθ = ½ (ω₀ + ω) t. Substituting ω = ω₀ + αt gives:</p>
+<div class="eq">Δθ = ω₀ t + ½ α t²</div>
+<p>Eliminating t between these two equations gives a third that needs no time:</p>
+<div class="eq">ω² = ω₀² + 2 α Δθ</div>
+
+<h4>Comparing linear and angular motion</h4>
+<table class="stack" style="width:100%;border-collapse:collapse;margin:10px 0"><thead><tr><th style="text-align:left">Linear motion</th><th style="text-align:left">Rotational motion</th></tr></thead><tbody>
+<tr><td>displacement Δs</td><td>angular displacement Δθ</td></tr>
+<tr><td>velocity v</td><td>angular velocity ω</td></tr>
+<tr><td>acceleration a</td><td>angular acceleration α</td></tr>
+<tr><td>v = v₀ + a t</td><td>ω = ω₀ + α t</td></tr>
+<tr><td>Δs = v₀ t + ½ a t²</td><td>Δθ = ω₀ t + ½ α t²</td></tr>
+<tr><td>v² = v₀² + 2 a Δs</td><td>ω² = ω₀² + 2 α Δθ</td></tr>
+</tbody></table>
+
+<h4>Worked example 1</h4>
+<p>A wheel's angular speed changes from 20 rad/s to 40 rad/s in 4 s. Its average angular velocity is (20 + 40) ÷ 2 = <b>30 rad/s</b>, and its angular acceleration is (40 − 20) ÷ 4 = <b>5 rad/s²</b>.</p>
+
+<h4>Worked example 2</h4>
+<p>A wheel starts at 8 rad/s and accelerates at 2 rad/s². (a) How many revolutions does it make in 20 s? (b) How fast is it turning at 10 s?</p>
+<p>(a) Δθ = 8 × 20 + ½ × 2 × 20² = 160 + 400 = 560 rad. In revolutions: 560 ÷ 2π ≈ <b>89 rev</b>.</p>
+<p>(b) ω = 8 + 2 × 10 = <b>28 rad/s</b>.</p>
+
+<h4>Worked example 3</h4>
+<p>A wheel starts at 4 rad/s with a constant angular acceleration of 2 rad/s². How fast is it turning after 50 revolutions?</p>
+<p>Δθ = 50 × 2π ≈ 314 rad. Then ω² = 4² + 2 × 2 × 314 = 16 + 1256 = 1272, so ω ≈ <b>35.7 rad/s</b>.</p>
+
+<h3>Linking angular and linear quantities</h3>
+<p>Every particle of a rotating rigid body moves in a circle around the axis. If a point at radius r turns through an angle θ (in radians), it travels an arc length:</p>
+<div class="eq">s = r θ</div>
+<p>Dividing by time gives the <b>tangential speed</b> of the point, its speed along the circle. Its velocity is always tangent to the circle:</p>
+<div class="eq">v = r ω</div>
+<p>All points of a rigid body share the same ω, but they do <i>not</i> share the same speed: points farther from the axis move faster. The rim of a spinning wheel moves much faster than a point near the hub.</p>
+<p>In the same way, the <b>tangential acceleration</b> of a point is linked to the angular acceleration:</p>
+<div class="eq">a(t) = r α</div>
+<p>These relationships only work with angles in radians.</p>
+
+<h4>Worked example 4: a bicycle</h4>
+<p>A bicycle wheel of radius 0.35 m turns at 20 rad/s. The bicycle's speed equals the speed of the rim: v = 0.35 × 20 = <b>7 m/s</b>.</p>
+
+<h4>Worked example 5: a pulley</h4>
+<p>A rope is wound around a pulley of radius 0.25 m. How many turns of the pulley lift a bucket by 10 m? The rope that winds on equals the rise of the bucket, so θ = s ÷ r = 10 ÷ 0.25 = 40 rad, which is 40 ÷ 2π ≈ <b>6.4 revolutions</b>.</p>
+
+<h4>Worked example 6: from car to wheel</h4>
+<p>A car speeds up from 15 m/s to 25 m/s in 5 s. Its wheels have a radius of 0.3 m. The tangential acceleration of the rim equals the car's acceleration: a = (25 − 15) ÷ 5 = 2 m/s². So the wheels' angular acceleration is α = a ÷ r = 2 ÷ 0.3 ≈ <b>6.7 rad/s²</b>.</p>
+
+<h4>Worked example 7: two points on a disc</h4>
+<p>Points A and B on a disc are 10 cm and 30 cm from the centre. The disc speeds up from rest to 12 rad/s in 3 s. Both points have the same angular acceleration, α = 12 ÷ 3 = 4 rad/s². Their tangential accelerations differ: a(A) = 0.10 × 4 = 0.4 m/s² and a(B) = 0.30 × 4 = 1.2 m/s². The outer point accelerates three times as much.</p>
+
+<h3>Check your understanding</h3>
+<ul>
+<li>What is the angular speed of a clock's second hand? (One turn in 60 s: 2π ÷ 60 ≈ 0.105 rad/s.) As you face the clock, ω points into the wall, since the hand turns clockwise.</li>
+<li>A wheel turns anticlockwise in a horizontal plane and is slowing down. Which way do ω and α point? (ω points up; α points down.)</li>
+<li>Do all points on a turning wheel have the same angular speed? (Yes.) The same linear speed? (No: v = rω grows with r.)</li>
+</ul>
+
+<h3>Summary</h3>
+<ul>
+<li>Rotation is described by angular displacement θ (rad), angular velocity ω (rad/s) and angular acceleration α (rad/s²).</li>
+<li>1 rev = 2π rad; ω = rpm × 2π ÷ 60.</li>
+<li>For constant α: ω = ω₀ + αt, Δθ = ω₀t + ½αt², ω² = ω₀² + 2αΔθ.</li>
+<li>For a point at radius r: s = rθ, v = rω, a(t) = rα.</li>
+<li>The direction of ω follows the right-hand rule along the axis.</li>
+</ul>
