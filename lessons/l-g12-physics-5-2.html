@@ -1,0 +1,74 @@
+<p>Join a piece of P-type semiconductor to a piece of N-type and you get one of the most useful devices ever made: the <b>diode</b>. A diode lets current flow one way but blocks it the other way, like a one-way valve for electricity. This section explains how a P-N junction forms, how its symbol is drawn, what happens under forward and reverse bias, and how to read its current–voltage graph. This reading follows textbook section 5.2 (pages 147–149).</p>
+
+<h3>What is a diode?</h3>
+<p>A <b>diode</b> is a two-terminal electronic component that conducts current in one direction only and blocks it in the reverse direction. Diodes can be made from several materials, including silicon, germanium and gallium arsenide. The most common type is the semiconductor <b>P-N junction diode</b>, made by joining P-type and N-type material in one crystal (textbook Figure 5.4).</p>
+
+<h3>The depletion region and barrier potential</h3>
+<p>The N side has many free electrons and the P side has many holes. When the junction forms:</p>
+<ol>
+<li>Some free electrons near the junction <b>diffuse</b> across from the N side to the P side, where they fall into holes (they <b>recombine</b>).</li>
+<li>Each electron that fills a hole on the P side turns the acceptor atom there into a fixed <b>negative ion</b>.</li>
+<li>Each electron that left the N side leaves behind a fixed <b>positive ion</b> (a donor atom that has lost its extra electron).</li>
+</ol>
+<p>The result is a narrow zone on both sides of the junction that has almost no free electrons or holes. It is called the <b>depletion region</b> (or depletion layer).</p>
+<p>The positive ions on the N side and negative ions on the P side create an electric field across the depletion region. This field pushes back against any more electrons trying to cross, so diffusion soon stops. The potential difference across the depletion region is the <b>barrier potential</b>: the voltage needed to push charge carriers across the junction. It depends on the material:</p>
+<div class="eq">about 0.7 V for silicon &nbsp;&nbsp;|&nbsp;&nbsp; about 0.3 V for germanium</div>
+
+<h3>The diode symbol</h3>
+<p>A diode is drawn as a triangle pointing at a short bar (textbook Figure 5.5). The arrowhead points in the direction that <b>conventional current</b> can flow.</p>
+<ul>
+<li>The <b>anode</b> (triangle side) is the P side.</li>
+<li>The <b>cathode</b> (bar side) is the N side. On a real diode the cathode end is usually marked with a painted band.</li>
+</ul>
+
+<h3>Biasing a diode</h3>
+<p>Applying a DC voltage across a diode is called <b>biasing</b>. With no external voltage it is at <b>zero bias</b>. There are two ways to connect it.</p>
+<h4>Forward bias</h4>
+<p>Connect the <b>positive</b> terminal of the battery to the <b>P side</b> and the <b>negative</b> terminal to the <b>N side</b> (textbook Figure 5.6).</p>
+<ul>
+<li>The negative terminal repels electrons in the N region towards the junction.</li>
+<li>The positive terminal repels holes in the P region towards the junction.</li>
+<li>The depletion region becomes very <b>thin</b>, and once the applied voltage beats the barrier potential, carriers flood across.</li>
+<li>The diode has a <b>low resistance</b> and a <b>large current</b> flows.</li>
+</ul>
+<h4>Reverse bias</h4>
+<p>Connect the <b>negative</b> terminal to the <b>P side</b> and the <b>positive</b> terminal to the <b>N side</b> (textbook Figure 5.7).</p>
+<ul>
+<li>The positive terminal pulls the free electrons of the N side away from the junction.</li>
+<li>The negative terminal pulls the holes of the P side away from the junction.</li>
+<li>The depletion region becomes <b>wider</b>, blocking the flow of majority carriers.</li>
+<li>The diode has a <b>very high resistance</b> and almost no current flows.</li>
+</ul>
+<p>Both conditions are useful: forward and reverse-biased junctions are found in computer chips, solar cells and many other devices.</p>
+<table class="stack"><tr><th></th><th>Forward bias</th><th>Reverse bias</th></tr>
+<tr><td>Battery + connected to</td><td>P side (anode)</td><td>N side (cathode)</td></tr>
+<tr><td>Depletion region</td><td>Narrows</td><td>Widens</td></tr>
+<tr><td>Resistance</td><td>Low</td><td>Very high</td></tr>
+<tr><td>Current</td><td>Large (above about 0.7 V for Si)</td><td>Tiny leakage current</td></tr></table>
+
+<h3>The current–voltage (I–V) characteristic</h3>
+<p>The I–V graph of a diode (textbook Figure 5.8) shows how the current through it depends on the voltage across it.</p>
+<h4>Forward direction</h4>
+<p>At first, as the forward voltage rises from zero, almost no current flows. When the voltage reaches the <b>cut-in voltage</b> (also called the knee or threshold voltage: about 0.7 V for silicon, 0.3 V for germanium), the current starts to increase very rapidly. Above it the diode behaves almost like a short circuit, so a <b>resistor is always placed in series</b> with a diode to limit the current and stop the diode overheating.</p>
+<h4>Reverse direction</h4>
+<p>In reverse bias only a very small current flows. It is called the <b>reverse</b> or <b>leakage current</b> and is carried by the few minority carriers. If the reverse voltage is made too large, the diode reaches its <b>breakdown voltage</b>, and the reverse current suddenly increases sharply. An ordinary diode can be destroyed by this.</p>
+<h4>Worked example: choosing a series resistor</h4>
+<p>A silicon diode is forward-biased by a 6.0 V battery through a resistor. The current must be 20 mA. Taking 0.7 V across the diode, the resistor has 6.0 − 0.7 = 5.3 V across it, so R = 5.3 V / 0.020 A = 265 Ω. A standard 270 Ω resistor would be used.</p>
+
+<h3>Check your understanding</h3>
+<ul>
+<li>What is the depletion region, and what causes it? (Hint: recombination of electrons and holes at the junction.)</li>
+<li>True or false: under forward bias the resistance is low and the current is high. (Answer: true.)</li>
+<li>What are the charge carriers in a P-N junction diode? (Answer: electrons and holes.)</li>
+<li>Explain the difference between forward and reverse bias.</li>
+<li>What does a diode's characteristic curve show the relationship between? (Answer: current and voltage.)</li>
+</ul>
+
+<h3>Summary</h3>
+<ul>
+<li>A diode conducts in one direction only. A P-N junction diode is made by joining P-type and N-type semiconductor.</li>
+<li>Electrons diffuse across the junction and recombine with holes, leaving a depletion region of fixed ions and a barrier potential (Si about 0.7 V, Ge about 0.3 V).</li>
+<li>Symbol: arrow points the way conventional current flows, from anode (P) to cathode (N).</li>
+<li>Forward bias (+ to P): thin depletion region, low resistance, large current. Reverse bias (+ to N): wide depletion region, tiny leakage current.</li>
+<li>I–V curve: little current below the cut-in voltage, then a steep rise; in reverse, tiny current until breakdown.</li>
+</ul>

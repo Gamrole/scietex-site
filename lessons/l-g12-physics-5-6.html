@@ -1,0 +1,90 @@
+<p>Computers do everything, from playing music to showing photos to solving equations, using only two values: 0 and 1. The circuits that work with these values are called <b>logic gates</b>. This section explains the difference between analog and digital signals, positive and negative logic, Boolean expressions, and the five gates you need to know: OR, AND, NOT, NOR and NAND, with their symbols, switch circuits, truth tables and uses. This reading follows textbook section 5.6 (pages 163–169).</p>
+
+<h3>Analog and digital signals</h3>
+<p>In electronics and telecommunications, a <b>signal</b> is any voltage, current or electromagnetic wave that changes with time and carries information. There are two main types (textbook Figure 5.24):</p>
+<ul>
+<li>An <b>analog signal</b> varies <b>continuously</b>. At any moment it can have <b>any value</b> within its range. A smooth sine wave going between 0 V and 5 V is an example. The sound wave from your voice and the output of a microphone are analog.</li>
+<li>A <b>digital signal</b> can take only a limited set of separate (discrete) values. In most digital circuits there are just <b>two</b>: a <b>low</b> level near 0 V (ground) and a <b>high</b> level near the supply voltage. Such a two-level signal is called a <b>binary</b> or <b>logic</b> signal. The low level is written <b>0</b> and the high level is written <b>1</b>. It is never anything in between.</li>
+</ul>
+<p>Any kind of information can be turned into a pattern of 0s and 1s: text, pictures, recorded music and video. All of them can then be stored and sent in exactly the same way and turned back again at the other end. A CD or a phone's memory stores everything this way, and all of a computer's mathematics is done with 0s and 1s.</p>
+
+<h3>Positive and negative logic</h3>
+<p>The two binary states can be matched to voltages in two ways:</p>
+<table class="stack"><tr><th></th><th>Positive logic</th><th>Negative logic</th></tr>
+<tr><td>1 means</td><td>High voltage (e.g. 5 V), circuit on, switch closed, TRUE</td><td>Low voltage (0 V)</td></tr>
+<tr><td>0 means</td><td>Low voltage (0 V), circuit off, switch open, FALSE</td><td>High voltage (5 V)</td></tr></table>
+<p>Positive logic is the usual choice, and we use it from here on.</p>
+
+<h3>Logic gates and Boolean algebra</h3>
+<p><b>Digital electronics</b> is the study of digital signals and of devices that use or produce them. The simplest digital circuits are <b>logic gates</b>. Each gate is made from microscopic transistors on a silicon chip, and an IC can contain huge numbers of them. A logic gate turns one or more input voltages into <b>one output</b> voltage according to a logical rule.</p>
+<p>The rules are written as <b>Boolean expressions</b> (after the mathematician George Boole). Three symbols are used:</p>
+<ul>
+<li><b>+</b> means <b>OR</b>: y = A + B is read "y equals A OR B".</li>
+<li><b>·</b> means <b>AND</b>: y = A · B (or AB) is read "y equals A AND B".</li>
+<li>A <b>bar</b> over a letter means <b>NOT</b>: y = <span style="text-decoration:overline">A</span> is read "y equals NOT A".</li>
+</ul>
+<p>OR, AND and NOT are the <b>basic gates</b>. NOR and NAND are called <b>universal gates</b>, because any other gate can be built using only NAND gates, or only NOR gates.</p>
+<p>A <b>truth table</b> lists every possible combination of inputs and the output for each. In the switch models below, a closed switch = 1, an open switch = 0, lamp ON = 1 and lamp OFF = 0.</p>
+
+<h3>The OR gate: y = A + B</h3>
+<p><b>Switch model:</b> two switches A and B in <b>parallel</b>, in series with a lamp and battery (textbook Figure 5.25). The lamp lights if A is closed, or B is closed, or both.</p>
+<table class="stack"><tr><th>A</th><th>B</th><th>y = A + B</th></tr>
+<tr><td>0</td><td>0</td><td>0</td></tr><tr><td>0</td><td>1</td><td>1</td></tr><tr><td>1</td><td>0</td><td>1</td></tr><tr><td>1</td><td>1</td><td>1</td></tr></table>
+<p><b>Rule:</b> the output is 1 if <i>at least one</i> input is 1. Notice that 1 + 1 = 1 in logic. In ordinary arithmetic 1 + 1 = 2, but there is no "2" in logic, so + here means OR.</p>
+<p><b>Symbol:</b> a curved shield shape, with a concave back and a pointed front.</p>
+<p><b>Use:</b> a long dark corridor with a light switch at each end. Each switch sends 1 when pressed. The lights should come on if either switch is pressed, so the two switches feed an OR gate.</p>
+
+<h3>The AND gate: y = A · B</h3>
+<p><b>Switch model:</b> two switches A and B in <b>series</b> with the lamp (textbook Figure 5.26). Current can flow only when both are closed.</p>
+<table class="stack"><tr><th>A</th><th>B</th><th>y = A · B</th></tr>
+<tr><td>0</td><td>0</td><td>0</td></tr><tr><td>0</td><td>1</td><td>0</td></tr><tr><td>1</td><td>0</td><td>0</td></tr><tr><td>1</td><td>1</td><td>1</td></tr></table>
+<p><b>Rule:</b> the output is 1 only if <i>all</i> inputs are 1. It works like multiplication: if either input is 0, the product is 0.</p>
+<p><b>Symbol:</b> a D shape, with a flat back and a rounded front.</p>
+<p><b>Use:</b> an aeroplane has two toilets, each with a sensor that sends 1 when occupied. A sign that lights up only when <i>both</i> are in use is driven by an AND gate, so if the sign is off, passengers know one is free.</p>
+
+<h3>The NOT gate (inverter): y = <span style="text-decoration:overline">A</span></h3>
+<p>A NOT gate has <b>one input and one output</b>. It inverts (complements) its input.</p>
+<p><b>Switch model:</b> a switch connected in <b>parallel with the lamp</b>, with a resistor in series with the battery (textbook Figure 5.27). When the switch is open, current goes through the lamp and it is ON. When the switch is closed, current takes the easy path through the switch, short-circuiting the lamp, so it is OFF.</p>
+<table class="stack"><tr><th>A</th><th>y = <span style="text-decoration:overline">A</span></th></tr><tr><td>0</td><td>1</td></tr><tr><td>1</td><td>0</td></tr></table>
+<p><b>Symbol:</b> a triangle with a small circle (a "bubble") at its output. The bubble always means "NOT".</p>
+<p><b>Use:</b> an automatic garden watering system. A soil-moisture sensor gives 0 when the soil is dry and 1 when it is wet. The tap should open (1) when the soil is dry (0) and close (0) when it is wet (1), so the sensor output goes through a NOT gate.</p>
+
+<h3>The NOR gate: y = <span style="text-decoration:overline">A + B</span></h3>
+<p>A NOR gate is an <b>OR gate followed by a NOT gate</b>: it inverts the OR output (textbook Figures 5.28 and 5.29). Its symbol is the OR shape with a bubble on the output.</p>
+<p><b>Switch model:</b> two switches in parallel with each other, and both in parallel with the lamp. If both are open, current goes through the lamp: ON. If either or both are closed, current bypasses the lamp through the closed switch: OFF.</p>
+<table class="stack"><tr><th>A</th><th>B</th><th>A + B</th><th>y = NOR</th></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>1</td></tr><tr><td>0</td><td>1</td><td>1</td><td>0</td></tr><tr><td>1</td><td>0</td><td>1</td><td>0</td></tr><tr><td>1</td><td>1</td><td>1</td><td>0</td></tr></table>
+<p><b>Rule:</b> the output is 1 only when <i>all</i> inputs are 0.</p>
+
+<h3>The NAND gate: y = <span style="text-decoration:overline">A · B</span></h3>
+<p>A NAND gate is an <b>AND gate followed by a NOT gate</b>: it inverts the AND output (textbook Figure 5.30). Its symbol is the AND shape with a bubble on the output.</p>
+<p><b>Switch model:</b> two switches in series with each other, and the pair in parallel with the lamp. The lamp is bypassed only when both switches are closed. If either is open, current still goes through the lamp.</p>
+<table class="stack"><tr><th>A</th><th>B</th><th>A · B</th><th>y = NAND</th></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>1</td></tr><tr><td>0</td><td>1</td><td>0</td><td>1</td></tr><tr><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>1</td><td>1</td><td>1</td><td>0</td></tr></table>
+<p><b>Rule:</b> the output is 0 only when <i>all</i> inputs are 1.</p>
+
+<h3>Combining gates into logic circuits</h3>
+<p>Gates can be connected so that the output of one becomes the input of another (textbook Figures 5.31 to 5.33). To find the output, work through the circuit one gate at a time, adding a column to the truth table for each intermediate point.</p>
+<h4>Worked example</h4>
+<p>Inputs A and B go into an AND gate, giving C = A · B. Then C and a third input D go into an OR gate, giving y = C + D = A·B + D. With A = 1, B = 0, D = 1: C = 1 · 0 = 0, and y = 0 + 1 = 1. With A = 1, B = 1, D = 0: C = 1 and y = 1. With A = 0, B = 1, D = 0: C = 0 and y = 0.</p>
+<h4>Making NOT from NAND</h4>
+<p>Join both inputs of a NAND gate together. Then A = B, and the output is <span style="text-decoration:overline">A · A</span> = <span style="text-decoration:overline">A</span>, so the NAND gate becomes a NOT gate. This is one reason NAND is called universal.</p>
+
+<h3>Check your understanding</h3>
+<ul>
+<li>Give one difference between an analog and a digital signal, with an example of each.</li>
+<li>Which gate gives an output of 1 only when both inputs are 1? (Answer: AND.)</li>
+<li>Which gate gives an output of 1 only when both inputs are 0? (Answer: NOR.)</li>
+<li>Write the truth table for a NAND gate.</li>
+<li>Why are NAND and NOR called universal gates?</li>
+</ul>
+
+<h3>Summary</h3>
+<ul>
+<li>Analog signals vary continuously; digital (binary) signals have two levels, 0 (low) and 1 (high).</li>
+<li>Positive logic: 1 = high voltage = TRUE; negative logic is the reverse.</li>
+<li>Boolean algebra: + is OR, · is AND, a bar is NOT.</li>
+<li>OR (parallel switches): 1 if any input is 1. AND (series switches): 1 only if all inputs are 1. NOT: inverts its single input.</li>
+<li>NOR = OR then NOT; NAND = AND then NOT. They are universal gates. A bubble on a symbol means NOT.</li>
+<li>Gates combine into logic circuits; trace them gate by gate with a truth table.</li>
+</ul>

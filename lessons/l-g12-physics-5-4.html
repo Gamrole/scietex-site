@@ -1,0 +1,93 @@
+<p>The <b>transistor</b> is the building block of modern electronics. A smartphone contains billions of them. A transistor can do two jobs: <b>amplify</b> a weak signal into a strong one, and act as a fast electronic <b>switch</b>. This section explains how a bipolar junction transistor is built, how it is biased, how currents flow in it, the three ways of connecting it, and how to calculate its current gain. This reading follows textbook section 5.4 (pages 154–160).</p>
+
+<h3>What is a transistor?</h3>
+<p>A <b>transistor</b> is a semiconductor device used to amplify or switch electronic signals. There are two main families: <b>bipolar junction transistors (BJTs)</b> and <b>field-effect transistors (FETs)</b>. This section deals with BJTs, and from now on "transistor" means a BJT.</p>
+<p>If you add a third layer to a diode, you get a transistor. It is a <b>three-terminal, two-junction</b> device. By changing the voltages on its three terminals, you control how much current flows through it, which is what makes amplification and switching possible.</p>
+
+<h3>Construction: NPN and PNP</h3>
+<p>A transistor has three regions doped alternately, arranged in one of two ways (textbook Figure 5.15):</p>
+<ul>
+<li><b>NPN transistor:</b> a thin layer of P-type material sandwiched between two N-type layers.</li>
+<li><b>PNP transistor:</b> a thin layer of N-type material sandwiched between two P-type layers.</li>
+</ul>
+<p>In both types the three regions are named:</p>
+<table class="stack"><tr><th>Region</th><th>Letter</th><th>Job</th><th>Doping and size</th></tr>
+<tr><td>Emitter</td><td>E</td><td>Supplies (emits) the charge carriers, electrons or holes</td><td>Heavily doped</td></tr>
+<tr><td>Base</td><td>B</td><td>The thin middle layer that controls the flow</td><td>Lightly doped and very thin</td></tr>
+<tr><td>Collector</td><td>C</td><td>Collects the charge carriers</td><td>Moderately doped; the largest region</td></tr></table>
+<h4>Symbols</h4>
+<p>In the circuit symbol (textbook Figure 5.16), the arrow is drawn on the <b>emitter</b> and points in the direction of conventional current. In an <b>NPN</b> transistor the arrow points <b>out</b> of the base ("Not Pointing iN"). In a <b>PNP</b> transistor it points <b>in</b> towards the base.</p>
+
+<h3>How a transistor works</h3>
+<p>For a transistor to work as an amplifier it must be <b>biased</b> correctly:</p>
+<div class="eq">emitter–base junction: forward-biased &nbsp;&nbsp;|&nbsp;&nbsp; collector–base junction: reverse-biased</div>
+<h4>The NPN transistor</h4>
+<p>The emitter is connected to the negative terminal of a battery and the base to the positive terminal, so the emitter–base junction is forward-biased. The collector is connected to a higher positive voltage, so the collector–base junction is reverse-biased (textbook Figure 5.17(a)). Then (textbook Figure 5.18):</p>
+<ol>
+<li>Electrons leave the negative terminal and enter the N-type emitter. This flow is the <b>emitter current I<sub>E</sub></b>.</li>
+<li>Electrons are the majority carriers in the emitter, so they pass easily through it and cross the forward-biased junction into the base.</li>
+<li>The base is thin and lightly doped, with few holes, so only a <b>few</b> electrons combine with holes there. These make the small <b>base current I<sub>B</sub></b>.</li>
+<li>Most electrons diffuse straight across the thin base into the collector, pulled by its positive voltage. They form the large <b>collector current I<sub>C</sub></b>.</li>
+</ol>
+<p>Every electron that enters the emitter leaves by either the base or the collector, so:</p>
+<div class="eq">I<sub>E</sub> = I<sub>B</sub> + I<sub>C</sub></div>
+<p>I<sub>E</sub> is the largest current, I<sub>C</sub> is almost as large, and I<sub>B</sub> is very small. (Conventional current flows the opposite way to the electron flow shown in the diagrams.)</p>
+<h4>The PNP transistor</h4>
+<p>A PNP transistor works in the same way, but its majority carriers are <b>holes</b>, so every battery is reversed (textbook Figures 5.17(b) and 5.19). The positive terminal goes to the P-type emitter and the negative to the N-type base, forward-biasing the emitter–base junction. The collector is made negative, reverse-biasing the collector–base junction. The emitter pushes holes into the base; a few combine with electrons there (base current), and most move on into the collector (collector current). Again I<sub>E</sub> = I<sub>B</sub> + I<sub>C</sub>.</p>
+
+<h3>Three ways to connect a transistor</h3>
+<p>A transistor has three terminals, but a circuit needs two for the input and two for the output. So one terminal is shared, giving three <b>configurations</b> (textbook Figure 5.20):</p>
+<table class="stack"><tr><th>Configuration</th><th>Input between</th><th>Output between</th><th>Gain</th></tr>
+<tr><td>Common-base (CB)</td><td>Emitter and base</td><td>Collector and base</td><td>Voltage gain, no current gain</td></tr>
+<tr><td>Common-collector (CC)</td><td>Base and collector</td><td>Emitter and collector</td><td>Current gain, no voltage gain</td></tr>
+<tr><td>Common-emitter (CE)</td><td>Base and emitter</td><td>Collector and emitter</td><td>Both current and voltage gain</td></tr></table>
+<p>The <b>common-emitter</b> circuit (textbook Figure 5.22) is used most often because its current, voltage and power gains are all high.</p>
+
+<h3>Current gain β</h3>
+<p><b>Amplification</b> is the ability of a transistor to increase the strength of a weak signal. In the common-emitter circuit, a small base current controls a much larger collector current. The ratio is the <b>current gain</b> or amplification factor, β (beta):</p>
+<div class="eq">β = I<sub>C</sub> / I<sub>B</sub></div>
+<p>β has no unit. Typical values are between about 50 and 300.</p>
+<h4>Worked example 1</h4>
+<p>A transistor has β = 150 and a base current of 40 μA. Find the collector and emitter currents.</p>
+<ul>
+<li>I<sub>C</sub> = β I<sub>B</sub> = 150 × 40 μA = 6000 μA = 6.0 mA.</li>
+<li>I<sub>E</sub> = I<sub>B</sub> + I<sub>C</sub> = 0.04 mA + 6.0 mA = 6.04 mA.</li>
+</ul>
+<h4>Worked example 2</h4>
+<p>A transistor has a collector current of 12 mA and β = 200. I<sub>B</sub> = I<sub>C</sub>/β = 12 mA / 200 = 0.060 mA = 60 μA, and I<sub>E</sub> = 12.06 mA.</p>
+
+<h3>Output characteristics of a common-emitter transistor</h3>
+<p>The <b>output characteristic</b> graph (textbook Figure 5.21) shows how the collector current I<sub>C</sub> changes as the collector–emitter voltage V<sub>CE</sub> is increased, while the base current I<sub>B</sub> is held fixed. Several curves are drawn, one for each base current.</p>
+<ul>
+<li>Each curve rises steeply at very small V<sub>CE</sub>, then levels off: above a small voltage, I<sub>C</sub> hardly depends on V<sub>CE</sub>.</li>
+<li>The level of each curve is set by I<sub>B</sub>: a larger base current gives a higher curve.</li>
+<li>Base currents are in <b>microamperes</b>, while collector currents are in <b>milliamperes</b>. On the textbook's graph, changing I<sub>B</sub> by 10 μA changes I<sub>C</sub> by about 2 mA, a gain of about 200.</li>
+</ul>
+
+<h3>Uses of transistors</h3>
+<ul>
+<li><b>Switches:</b> most parts of computers, smartphones, tablets and smart watches are transistors acting as tiny, very fast on/off switches.</li>
+<li><b>Amplifiers:</b> a weak input signal, such as from a microphone or radio aerial, appears much stronger at the output.</li>
+<li><b>Logic gates:</b> transistors combine to make gates that compare inputs and give an output. Using Boolean algebra, these let computers make simple decisions, the foundation of all computer programs.</li>
+<li><b>Telecommunications:</b> complex switching circuits in phone networks are made of transistors.</li>
+<li><b>Integrated circuits and microprocessors:</b> ICs contain huge numbers of connected transistors; a microprocessor has millions or billions of them (section 5.5).</li>
+</ul>
+
+<h3>Check your understanding</h3>
+<ul>
+<li>Describe two functions of a transistor in a circuit.</li>
+<li>Which transistor current is largest, and which is smallest? (Answer: I<sub>E</sub> largest, I<sub>B</sub> smallest.)</li>
+<li>How is the base of a PNP transistor doped: lightly, moderately or heavily? (Answer: lightly.)</li>
+<li>For normal operation, which junction is forward-biased and which is reverse-biased?</li>
+<li>A transistor has β = 100 and I<sub>C</sub> = 10 mA. What is the emitter current? (Answer: 10.1 mA.)</li>
+</ul>
+
+<h3>Summary</h3>
+<ul>
+<li>A BJT is a three-terminal, two-junction device (NPN or PNP) used to amplify and switch.</li>
+<li>Emitter: heavily doped, supplies carriers. Base: thin, lightly doped. Collector: moderately doped, largest, collects carriers.</li>
+<li>Symbol arrow on the emitter: out for NPN, in for PNP.</li>
+<li>For amplification: emitter–base forward-biased, collector–base reverse-biased.</li>
+<li>I<sub>E</sub> = I<sub>B</sub> + I<sub>C</sub>; current gain β = I<sub>C</sub>/I<sub>B</sub>.</li>
+<li>Common-emitter gives both current and voltage gain and is the most used configuration.</li>
+</ul>

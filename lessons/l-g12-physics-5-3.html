@@ -1,0 +1,63 @@
+<p>The mains supply is alternating current (AC), but phones, laptops, radios and most electronic circuits need direct current (DC). Because a diode conducts only one way, it is the perfect tool for turning AC into DC. This section explains half-wave and full-wave rectifiers, how a capacitor smooths the output, and other uses of diodes: LEDs, photodiodes, logic and protection. This reading follows textbook section 5.3 (pages 150–153).</p>
+
+<h3>Rectification</h3>
+<p><b>Rectification</b> is the process of converting an AC voltage into a <b>unidirectional</b> (one-way, DC) voltage. A circuit that does this is called a <b>rectifier</b>. When an AC voltage is applied to a diode, the diode is forward-biased during the positive half-cycle and conducts, and reverse-biased during the negative half-cycle and blocks. Rectification is the most important job of diodes.</p>
+<p>There are two basic kinds of rectifier circuit used in power supplies: <b>half-wave</b> and <b>full-wave</b>.</p>
+
+<h3>The half-wave rectifier</h3>
+<p>A half-wave rectifier is just one diode in series with the load resistor (textbook Figure 5.9).</p>
+<ul>
+<li><b>Positive half-cycle:</b> the diode is forward-biased. Current flows through the load and a voltage appears across it, following the shape of the input.</li>
+<li><b>Negative half-cycle:</b> the diode is reverse-biased and does not conduct. No current flows in the load and its voltage is zero.</li>
+</ul>
+<p>The output is a series of positive "humps" with gaps between them: a <b>pulsating DC</b>. Current always flows the same way through the load, but only for half of each cycle. The main disadvantage is that half of the input is simply thrown away, so the output is weak and very uneven.</p>
+
+<h3>The full-wave bridge rectifier</h3>
+<p>A <b>full-wave rectifier</b> uses both halves of the AC cycle. The common design, the <b>bridge rectifier</b>, uses four diodes D1 to D4 arranged in a diamond (textbook Figure 5.10). In each half-cycle, two of the diodes conduct in series and the other two are reverse-biased (textbook Figure 5.11):</p>
+<ul>
+<li><b>Positive half-cycle:</b> D1 and D2 conduct; D3 and D4 are reverse-biased. Current flows through the load in one direction.</li>
+<li><b>Negative half-cycle:</b> D3 and D4 conduct; D1 and D2 are reverse-biased. The bridge steers the current so it flows through the load in the <b>same direction</b> as before.</li>
+</ul>
+<p>The output is a continuous row of positive humps with no gaps. Because each pair of diodes works for only half of the time, the average current through each diode is half the DC load current. A full-wave rectifier is roughly twice as effective as a half-wave one because it uses both half-cycles of the input, and its output humps come at twice the supply frequency (100 per second from a 50 Hz supply).</p>
+<table class="stack"><tr><th></th><th>Half-wave</th><th>Full-wave bridge</th></tr>
+<tr><td>Number of diodes</td><td>1</td><td>4</td></tr>
+<tr><td>Half-cycles used</td><td>Positive only</td><td>Both</td></tr>
+<tr><td>Output</td><td>Humps with gaps</td><td>Continuous humps</td></tr>
+<tr><td>Ripple frequency (50 Hz supply)</td><td>50 Hz</td><td>100 Hz</td></tr></table>
+
+<h3>Smoothing with a capacitor</h3>
+<p>Even full-wave output still rises and falls. To make it steadier, a <b>capacitor</b> is connected across the load (textbook Figure 5.12). A capacitor stores charge and releases it later.</p>
+<ol>
+<li>As the rectified voltage rises to its peak, the capacitor <b>charges</b> up to the peak voltage.</li>
+<li>As the rectified voltage starts to fall, the capacitor <b>discharges</b> through the load, supplying current from its stored charge and holding the voltage up.</li>
+<li>Before it has discharged very far, the next hump arrives and recharges it.</li>
+</ol>
+<p>The output becomes a nearly steady DC voltage with only a small remaining wobble called <b>ripple</b>. A bigger capacitor, a larger load resistance, or full-wave instead of half-wave rectification all reduce the ripple. This is what happens inside a phone charger after the transformer steps the voltage down (section 4.6).</p>
+
+<h3>Other uses of diodes</h3>
+<h4>Light-emitting diodes (LEDs)</h4>
+<p>An <b>LED</b> is a P-N junction diode that gives out light when current flows through it in the forward direction (textbook Figure 5.13). It is specially doped so that when an electron crosses the junction and falls into a hole, the energy is released as a <b>photon</b> of light. The colour (frequency) of the light depends on the semiconductor material. Like any diode, an LED conducts forward and blocks reverse current. LEDs are very efficient light sources and are used in lamps, torches, traffic lights, screens and indicator lights. Its symbol is a diode symbol with two arrows pointing outwards.</p>
+<h4>Photodiodes</h4>
+<p>A <b>photodiode</b> does the opposite: it turns light into electric current (textbook Figure 5.14). When photons are absorbed in or near the depletion region, they create electron–hole pairs. The electric field in the junction sweeps the electrons towards the cathode and the holes towards the anode. These moving carriers form a <b>photocurrent</b> that grows with the light intensity. Photodiodes are used in light sensors, TV remote-control receivers and, in large form, solar cells. Its symbol is a diode symbol with two arrows pointing inwards.</p>
+<h4>Diode logic</h4>
+<p>Diodes and resistors can be combined to build simple <b>AND</b> and <b>OR</b> logic gates, called diode–resistor logic. Logic gates are covered in section 5.6.</p>
+<h4>Over-voltage protection</h4>
+<p>A sudden voltage surge can damage sensitive electronics. Diodes can protect a circuit by switching on when they sense an excess voltage, diverting the surge away from delicate components. A diode is also often placed in series with a battery input so that the circuit is not damaged if the battery is put in the wrong way round.</p>
+
+<h3>Check your understanding</h3>
+<ul>
+<li>What is rectification?</li>
+<li>Explain why the current in the load of a bridge rectifier flows the same way in both half-cycles.</li>
+<li>In a full-wave bridge rectifier, the DC current through each diode equals: (A) the load current; (B) half the load current; (C) twice the load current. (Answer: B.)</li>
+<li>Why is a full-wave rectifier about twice as effective as a half-wave one? (Answer: it uses both half-cycles of the input.)</li>
+<li>What is the job of the capacitor in a power supply?</li>
+</ul>
+
+<h3>Summary</h3>
+<ul>
+<li>Rectification turns AC into DC; diodes do it because they conduct only when forward-biased.</li>
+<li>Half-wave rectifier: one diode, uses only the positive half-cycles, gives pulsating DC with gaps.</li>
+<li>Full-wave bridge rectifier: four diodes, two conduct in each half-cycle, so both halves give current in the same direction through the load.</li>
+<li>A smoothing capacitor charges at the peaks and discharges in between, giving nearly steady DC with small ripple.</li>
+<li>LEDs turn current into light; photodiodes turn light into current. Diodes also build simple logic gates and protect circuits from over-voltage.</li>
+</ul>
