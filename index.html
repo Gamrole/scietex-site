@@ -56,6 +56,17 @@ p{margin:0 0 12px}
 .pick{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
 .pick button{width:48px;height:48px;border-radius:50%;border:2px solid currentColor;background:transparent;font-weight:700;cursor:pointer}
 .pick button[aria-pressed=true]{background:var(--hiink);color:var(--hi)}
+.pick a{display:inline-flex;align-items:center;justify-content:center;min-width:48px;height:48px;padding:0 12px;border-radius:24px;border:2px solid currentColor;font-weight:700;text-decoration:none;color:inherit}
+.pick a[aria-current=page]{background:var(--hiink);color:var(--hi)}
+.gtiles{grid-column:1/-1;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:20px;border-bottom:14px solid var(--desk)}
+.gt{display:flex;flex-direction:column;gap:4px;text-decoration:none;background:var(--bg);color:var(--ink);border-radius:14px 14px 0 0;padding:14px 14px 16px;transition:transform .2s}
+.gt:hover{transform:translateY(-6px)}
+.gt .small{color:var(--mute);font-weight:500}
+.gt b{font-size:clamp(22px,2.6vw,32px);line-height:1.1}
+.gt.on{box-shadow:inset 0 0 0 3px var(--hiink)}
+.gsec{margin-bottom:38px}
+.gsec h2 a{text-decoration:none;color:inherit}
+.gsec h2 a:hover{text-decoration:underline}
 .desk{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:20px;border-bottom:14px solid var(--desk)}
 .obj{display:flex;flex-direction:column;align-items:center;text-decoration:none;padding-top:8px;border-radius:14px 14px 0 0;transition:transform .2s}
 .obj:hover{transform:translateY(-6px)}
@@ -161,9 +172,9 @@ footer a:hover{text-decoration:underline}
 .toast{position:fixed;left:50%;top:76px;transform:translateX(-50%);z-index:40;background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:12px;display:none;max-width:90vw}
 .toast.show{display:block}
 @media(max-width:900px){.cwrap,.lwrap{grid-template-columns:minmax(0,1fr)}.side{position:static}.tool{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:720px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.desk{grid-template-columns:repeat(2,minmax(0,1fr));border-bottom-width:10px}.split,.steps{grid-template-columns:minmax(0,1fr)}.subhead .wrap{grid-template-columns:minmax(0,1fr) 120px}footer .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.find{max-width:none;order:3;flex-basis:100%}}
+@media(max-width:720px){.gtiles{grid-template-columns:repeat(3,minmax(0,1fr));border-bottom-width:10px}.hero .wrap{grid-template-columns:minmax(0,1fr)}.desk{grid-template-columns:repeat(2,minmax(0,1fr));border-bottom-width:10px}.split,.steps{grid-template-columns:minmax(0,1fr)}.subhead .wrap{grid-template-columns:minmax(0,1fr) 120px}footer .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.find{max-width:none;order:3;flex-basis:100%}}
 @media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}.cont{grid-template-columns:minmax(0,1fr)}.thumb{width:100%}.nav a{padding:8px 7px}.subhead .wrap{grid-template-columns:minmax(0,1fr)}.subhead svg{display:none}}
-@media(prefers-reduced-motion:reduce){.obj{transition:none}.obj:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){.obj,.gt{transition:none}.obj:hover,.gt:hover{transform:none}}
 </style>
 </head>
 <body>
@@ -176,7 +187,7 @@ footer a:hover{text-decoration:underline}
 <main id="app"></main>
 <footer class="band"><div class="wrap">
   <div><div class="logo" style="margin-bottom:8px"><span>Scietex <b style="background:none">Academy</b></span></div><p class="small">Free lessons, videos and practice for grades 7 to 12.</p><p class="small">Prototype: courses, lessons and progress shown here are samples.</p></div>
-  <div><h3 style="font-size:16px;margin-bottom:6px">Learn</h3><a href="#math">Math</a><a href="#science">Science</a><a href="#english">English</a><a href="#social">Social science</a></div>
+  <div><h3 style="font-size:16px;margin-bottom:6px">Learn</h3><a href="#grades">Grades 7 to 12</a><a href="#math">Math</a><a href="#science">Science</a><a href="#english">English</a><a href="#social">Social science</a></div>
   <div><h3 style="font-size:16px;margin-bottom:6px">About</h3><a href="#home" data-soon>Our mission</a><a href="#home" data-soon>For teachers</a><a href="#home" data-soon>For parents</a></div>
   <div><h3 style="font-size:16px;margin-bottom:6px">Help</h3><a href="#home" data-soon>Help center</a><a href="#home" data-soon>Accessibility</a><a href="#home" data-soon>Contact us</a></div>
 </div></footer>
@@ -187,9 +198,9 @@ footer a:hover{text-decoration:underline}
   <ol>
     <li><b>Name and look.</b> "Scietex Academy", with a highlighter-yellow notebook style and Lexend, a font made for easy reading.</li>
     <li><b>Course list.</b> Follows the Ethiopian new curriculum for grades 7 to 12, one course per subject per grade. Unit names come from the student textbooks. Unit lists for English, Citizenship education and Grade 8 Mathematics are still to be added.</li>
-    <li><b>Structure.</b> Subject, then course, then unit, then lesson. Every lesson has a video, a reading and practice questions.</li>
+    <li><b>Structure.</b> Grade first: each grade has one page with all its subjects together. Then course, unit and lesson. You can still browse by subject. Every lesson has a video, a reading and practice questions.</li>
     <li><b>Mastery.</b> Four levels per lesson (Not started, Attempted, Familiar, Mastered) set by the practice score.</li>
-    <li><b>Grade picker.</b> Students pick a grade to see their courses first; nothing is hidden.</li>
+    <li><b>Grades first.</b> The home page and top menu lead with grades 7 to 12. Grades 11 and 12 split into the natural science and social science streams; nothing is hidden.</li>
     <li><b>Accounts.</b> Free, no ads, learning works without signing in. Sign in would save progress across devices; here progress stays in this browser.</li>
     <li><b>Videos.</b> The slot is empty. Videos could be your own recordings or YouTube embeds.</li>
     <li><b>Not yet included.</b> Amharic and mother tongue, IT, Career and Technical Education, Performing and Visual Arts, Agriculture, and Health and Physical Education; teacher and parent dashboards; an Amharic interface.</li>
@@ -481,15 +492,27 @@ const POSTER={
 const subColor=s=>`var(${s.v})`;
 const sc=s=>Object.values(C).filter(c=>c.sub===s).sort((a,b)=>a.gr[0]-b.gr[0]);
 const card=(c,showSub)=>{const p=cProg(c);return `<a class="cc ${c.gr.includes(G)?'match':''}" style="--c:${subColor(c.sub)}" href="#c-${c.id}"><span class="tag">${showSub?c.sub.name:grTxt(c.gr)}</span><h3>${c.name}</h3><div class="gr">${showSub?grTxt(c.gr)+' · ':''}${c.units.length?c.units.length+' units':'Units to be added'}${c.st?' · '+STREAM[c.st]:''}</div>${p?`<div class="bar"><i style="width:${p}%"></i></div><div class="gr" style="margin-top:4px">${p}% complete</div>`:''}</a>`};
+const GRADES=[7,8,9,10,11,12];
+const gc=g=>Object.values(C).filter(c=>c.gr[0]===g);
+const gSubs=g=>[...new Set(gc(g).map(c=>c.label))];
+function gBody(g){const cs=gc(g);
+ if(g<11)return `<div class="row">${cs.map(c=>card(c,1)).join('')}</div>`;
+ return [['both','For both streams'],['nat',STREAM.nat],['soc',STREAM.soc]].map(([k,t])=>{const xs=cs.filter(c=>c.st===k);return xs.length?`<div class="grp">${t}</div><div class="row">${xs.map(c=>card(c,1)).join('')}</div>`:''}).join('')}
+function gPick(cur){return `<nav class="pick" aria-label="Grades">${GRADES.map(g=>`<a href="#grade-${g}" ${g===cur?'aria-current="page"':''}>${g}</a>`).join('')}</nav>`}
+function grades(){return `<section class="band" style="background:var(--hi);color:var(--hiink)"><div class="wrap"><div class="crumb"><a href="#home">Home</a></div><h1>Grades 7 to 12</h1><p style="margin-top:10px;font-size:18px">Every grade with all of its subjects together. <a href="#subjects" style="color:inherit">Browse by subject instead</a></p>${gPick(0)}</div></section>
+ <section class="band"><div class="wrap">${GRADES.map(g=>`<div class="gsec"><h2 style="margin-bottom:6px"><a href="#grade-${g}">Grade ${g}</a></h2><p class="mute" style="margin-bottom:12px">${gc(g).length} courses: ${gSubs(g).join(', ')}</p>${gBody(g)}</div>`).join('')}</div></section>`}
+function grade(g){const cs=gc(g);
+ return `<section class="band" style="background:var(--hi);color:var(--hiink)"><div class="wrap"><div class="crumb"><a href="#home">Home</a>›<a href="#grades">Grades</a></div><h1>Grade ${g}</h1><p style="margin-top:10px;font-size:18px">${cs.length} courses: ${gSubs(g).join(', ')}.${g>10?' Grade '+g+' splits into the natural science and social science streams.':''}</p>${gPick(g)}</div></section>
+ <section class="band"><div class="wrap">${gBody(g)}<p class="mute" style="margin-top:28px">Looking for one subject across all grades? <a href="#subjects">Browse by subject</a></p></div></section>`}
 function home(){
  const mine=Object.values(C).filter(c=>c.gr.includes(G));
  const pl=parseL(parseL(LAST).c?LAST:'l-g10-math-7-3'),c=pl.c,u=pl.u,k=pl.k,nl=lid(c.id,u,k);
- return `<section class="band hero"><div class="wrap"><div><h1>Free lessons for grades 7 to 12</h1><p style="margin-top:14px">Short videos, clear explanations and practice that follow the Ethiopian school curriculum. Pick your grade to see your courses first.</p></div>
- <div><div class="small" style="font-weight:700">I'm in grade <span class="chip">Guess: grade picker</span></div><div class="pick" role="group" aria-label="Your grade">${[7,8,9,10,11,12].map(g=>`<button data-g="${g}" aria-pressed="${g===G}">${g}</button>`).join('')}</div></div>
- <nav class="desk" aria-label="Subjects">${SUB.map(s=>`<a class="obj" href="#${s.id}">${ART[s.id]}<b>${s.name}</b></a>`).join('')}</nav></div></section>
+ return `<section class="band hero"><div class="wrap"><div style="grid-column:1/-1"><h1>Free lessons for grades 7 to 12</h1><p style="margin-top:14px">Short videos, clear explanations and practice that follow the Ethiopian school curriculum. Pick your grade to see all of its subjects together.</p><p class="small" style="font-weight:700;margin-top:18px">I'm in grade</p></div>
+ <nav class="gtiles" aria-label="Grades">${GRADES.map(g=>`<a class="gt ${g===G?'on':''}" href="#grade-${g}" ${g===G?'aria-current="true"':''}><span class="small">Grade</span><b>${g}</b><span class="small">${gc(g).length} courses</span></a>`).join('')}</nav></div></section>
  <section class="band"><div class="wrap"><h2 style="margin-bottom:14px">Pick up where you left off</h2>
  <div class="cont" style="--c:var(--m)"><div class="thumb">${LES[nl]?POSTER[LES[nl].poster]:POSTER.plain(subColor(c.sub))}</div><div><div class="small mute">${c.name} · Unit ${u}: ${c.units[u-1][0]}</div><h3 style="margin:2px 0 4px">${c.units[u-1][1][k-1]}</h3><div class="small mute">Sample progress, stored in this browser</div></div><a class="btn" href="#${nl}">Continue</a></div></div></section>
- <section class="band" style="padding-top:0"><div class="wrap"><h2>Courses for grade ${G}</h2><p class="mute" style="margin:6px 0 16px">${mine.length} courses across all four subjects. <a href="#subjects">See every course</a></p><div class="row">${mine.map(c=>card(c,1)).join('')}</div></div></section>
+ <section class="band" style="padding-top:0"><div class="wrap"><h2>All subjects for grade ${G}</h2><p class="mute" style="margin:6px 0 16px">${mine.length} courses. <a href="#grade-${G}">Open the Grade ${G} page</a> or <a href="#grades">see every grade</a></p>${gBody(G)}</div></section>
+ <section class="band" style="padding-top:0"><div class="wrap"><h2 style="margin-bottom:6px">Or browse by subject</h2><p class="mute">Each subject from grade 7 to 12 in one place.</p><nav class="desk" aria-label="Subjects">${SUB.map(s=>`<a class="obj" href="#${s.id}">${ART[s.id]}<b>${s.name}</b></a>`).join('')}</nav></div></section>
  <section class="band" style="background:var(--card)"><div class="wrap"><h2 style="margin-bottom:20px">How every lesson works</h2><div class="steps">
  <div style="--c:var(--m)"><svg viewBox="0 0 44 44"><rect x="2" y="8" width="40" height="28" rx="6" fill="var(--m)"/><path d="M18 15v14l12-7z" fill="#fff"/></svg><h3>Watch</h3><p class="mute">A short video, usually under 10 minutes, walks through the idea with drawings and examples.</p></div>
  <div style="--c:var(--s)"><svg viewBox="0 0 44 44"><rect x="8" y="2" width="28" height="40" rx="4" fill="var(--s)"/><path d="M14 12h16M14 19h16M14 26h10" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg><h3>Read</h3><p class="mute">The same idea in writing, with a worked example, the usual mistakes and something to try.</p></div>
@@ -500,7 +523,7 @@ function subject(s){const cs=sc(s);const ms=cs.filter(c=>c.gr[0]<=8),hs=cs.filte
  return `<section class="band subhead" style="--c:${subColor(s)}"><div class="wrap"><div><div class="crumb"><a href="#home">Home</a>›<a href="#subjects">Subjects</a></div><h1>${s.name}</h1><p style="margin-top:12px">${s.blurb}</p></div>${ART[s.id]}</div></section>
  <section class="band" style="--c:${subColor(s)}"><div class="wrap"><div class="grp">Middle school, grades 7 and 8</div><div class="row">${ms.map(c=>card(c)).join('')}</div><div class="grp">Secondary school, grades 9 to 12</div><div class="row">${hs.map(c=>card(c)).join('')}</div></div></section>`}
 function course(c){const col=subColor(c.sub),p=cProg(c),[nu,nk]=nextL(c),full=0;
- return `<section class="band subhead" style="--c:${col}"><div class="wrap"><div><div class="crumb"><a href="#home">Home</a>›<a href="#${c.sub.id}">${c.sub.name}</a></div><h1>${c.name}</h1><p style="margin-top:12px">${c.st?STREAM[c.st]+' · ':''}${c.units.length?c.units.length+' units · '+c.units.reduce((a,u)=>a+u[1].length,0)+' lessons':'Units to be added'}</p>${c.units.length?`<a class="btn" style="background:#fff;color:#15161d;margin-top:8px" href="#${lid(c.id,nu,nk)}">${p?'Continue':'Start course'}</a>`:''}</div>${ART[c.sub.id]}</div></section>
+ return `<section class="band subhead" style="--c:${col}"><div class="wrap"><div><div class="crumb"><a href="#home">Home</a>›<a href="#grade-${c.gr[0]}">Grade ${c.gr[0]}</a>›<a href="#${c.sub.id}">${c.sub.name}</a></div><h1>${c.name}</h1><p style="margin-top:12px">${c.st?STREAM[c.st]+' · ':''}${c.units.length?c.units.length+' units · '+c.units.reduce((a,u)=>a+u[1].length,0)+' lessons':'Units to be added'}</p>${c.units.length?`<a class="btn" style="background:#fff;color:#15161d;margin-top:8px" href="#${lid(c.id,nu,nk)}">${p?'Continue':'Start course'}</a>`:''}</div>${ART[c.sub.id]}</div></section>
  <section class="band" style="--c:${col}"><div class="wrap cwrap"><div>${!c.units.length?`<p class="stub">The unit list for this course will be added from the Ethiopian new-curriculum student textbook.</p>`:full?'':`<p class="stub" style="margin-bottom:16px">Unit names follow the Ethiopian new-curriculum student textbook. The lessons inside use a placeholder pattern until content is written.</p>`}
  ${c.units.map((u,i)=>{const st=u[1].map((l,k)=>stat(lid(c.id,i+1,k+1)));const m=st.filter(x=>x==='ma').length;return `<details class="unit" ${i+1===nu?'open':''}><summary><span><span class="small mute">Unit ${i+1}</span><br><b>${u[0]}</b></span><span class="lab">${m} of ${u[1].length} mastered</span></summary><ol>${u[1].map((l,k)=>`<li><a href="#${lid(c.id,i+1,k+1)}"><span class="dot ${st[k]}"></span><span>${l}</span><span class="lab">${SN[st[k]]}</span></a></li>`).join('')}</ol></details>`}).join('')}</div>
  <aside class="side"><div class="panel"><div class="small mute">Course progress</div><div class="ring">${p}%</div><div class="bar"><i style="width:${p}%"></i></div></div><div class="panel"><h3 style="margin-bottom:10px">Mastery levels <span class="chip">Guess</span></h3><div class="legend">${['','st','fa','ma'].map(s=>`<span><i class="dot ${s}"></i>${SN[s]}</span>`).join('')}</div><p class="small mute" style="margin:10px 0 0">Familiar means half the practice right. Mastered means all of it.</p></div></aside></div></section>`}
@@ -509,7 +532,7 @@ function lesson(id){const {c,u,k}=parseL(id);if(!c||!c.units[u-1]||!c.units[u-1]
  const up=c.units[u-1][1];const nx=k<up.length?lid(c.id,u,k+1):u<c.units.length?lid(c.id,u+1,1):'';
  const poster=L?POSTER[L.poster]:POSTER.plain(col);
  const tool=`<div class="tool"><div class="fig"><svg id="sl" role="img" aria-label="Line through two points with rise and run marked"></svg></div><div><label class="rg">Run: <b id="rv"></b><input type="range" id="run" min="1" max="8" value="4"></label><label class="rg">Rise: <b id="iv"></b><input type="range" id="rise" min="-2" max="8" value="6"></label><div class="small mute">Slope</div><div class="big" id="sv"></div><div class="small mute" id="sd"></div></div></div>`;
- return `<section class="band" style="--c:${col};padding-bottom:0"><div class="wrap"><div class="crumb"><a href="#home">Home</a>›<a href="#${c.sub.id}">${c.sub.name}</a>›<a href="#c-${c.id}">${c.name}</a>›<span class="mute">Unit ${u}</span></div><h1 style="font-size:clamp(28px,4vw,44px)">${title}</h1></div></section>
+ return `<section class="band" style="--c:${col};padding-bottom:0"><div class="wrap"><div class="crumb"><a href="#home">Home</a>›<a href="#grade-${c.gr[0]}">Grade ${c.gr[0]}</a>›<a href="#c-${c.id}">${c.name}</a>›<span class="mute">Unit ${u}</span></div><h1 style="font-size:clamp(28px,4vw,44px)">${title}</h1></div></section>
  <section class="band" style="--c:${col}"><div class="wrap lwrap"><div>
  ${L&&L.video?`<div class="plan"><span><b>1</b> Read</span><span><b>2</b> Watch, ${L.video.len}</span><span><b>3</b> Quiz, ${L.qs.length} questions</span></div>`:''}
  <h2 style="margin:8px 0 6px">Read</h2>${L?`${L.tb?`<p class="small mute">${L.tb}. ${L.rsrc==='ai'?'Written by Claude to follow the textbook section, in its own words.':'Text from the textbook.'}</p>`:''}<div class="read" id="rd">${L.rf?'<p class="mute">Loading the reading…</p>':L.read.replace('@TOOL@',L.tool?tool:'')}</div>`:`<div class="stub">The reading for this lesson goes here, following the textbook section. The finished sample lessons are <a href="#l-g12-physics-2-1">Projectile motion</a>, <a href="#l-g10-math-7-3">Finding slope</a> and <a href="#l-g12-biology-3-3">Photosynthesis</a>.</div>`}
@@ -545,11 +568,13 @@ function bindPractice(id){const L=LES[id],box=$('#qs');if(!L||!box)return;const 
 const app=$('#app');
 function route(){const h=location.hash.slice(1)||'home';let html=null,cur='';
  if(h==='home')html=home();else if(h==='subjects'){html=subjects();cur='subjects'}
- else if(SUB.find(s=>s.id===h)){html=subject(SUB.find(s=>s.id===h));cur=h}
- else if(h.startsWith('c-')&&C[h.slice(2)]){const c=C[h.slice(2)];html=course(c);cur=c.sub.id}
- else if(h.startsWith('l-')){html=lesson(h);if(html)cur=parseL(h).c.sub.id}
+ else if(h==='grades'){html=grades();cur='grades'}
+ else if(/^grade-\d+$/.test(h)&&GRADES.includes(+h.slice(6))){const g=+h.slice(6);G=g;store.set('stx-g',G);html=grade(g);cur=h}
+ else if(SUB.find(s=>s.id===h)){html=subject(SUB.find(s=>s.id===h));cur='subjects'}
+ else if(h.startsWith('c-')&&C[h.slice(2)]){const c=C[h.slice(2)];html=course(c);cur='grade-'+c.gr[0]}
+ else if(h.startsWith('l-')){html=lesson(h);if(html)cur='grade-'+parseL(h).c.gr[0]}
  app.innerHTML=html||notFound();
- $('#nav').innerHTML=[['subjects','All subjects'],...SUB.map(s=>[s.id,s.name])].map(([id,n])=>{const s=SUB.find(x=>x.id===id);return `<a href="#${id}" class="${id===cur?'on':''}" style="${s?'--c:'+subColor(s):''}">${n}</a>`}).join('');
+ $('#nav').innerHTML=[...GRADES.map(g=>['grade-'+g,'Grade '+g]),['subjects','Subjects']].map(([id,n])=>`<a href="#${id}" class="${id===cur?'on':''}" ${id===cur?'aria-current="page"':''}>${n}</a>`).join('');
  if(h.startsWith('l-')&&html){bindSlope();bindPractice(h);loadRead(h)}
  window.scrollTo(0,0)}
 function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('show'),2600)}
