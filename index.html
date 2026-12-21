@@ -37,6 +37,7 @@ p{margin:0 0 12px}
 .logo b{background:linear-gradient(transparent 55%,var(--hi) 55%);padding:0 2px}
 .nav{display:flex;gap:4px;flex-wrap:wrap}
 .nav a{text-decoration:none;padding:8px 10px;border-radius:8px;font-weight:500;font-size:15px}
+.nav{align-items:center}.nav .nlab{font-size:14px;color:var(--mute);margin-right:2px}.nav a[href^="#grade-"]{min-width:36px;text-align:center}.nav a[href="#subjects"]{margin-left:8px}
 .nav a:hover,.nav a.on{background:var(--card)}
 .nav a.on{box-shadow:inset 0 -3px 0 var(--c,var(--ink))}
 .find{position:relative;flex:1 1 200px;max-width:340px;margin-left:auto}
@@ -470,7 +471,7 @@ let G=store.get('stx-g',9);if(G<7)G=9;let LAST=store.get('stx-last','l-g10-math-
 const save=()=>store.set('stx-p',P);
 const C={};SUB.forEach(s=>s.courses.forEach(([key,byG,label,st])=>Object.entries(byG).forEach(([g,us])=>{const id=`g${g}-${key}`,d=DETAIL[id]||{};C[id]={id,name:`Grade ${g} ${label}`,label,gr:[+g],st:g>10?st:'',sub:s,units:us?us.split('|').map((u,i)=>[u,d[i+1]||[u+': the big idea',u+': worked examples','Practice set','Unit quiz']]):[]}})));
 const grTxt=g=>`Grade ${g[0]}`;
-const STREAM={nat:'Natural science stream',soc:'Social science stream'};
+const STREAM={nat:'Natural science stream',soc:'Social science stream',both:'Both streams'};
 const lid=(c,u,k)=>`l-${c}-${u}-${k}`;
 const parseL=id=>{const p=id.slice(2).split('-');const k=+p.pop(),u=+p.pop();return {c:C[p.join('-')],u,k}};
 function stat(id){const r=P[id];if(!r)return '';if(r.s)return r.s;const L=LES[id];if(L&&r.ok){const n=r.ok.filter(Boolean).length;if(n===L.qs.length)return 'ma';if(n>=L.qs.length/2)return 'fa'}return r.seen?'st':''}
@@ -574,7 +575,7 @@ function route(){const h=location.hash.slice(1)||'home';let html=null,cur='';
  else if(h.startsWith('c-')&&C[h.slice(2)]){const c=C[h.slice(2)];html=course(c);cur='grade-'+c.gr[0]}
  else if(h.startsWith('l-')){html=lesson(h);if(html)cur='grade-'+parseL(h).c.gr[0]}
  app.innerHTML=html||notFound();
- $('#nav').innerHTML=[...GRADES.map(g=>['grade-'+g,'Grade '+g]),['subjects','Subjects']].map(([id,n])=>`<a href="#${id}" class="${id===cur?'on':''}" ${id===cur?'aria-current="page"':''}>${n}</a>`).join('');
+ $('#nav').innerHTML='<span class="nlab" aria-hidden="true">Grade</span>'+[...GRADES.map(g=>['grade-'+g,g,'Grade '+g]),['subjects','Subjects','All subjects']].map(([id,n,l])=>`<a href="#${id}" class="${id===cur?'on':''}" aria-label="${l}" ${id===cur?'aria-current="page"':''}>${n}</a>`).join('');
  if(h.startsWith('l-')&&html){bindSlope();bindPractice(h);loadRead(h)}
  window.scrollTo(0,0)}
 function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('show'),2600)}
