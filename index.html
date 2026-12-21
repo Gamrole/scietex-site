@@ -8,12 +8,12 @@
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
 /* VOICE everyday learning for 11 to 18 year olds: bright, clear, never childish
-   IDEA a student's highlighted notebook and desk: highlighter yellow, graph paper, four objects for four subjects
+   IDEA a student's notebook and desk: black fields with white type, graph paper, four objects for four subjects
    PICTURE the desk strip: graph card, flask, book stack and globe, each a door into its subject
-   COLOUR white ground, highlighter yellow fields, ink black; subject colours blue, orange, pink, violet
+   COLOUR white ground, black fields with white text (--hi/--hiink/--desk), ink black; subject colours blue, orange, pink, violet
    TYPE Lexend (a typeface designed for reading fluency) for display and text
    LAYOUT title and grade picker over the full-width desk; phones stack title, desk, picker */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121319);--ink:light-dark(#15161d,#eef0f6);--mute:light-dark(#585c6b,#a7acba);--line:light-dark(#e2e4eb,#2b2d38);--card:light-dark(#f5f6f9,#1b1d26);--hi:light-dark(#ffd23f,#3a3110);--hiink:light-dark(#15161d,#ffe27a);--desk:light-dark(#f2c21b,#2a230b);--m:light-dark(#2f54eb,#8aa2ff);--s:light-dark(#d9480f,#ff9a62);--e:light-dark(#c2255c,#f783ac);--h:light-dark(#6741d9,#a891ff);--ok:light-dark(#2b8a3e,#69db7c);--bad:light-dark(#c92a2a,#ff8787)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121319);--ink:light-dark(#15161d,#eef0f6);--mute:light-dark(#585c6b,#a7acba);--line:light-dark(#e2e4eb,#2b2d38);--card:light-dark(#f5f6f9,#1b1d26);--hi:#000000;--hiink:#ffffff;--desk:#000000;--m:light-dark(#2f54eb,#8aa2ff);--s:light-dark(#d9480f,#ff9a62);--e:light-dark(#c2255c,#f783ac);--h:light-dark(#6741d9,#a891ff);--ok:light-dark(#2b8a3e,#69db7c);--bad:light-dark(#c92a2a,#ff8787)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:80px}
@@ -34,7 +34,7 @@ p{margin:0 0 12px}
 .top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;gap:14px;padding:10px max(5vw,16px);flex-wrap:wrap}
 .logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:20px;text-decoration:none;letter-spacing:-.02em}
-.logo b{background:linear-gradient(transparent 55%,var(--hi) 55%);padding:0 2px}
+.logo b{background:var(--hi);color:var(--hiink);padding:0 5px;border-radius:4px}
 .nav{display:flex;gap:4px;flex-wrap:wrap}
 .nav a{text-decoration:none;padding:8px 10px;border-radius:8px;font-weight:500;font-size:15px}
 .nav{align-items:center}.nav .nlab{font-size:14px;color:var(--mute);margin-right:2px}.nav a[href^="#grade-"]{min-width:36px;text-align:center}.nav a[href="#subjects"]{margin-left:8px}
@@ -64,7 +64,7 @@ p{margin:0 0 12px}
 .gt:hover{transform:translateY(-6px)}
 .gt .small{color:var(--mute);font-weight:500}
 .gt b{font-size:clamp(22px,2.6vw,32px);line-height:1.1}
-.gt.on{box-shadow:inset 0 0 0 3px var(--hiink)}
+.gt.on{box-shadow:inset 0 0 0 3px var(--ink)}
 .gsec{margin-bottom:38px}
 .gsec h2 a{text-decoration:none;color:inherit}
 .gsec h2 a:hover{text-decoration:underline}
@@ -120,7 +120,7 @@ p{margin:0 0 12px}
 .vid{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#0e1020;color:#fff}
 .vid svg.po{position:absolute;inset:0;width:100%;height:100%}
 .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:76px;height:76px;border-radius:50%;border:0;background:var(--hi);cursor:pointer;box-shadow:0 6px 20px #0006}
-.play::after{content:"";position:absolute;left:31px;top:24px;border-left:22px solid #15161d;border-top:14px solid transparent;border-bottom:14px solid transparent}
+.play::after{content:"";position:absolute;left:31px;top:24px;border-left:22px solid var(--hiink);border-top:14px solid transparent;border-bottom:14px solid transparent}
 .vbar{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;padding:10px 14px;background:linear-gradient(transparent,#000a);font-size:14px}
 .vmsg{position:absolute;inset:0;display:none;place-items:center;text-align:center;padding:24px;background:#0e1020ee}
 .vid.on .vmsg{display:grid}
@@ -180,7 +180,7 @@ footer a:hover{text-decoration:underline}
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <a class="logo" href="#home" aria-label="Scietex Academy home"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="3" y="15" width="24" height="9" rx="2" fill="var(--hi)"/><path d="M7 21 21 5l4 4-14 16H7z" fill="var(--ink)"/><path d="M21 5l4 4 2-2-4-4z" fill="var(--m)"/></svg><span>Scietex <b>Academy</b></span></a>
+  <a class="logo" href="#home" aria-label="Scietex Academy home"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="3" y="15" width="24" height="9" rx="2" fill="var(--hi)"/><path d="M7 21 21 5l4 4-14 16H7z" fill="var(--ink)" stroke="var(--bg)" stroke-width="1.5" stroke-linejoin="round"/><path d="M21 5l4 4 2-2-4-4z" fill="var(--m)"/></svg><span>Scietex <b>Academy</b></span></a>
   <nav class="nav" id="nav"></nav>
   <div class="find"><input id="q" type="search" placeholder="Search courses and lessons" aria-label="Search courses and lessons" autocomplete="off"><div class="res" id="res"></div></div>
   <button class="btn ghost" id="signin">Sign in</button>
@@ -197,7 +197,7 @@ footer a:hover{text-decoration:underline}
   <h3>Guesses to confirm</h3>
   <p class="small mute">Each choice below is a guess about what you want. Tell me which to keep or change.</p>
   <ol>
-    <li><b>Name and look.</b> "Scietex Academy", with a highlighter-yellow notebook style and Lexend, a font made for easy reading.</li>
+    <li><b>Name and look.</b> "Scietex Academy", with a black and white notebook style and Lexend, a font made for easy reading.</li>
     <li><b>Course list.</b> Follows the Ethiopian new curriculum for grades 7 to 12, one course per subject per grade. Unit names come from the student textbooks. Unit lists for English, Citizenship education and Grade 8 Mathematics are still to be added.</li>
     <li><b>Structure.</b> Grade first: each grade has one page with all its subjects together. Then course, unit and lesson. You can still browse by subject. Every lesson has a video, a reading and practice questions.</li>
     <li><b>Mastery.</b> Four levels per lesson (Not started, Attempted, Familiar, Mastered) set by the practice score.</li>
