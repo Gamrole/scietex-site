@@ -51,8 +51,10 @@ footer .logo .brand{color:#ff5c5c}
 .res a:hover{background:var(--card)}
 .res span{display:block;font-size:13px;color:var(--mute)}
 /* language switcher */
-.lang{display:flex;border:1.5px solid var(--line);border-radius:22px;padding:3px;gap:2px;background:var(--card)}
-.lang button{min-height:36px;padding:0 11px;border:0;border-radius:18px;background:transparent;font-size:14px;font-weight:500;cursor:pointer;white-space:nowrap}
+.langbar{background:var(--card);border-bottom:1px solid var(--line)}
+.langbar .wrap{display:flex;align-items:center;justify-content:flex-end;gap:8px;padding:4px max(5vw,16px)}
+.lang{display:flex;gap:2px}
+.lang button{min-height:32px;padding:0 11px;border:0;border-radius:16px;background:transparent;font-size:14px;font-weight:500;cursor:pointer;white-space:nowrap}
 .lang button[lang=am]{font-family:Lexend,"Noto Sans Ethiopic","Nyala","Abyssinica SIL",system-ui,sans-serif}
 .lang button:hover{background:var(--line)}
 .lang button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:700}
@@ -188,11 +190,11 @@ footer a:hover{text-decoration:underline}
 </style>
 </head>
 <body>
+<div class="langbar"><div class="wrap"><span class="small mute" aria-hidden="true">Language</span><div class="lang" id="lang" role="group" aria-label="Language"></div></div></div>
 <header class="top"><div class="wrap">
   <a class="logo" href="#home" aria-label="Scietex Academy home"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="3" y="15" width="24" height="9" rx="2" fill="var(--hi)"/><path d="M7 21 21 5l4 4-14 16H7z" fill="var(--ink)" stroke="var(--bg)" stroke-width="1.5" stroke-linejoin="round"/><path d="M21 5l4 4 2-2-4-4z" fill="var(--m)"/></svg><span><i class="brand">Scietex</i> <b>Academy</b></span></a>
   <nav class="nav" id="nav"></nav>
   <div class="find"><input id="q" type="search" placeholder="Search courses and lessons" aria-label="Search courses and lessons" data-i18n-attr="placeholder,aria-label" autocomplete="off"><div class="res" id="res"></div></div>
-  <div class="lang" id="lang" role="group" aria-label="Language"></div>
   <button class="btn ghost" id="signin" data-i18n>Sign in</button>
 </div></header>
 <main id="app"></main>
