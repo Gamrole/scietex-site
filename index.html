@@ -43,7 +43,7 @@ footer .logo .brand{color:#ff5c5c}
 .nav{align-items:center}.nav .nlab{font-size:14px;color:var(--mute);margin-right:2px}.nav a[href^="#grade-"]{min-width:36px;text-align:center}
 .nav a:hover,.nav a.on{background:var(--card)}
 .nav a.on{box-shadow:inset 0 -3px 0 var(--c,var(--ink))}
-.find{position:relative;flex:1 1 110px;max-width:220px;margin-left:auto}
+.find{position:relative;flex:1 1 110px;min-width:0;max-width:220px;margin-left:auto}
 .find input{width:100%;height:44px;border:1.5px solid var(--line);border-radius:22px;padding:0 16px;font-size:16px;background:var(--card)}
 .res{position:absolute;top:50px;left:0;right:0;background:var(--bg);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px #0002;max-height:60vh;overflow:auto;display:none}
 .res.show{display:block}
@@ -183,7 +183,7 @@ footer a:hover{text-decoration:underline}
 .toast{position:fixed;left:50%;top:76px;transform:translateX(-50%);z-index:40;background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:12px;display:none;max-width:90vw}
 .toast.show{display:block}
 @media(max-width:900px){.cwrap,.lwrap{grid-template-columns:minmax(0,1fr)}.side{position:static}.tool{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:720px){.gtiles{grid-template-columns:repeat(3,minmax(0,1fr));border-bottom-width:10px}.hero .wrap{grid-template-columns:minmax(0,1fr)}.desk{grid-template-columns:repeat(2,minmax(0,1fr));border-bottom-width:10px}.split,.steps{grid-template-columns:minmax(0,1fr)}.subhead .wrap{grid-template-columns:minmax(0,1fr) 120px}footer .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.find{order:3;flex:1 1 140px;margin-left:0}.lang{order:4}}
+@media(max-width:720px){.gtiles{grid-template-columns:repeat(3,minmax(0,1fr));border-bottom-width:10px}.hero .wrap{grid-template-columns:minmax(0,1fr)}.desk{grid-template-columns:repeat(2,minmax(0,1fr));border-bottom-width:10px}.split,.steps{grid-template-columns:minmax(0,1fr)}.subhead .wrap{grid-template-columns:minmax(0,1fr) 120px}footer .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.find{order:3;flex:1 1 140px;max-width:none;margin-left:0}.lang{order:4}}
 @media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}.cont{grid-template-columns:minmax(0,1fr)}.thumb{width:100%}.nav a{padding:8px 7px}.subhead .wrap{grid-template-columns:minmax(0,1fr)}.subhead svg{display:none}}
 @media(prefers-reduced-motion:reduce){.obj,.gt{transition:none}.obj:hover,.gt:hover{transform:none}}
 </style>
