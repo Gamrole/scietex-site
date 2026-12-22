@@ -28,4 +28,4 @@ Only change the "@" A/AAAA/CNAME records and "www". Note the old values first so
 
 ## Logo
 - img/s-icon.webp (1x) and img/s-icon@2x.webp: the blue S cut out of "Scietex Logo.png" with a transparent background, used in the header and footer (about 2 to 5 KB).
-- img/icon-32.png, img/icon-192.png and favicon.ico are the browser tab icons; img/apple-touch-icon.png (on the logo's navy) is used when the site is added to a phone's home screen.
+- img/icon-32.png and favicon.ico are the browser tab icons; img/apple-touch-icon.png (on the logo's navy) is used when the site is added to a phone's home screen.
