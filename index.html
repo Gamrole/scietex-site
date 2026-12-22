@@ -6,6 +6,7 @@
 <title>Scietex Academy</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@500;700&text=%E1%8A%A0%E1%88%9B%E1%88%AD%E1%8A%9B&display=swap" rel="stylesheet">
 <style>
 /* VOICE everyday learning for 11 to 18 year olds: bright, clear, never childish
    IDEA a student's notebook and desk: black fields with white type, graph paper, four objects for four subjects
@@ -49,6 +50,12 @@ footer .logo .brand{color:#ff5c5c}
 .res a{display:block;padding:10px 14px;text-decoration:none;border-bottom:1px solid var(--line)}
 .res a:hover{background:var(--card)}
 .res span{display:block;font-size:13px;color:var(--mute)}
+/* language switcher */
+.lang{display:flex;border:1.5px solid var(--line);border-radius:22px;padding:3px;gap:2px;background:var(--card)}
+.lang button{min-height:36px;padding:0 11px;border:0;border-radius:18px;background:transparent;font-size:14px;font-weight:500;cursor:pointer;white-space:nowrap}
+.lang button[lang=am]{font-family:Lexend,"Noto Sans Ethiopic","Nyala","Abyssinica SIL",system-ui,sans-serif}
+.lang button:hover{background:var(--line)}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:700}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border-radius:22px;border:0;background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none;cursor:pointer}
 .btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
 .btn:hover{filter:brightness(1.15)}
@@ -184,15 +191,16 @@ footer a:hover{text-decoration:underline}
 <header class="top"><div class="wrap">
   <a class="logo" href="#home" aria-label="Scietex Academy home"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="3" y="15" width="24" height="9" rx="2" fill="var(--hi)"/><path d="M7 21 21 5l4 4-14 16H7z" fill="var(--ink)" stroke="var(--bg)" stroke-width="1.5" stroke-linejoin="round"/><path d="M21 5l4 4 2-2-4-4z" fill="var(--m)"/></svg><span><i class="brand">Scietex</i> <b>Academy</b></span></a>
   <nav class="nav" id="nav"></nav>
-  <div class="find"><input id="q" type="search" placeholder="Search courses and lessons" aria-label="Search courses and lessons" autocomplete="off"><div class="res" id="res"></div></div>
-  <button class="btn ghost" id="signin">Sign in</button>
+  <div class="find"><input id="q" type="search" placeholder="Search courses and lessons" aria-label="Search courses and lessons" data-i18n-attr="placeholder,aria-label" autocomplete="off"><div class="res" id="res"></div></div>
+  <div class="lang" id="lang" role="group" aria-label="Language"></div>
+  <button class="btn ghost" id="signin" data-i18n>Sign in</button>
 </div></header>
 <main id="app"></main>
 <footer class="band"><div class="wrap">
-  <div><div class="logo" style="margin-bottom:8px"><span><i class="brand">Scietex</i> <b style="background:none">Academy</b></span></div><p class="small">Free lessons, videos and practice for grades 7 to 12.</p><p class="small">Prototype: courses, lessons and progress shown here are samples.</p></div>
-  <div><h3 style="font-size:16px;margin-bottom:6px">Learn</h3><a href="#grades">Grades 7 to 12</a><a href="#math">Math</a><a href="#science">Science</a><a href="#english">English</a><a href="#social">Social science</a></div>
-  <div><h3 style="font-size:16px;margin-bottom:6px">About</h3><a href="#home" data-soon>Our mission</a><a href="#home" data-soon>For teachers</a><a href="#home" data-soon>For parents</a></div>
-  <div><h3 style="font-size:16px;margin-bottom:6px">Help</h3><a href="#home" data-soon>Help center</a><a href="#home" data-soon>Accessibility</a><a href="#home" data-soon>Contact us</a></div>
+  <div><div class="logo" style="margin-bottom:8px"><span><i class="brand">Scietex</i> <b style="background:none">Academy</b></span></div><p class="small" data-i18n>Free lessons, videos and practice for grades 7 to 12.</p><p class="small">Prototype: courses, lessons and progress shown here are samples.</p></div>
+  <div><h3 data-i18n style="font-size:16px;margin-bottom:6px">Learn</h3><a data-i18n href="#grades">Grades 7 to 12</a><a data-i18n href="#math">Math</a><a data-i18n href="#science">Science</a><a data-i18n href="#english">English</a><a data-i18n href="#social">Social science</a></div>
+  <div><h3 data-i18n style="font-size:16px;margin-bottom:6px">About</h3><a data-i18n href="#home" data-soon>Our mission</a><a data-i18n href="#home" data-soon>For teachers</a><a data-i18n href="#home" data-soon>For parents</a></div>
+  <div><h3 data-i18n style="font-size:16px;margin-bottom:6px">Help</h3><a data-i18n href="#home" data-soon>Help center</a><a data-i18n href="#home" data-soon>Accessibility</a><a data-i18n href="#home" data-soon>Contact us</a></div>
 </div></footer>
 <button class="gbtn" id="gbtn" aria-expanded="false" aria-controls="gpan">Design guesses</button>
 <div class="gpan" id="gpan" role="dialog" aria-label="Design guesses">
@@ -467,6 +475,16 @@ const LES={
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+/* languages: English is the main language. To translate, add 'English text':'translation' pairs to I18N.am or I18N.om.
+   Anything without a translation shows in English. Static HTML marked data-i18n (text) or data-i18n-attr (attributes) is translated too. */
+const LANGS=[['en','EN','English'],['am','አማርኛ','Amharic'],['om','Afaan Oromoo','Afaan Oromo']];
+const I18N={en:{},am:{},om:{}};
+let LANG=store.get('stx-lang','en');if(!I18N[LANG])LANG='en';
+const t=s=>(I18N[LANG]&&I18N[LANG][s])||s;
+function applyLang(){document.documentElement.lang=LANG;
+ document.querySelectorAll('[data-i18n]').forEach(e=>{if(e.dataset.en==null)e.dataset.en=e.textContent;e.textContent=t(e.dataset.en)});
+ document.querySelectorAll('[data-i18n-attr]').forEach(e=>e.dataset.i18nAttr.split(',').forEach(a=>{const k='en'+a.replace(/-/g,'');if(e.dataset[k]==null)e.dataset[k]=e.getAttribute(a);e.setAttribute(a,t(e.dataset[k]))}));
+ $('#lang').innerHTML=LANGS.map(([c,n,l])=>`<button type="button" lang="${c}" data-lang="${c}" aria-pressed="${c===LANG}" title="${l}">${n}</button>`).join('')}
 const SEED={'l-g10-math-1-1':{s:'ma'},'l-g10-math-1-2':{s:'ma'},'l-g10-math-1-3':{s:'fa'},'l-g10-math-7-1':{s:'ma'},'l-g10-math-7-2':{s:'fa'},'l-g10-math-7-3':{seen:1,ok:[1,1,0,0,0]},'l-g12-biology-1-1':{s:'ma'},'l-g12-biology-1-2':{s:'st'}};
 let P=store.get('stx-p',null)||JSON.parse(JSON.stringify(SEED));
 let G=store.get('stx-g',9);if(G<7)G=9;let LAST=store.get('stx-last','l-g10-math-7-3');
@@ -569,7 +587,7 @@ function bindPractice(id){const L=LES[id],box=$('#qs');if(!L||!box)return;const 
  meter()}
 /* router */
 const app=$('#app');
-function route(){const h=location.hash.slice(1)||'home';let html=null,cur='';
+function route(keep){const h=location.hash.slice(1)||'home';let html=null,cur='';
  if(h==='home')html=home();else if(h==='subjects'){html=subjects();cur='subjects'}
  else if(h==='grades'){html=grades();cur='grades'}
  else if(/^grade-\d+$/.test(h)&&GRADES.includes(+h.slice(6))){const g=+h.slice(6);G=g;store.set('stx-g',G);html=grade(g);cur=h}
@@ -577,11 +595,12 @@ function route(){const h=location.hash.slice(1)||'home';let html=null,cur='';
  else if(h.startsWith('c-')&&C[h.slice(2)]){const c=C[h.slice(2)];html=course(c);cur='grade-'+c.gr[0]}
  else if(h.startsWith('l-')){html=lesson(h);if(html)cur='grade-'+parseL(h).c.gr[0]}
  app.innerHTML=html||notFound();
- $('#nav').innerHTML='<span class="nlab" aria-hidden="true">Grade</span>'+[...GRADES.map(g=>['grade-'+g,g,'Grade '+g]),['subjects','Subjects','All subjects']].map(([id,n,l])=>`<a href="#${id}" class="${id===cur?'on':''}" aria-label="${l}" ${id===cur?'aria-current="page"':''}>${n}</a>`).join('');
+ $('#nav').innerHTML=`<span class="nlab" aria-hidden="true">${t('Grade')}</span>`+[...GRADES.map(g=>['grade-'+g,g,t('Grade')+' '+g]),['subjects',t('Subjects'),t('All subjects')]].map(([id,n,l])=>`<a href="#${id}" class="${id===cur?'on':''}" aria-label="${l}" ${id===cur?'aria-current="page"':''}>${n}</a>`).join('');
  if(h.startsWith('l-')&&html){bindSlope();bindPractice(h);loadRead(h)}
- window.scrollTo(0,0)}
+ if(!keep)window.scrollTo(0,0)}
 function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('show'),2600)}
-document.addEventListener('click',e=>{const g=e.target.closest('[data-g]');if(g){G=+g.dataset.g;store.set('stx-g',G);route();return}
+document.addEventListener('click',e=>{const lb=e.target.closest('[data-lang]');if(lb){const c=lb.dataset.lang;if(c!==LANG){LANG=c;store.set('stx-lang',LANG);applyLang();route(true);if(c!=='en')toast(LANGS.find(x=>x[0]===c)[2]+' text is coming soon. Pages show in English for now.')}return}
+ const g=e.target.closest('[data-g]');if(g){G=+g.dataset.g;store.set('stx-g',G);route();return}
  if(e.target.closest('[data-soon]')){e.preventDefault();toast('Not part of this prototype yet.');return}
  if(e.target.closest('#play')){$('#vid').classList.add('on');return}
  if(e.target.closest('#markdone')){const id=location.hash.slice(1);P[id]={s:'ma'};save();toast('Marked as mastered.');route();return}
@@ -594,7 +613,8 @@ $('#q').oninput=e=>{const v=e.target.value.trim().toLowerCase(),r=$('#res');if(!
  const m=IDX.filter(x=>x[0].toLowerCase().includes(v)||x[1].toLowerCase().includes(v)).slice(0,8);
  r.innerHTML=m.length?m.map(x=>`<a href="#${x[2]}">${x[0]}<span>${x[1]}</span></a>`).join(''):`<a href="#subjects">No matches for "${esc(e.target.value)}"<span>Browse all subjects</span></a>`;r.classList.add('show')};
 $('#res').onclick=()=>{$('#res').classList.remove('show');$('#q').value=''};
-window.addEventListener('hashchange',route);
+window.addEventListener('hashchange',()=>route());
+applyLang();
 route();
 }
 </script>
