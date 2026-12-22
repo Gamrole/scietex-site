@@ -19,3 +19,9 @@ Upload this folder, then add scietex.com as a custom domain and follow the recor
 ## Do not touch
 Leave your MX, SPF/DKIM TXT and any other email records as they are, so email at scietex.com keeps working.
 Only change the "@" A/AAAA/CNAME records and "www". Note the old values first so you can roll back.
+
+## Keeping the site light for 3G phones
+- Fonts are served from fonts/ (no Google Fonts requests). lexend.woff2 is Lexend's Latin set, weights 400 to 800 only.
+- Each lesson's reading and quiz are in lessons/<id>.json and load only when that lesson opens. index.html keeps a short entry per lesson in `const LES` (video, textbook line, rf, nq = number of questions).
+- YouTube loads only when the student taps the video; until then the page shows the video's thumbnail.
+- An Amharic font, when added, should be a subset of only the Ethiopic letters used, served from fonts/ with a unicode-range so English pages never download it.
