@@ -42,6 +42,10 @@ footer .logo .brand{color:#ff5c5c}
 .nav a{text-decoration:none;padding:8px 10px;border-radius:8px;font-weight:500;font-size:15px}
 .nav{align-items:center}.nav .nlab{font-size:14px;color:var(--mute);margin-right:2px}.nav a[href^="#grade-"]{min-width:36px;text-align:center}
 .nav a:hover,.nav a.on{background:var(--card)}
+/* g8: Grades 5 and 6 are in the menu too (Amharic or Afaan Oromo chosen), so the grade links get a little tighter */
+.nav.g8 a[href^="#grade-"]{min-width:30px}
+@media(max-width:1180px) and (min-width:721px){.nav.g8 .nlab{display:none}.nav.g8 a{padding:8px 4px}}
+@media(max-width:420px){.nav.g8 .nlab{display:none}}
 .nav a.on{box-shadow:inset 0 -3px 0 var(--c,var(--ink))}
 .find{position:relative;flex:1 1 110px;min-width:0;max-width:220px;margin-left:auto}
 .find input{width:100%;height:44px;border:1.5px solid var(--line);border-radius:22px;padding:0 16px;font-size:16px;background:var(--card)}
@@ -628,6 +632,7 @@ function route(keep){const h=location.hash.slice(1)||'home';let html=null,cur=''
  else if(h.startsWith('l-')){html=lesson(h);if(html)cur='grade-'+parseL(h).c.gr[0]}
  app.innerHTML=html||notFound();
  $('#nav').innerHTML=`<span class="nlab" aria-hidden="true">${t('Grade')}</span>`+navG().map(g=>['grade-'+g,g,t('Grade')+' '+g]).map(([id,n,l])=>`<a href="#${id}" class="${id===cur?'on':''}" aria-label="${l}" ${id===cur?'aria-current="page"':''}>${n}</a>`).join('');
+ $('#nav').classList.toggle('g8',LANG!=='en');
  applyLang();
  if(h.startsWith('l-')&&html){bindSlope();bindPractice(h);loadRead(h)}
  if(!keep)window.scrollTo(0,0)}
