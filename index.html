@@ -440,7 +440,7 @@ const TOOL=`<div class="tool"><div class="fig"><svg id="sl" role="img" aria-labe
 function lesson(id){const {c,u,k}=parseL(id);if(!c||!c.units[u-1]||!c.units[u-1][1][k-1])return null;
  const L=LES[id],col=subColor(c.sub),title=tLes(c.units[u-1][1][k-1],c.units[u-1][0]);LAST=id;store.set('stx-last',id);P[id]=P[id]||{};if(!P[id].seen&&!P[id].s){P[id].seen=1;save()}
  const up=c.units[u-1][1];const nx=k<up.length?lid(c.id,u,k+1):u<c.units.length?lid(c.id,u+1,1):'';
- const poster=L?POSTER[L.poster]:POSTER.plain(col);
+ const poster=L&&L.poster?POSTER[L.poster]:POSTER.plain(col);
  const tool=TOOL;
  return `<section class="band" style="--c:${col};padding-bottom:0"><div class="wrap"><div class="crumb"><a href="#home">${t('Home')}</a>›<a href="#grade-${c.gr[0]}">${grTxt(c.gr)}</a>›<a href="#c-${c.id}">${cName(c)}</a>›<span class="mute">${tf('Unit {n}',{n:u})}</span></div><h1 style="font-size:clamp(28px,4vw,44px)">${title}</h1></div></section>
  <section class="band" style="--c:${col}"><div class="wrap lwrap"><div>
