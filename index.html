@@ -524,7 +524,9 @@ const POSTER={
 };
 const subColor=s=>`var(${s.v})`;
 const sc=s=>Object.values(C).filter(c=>c.sub===s).sort((a,b)=>a.gr[0]-b.gr[0]);
-const card=(c,showSub)=>{const p=cProg(c);return `<a class="cc ${c.gr.includes(G)?'match':''}" style="--c:${subColor(c.sub)}" href="#c-${c.id}"><span class="tag">${showSub?t(c.sub.name):grTxt(c.gr)}</span><h3>${cName(c)}</h3><div class="gr">${showSub?grTxt(c.gr)+' · ':''}${c.units.length?tf('{n} units',{n:c.units.length}):t('Units to be added')}${c.st?' · '+STREAM[c.st]:''}</div>${p?`<div class="bar"><i style="width:${p}%"></i></div><div class="gr" style="margin-top:4px">${tf('{p}% complete',{p})}</div>`:''}</a>`};
+// showSub=1 is the grade-page card: the page already names the grade (and, for grades 11-12, the stream group),
+// so the card shows the plain subject name and leaves out "Grade N", the stream, and a tag that repeats the name.
+const card=(c,showSub)=>{const p=cProg(c),tag=showSub?(c.sub.name===c.label?'':t(c.sub.name)):grTxt(c.gr);return `<a class="cc ${c.gr.includes(G)?'match':''}" style="--c:${subColor(c.sub)}" href="#c-${c.id}">${tag?`<span class="tag">${tag}</span>`:''}<h3>${showSub?t(c.label):cName(c)}</h3><div class="gr">${c.units.length?tf('{n} units',{n:c.units.length}):t('Units to be added')}${c.st&&!showSub?' · '+STREAM[c.st]:''}</div>${p?`<div class="bar"><i style="width:${p}%"></i></div><div class="gr" style="margin-top:4px">${tf('{p}% complete',{p})}</div>`:''}</a>`};
 const GRADES=[7,8,9,10,11,12];
 const gc=g=>Object.values(C).filter(c=>c.gr[0]===g);
 const gSubs=g=>[...new Set(gc(g).map(c=>c.label))];
