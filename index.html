@@ -43,7 +43,7 @@ footer .logo .brand{color:#ff5c5c}
 .nav{align-items:center}.nav .nlab{font-size:14px;color:var(--mute);margin-right:2px}.nav a[href^="#grade-"]{min-width:36px;text-align:center}
 .nav a:hover,.nav a.on{background:var(--card)}
 .nav a.on{box-shadow:inset 0 -3px 0 var(--c,var(--ink))}
-.find{position:relative;flex:0 1 190px;min-width:110px;margin-left:auto}
+.find{position:relative;flex:1 1 110px;max-width:220px;margin-left:auto}
 .find input{width:100%;height:44px;border:1.5px solid var(--line);border-radius:22px;padding:0 16px;font-size:16px;background:var(--card)}
 .res{position:absolute;top:50px;left:0;right:0;background:var(--bg);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px #0002;max-height:60vh;overflow:auto;display:none}
 .res.show{display:block}
@@ -53,7 +53,7 @@ footer .logo .brand{color:#ff5c5c}
 /* language switcher */
 .lang{display:flex;gap:2px;flex:none;padding:3px;border:1.5px solid var(--line);border-radius:22px}
 .lang button{min-height:32px;padding:0 11px;border:0;border-radius:16px;background:transparent;font-size:14px;font-weight:500;cursor:pointer;white-space:nowrap}
-@media(max-width:1180px) and (min-width:721px){.top .wrap{gap:10px}.nav a{padding:8px 7px}.lang button{padding:0 8px}.find{min-width:100px}}
+@media(max-width:1180px) and (min-width:721px){.top .wrap{gap:10px;padding-left:min(5vw,32px);padding-right:min(5vw,32px)}.nav a{padding:8px 7px}.lang button{padding:0 8px}.find{flex-basis:100px}}
 .lang button[lang=am]{font-family:Lexend,"Noto Sans Ethiopic","Nyala","Abyssinica SIL",system-ui,sans-serif}
 .lang button:hover{background:var(--line)}
 .lang button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:700}
