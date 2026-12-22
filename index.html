@@ -40,7 +40,7 @@ p{margin:0 0 12px}
 footer .logo .brand{color:#ff5c5c}
 .nav{display:flex;gap:4px;flex-wrap:wrap}
 .nav a{text-decoration:none;padding:8px 10px;border-radius:8px;font-weight:500;font-size:15px}
-.nav{align-items:center}.nav .nlab{font-size:14px;color:var(--mute);margin-right:2px}.nav a[href^="#grade-"]{min-width:36px;text-align:center}.nav a[href="#subjects"]{margin-left:8px}
+.nav{align-items:center}.nav .nlab{font-size:14px;color:var(--mute);margin-right:2px}.nav a[href^="#grade-"]{min-width:36px;text-align:center}
 .nav a:hover,.nav a.on{background:var(--card)}
 .nav a.on{box-shadow:inset 0 -3px 0 var(--c,var(--ink))}
 .find{position:relative;flex:1 1 200px;max-width:340px;margin-left:auto}
@@ -609,7 +609,7 @@ function route(keep){const h=location.hash.slice(1)||'home';let html=null,cur=''
  else if(h.startsWith('c-')&&C[h.slice(2)]){const c=C[h.slice(2)];html=course(c);cur='grade-'+c.gr[0]}
  else if(h.startsWith('l-')){html=lesson(h);if(html)cur='grade-'+parseL(h).c.gr[0]}
  app.innerHTML=html||notFound();
- $('#nav').innerHTML=`<span class="nlab" aria-hidden="true">${t('Grade')}</span>`+[...GRADES.map(g=>['grade-'+g,g,t('Grade')+' '+g]),['subjects',t('Subjects'),t('All subjects')]].map(([id,n,l])=>`<a href="#${id}" class="${id===cur?'on':''}" aria-label="${l}" ${id===cur?'aria-current="page"':''}>${n}</a>`).join('');
+ $('#nav').innerHTML=`<span class="nlab" aria-hidden="true">${t('Grade')}</span>`+GRADES.map(g=>['grade-'+g,g,t('Grade')+' '+g]).map(([id,n,l])=>`<a href="#${id}" class="${id===cur?'on':''}" aria-label="${l}" ${id===cur?'aria-current="page"':''}>${n}</a>`).join('');
  applyLang();
  if(h.startsWith('l-')&&html){bindSlope();bindPractice(h);loadRead(h)}
  if(!keep)window.scrollTo(0,0)}
