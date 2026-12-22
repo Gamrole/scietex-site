@@ -25,3 +25,7 @@ Only change the "@" A/AAAA/CNAME records and "www". Note the old values first so
 - Each lesson's reading and quiz are in lessons/<id>.json and load only when that lesson opens. index.html keeps a short entry per lesson in `const LES` (video, textbook line, rf, nq = number of questions).
 - YouTube loads only when the student taps the video; until then the page shows the video's thumbnail.
 - An Amharic font, when added, should be a subset of only the Ethiopic letters used, served from fonts/ with a unicode-range so English pages never download it.
+
+## Logo
+- img/s-icon.webp (1x) and img/s-icon@2x.webp: the blue S cut out of "Scietex Logo.png" with a transparent background, used in the header and footer (about 2 to 5 KB).
+- img/icon-32.png, img/icon-192.png and favicon.ico are the browser tab icons; img/apple-touch-icon.png (on the logo's navy) is used when the site is added to a phone's home screen.
