@@ -1,0 +1,94 @@
+{
+ "read": "<p>Go to a market in Merkato or in your own town. One trader measures teff with a tin cup, another weighs coffee on a scale, and a tailor measures cloth with a tape. In some villages people still measure cotton with the palm of the hand and the length of a field in footsteps. Are all these measurements fair? Would the same object give the same result in Bahir Dar and in Hawassa? In this lesson you will learn how to read a scale, the four types of measurement scale, why we need standards, and the SI system with its seven basic quantities.</p>\n<h3>1. Why physics needs measurement</h3>\n<p>Physics begins with observations of phenomena, events, matter or energy. Through careful, controlled experiments and logical thinking, physical phenomena are described <b>quantitatively</b>, that is, with numbers. Any quantitative description of a property needs comparison with the scale of a measuring device. For example, length needs a metre stick, time needs a watch, and mass needs a beam balance.</p>\n<p>Properties of different kinds cannot be compared. You cannot compare the time of travel from point A to point B with the distance between the two points, although the two quantities are related. Time and length are both <b>physical quantities</b>, but they are completely different types, measured by different devices and in different units.</p>\n<h3>2. Scales and how to read them</h3>\n<div class=\"eq\">In physics a <b>scale</b> is a set of numbers, amounts, etc., used to measure or compare the level of something.</div>\n<p>The scale on a measuring device is the set of markings that show a certain amount of whatever is being measured. The more marks a device has, the more precise it is. On the scale in the textbook's Figure 2.1, successive numbered values differ by 1 and there are ten spaces between them. So each small mark represents one-tenth (0.1) of the distance to the next number. With such a scale you read the tenths from the marks and then <b>estimate</b> one more digit by eye. So a measurement can be given to two decimal places.</p>\n<svg class=\"fig\" viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"A scale from 3 to 4 with ten small spaces; a red line ends half way between 3.3 and 3.4, read as 3.35\"><line x1=\"20\" y1=\"140\" x2=\"300\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M30 140v-30 M56 140v-12 M82 140v-12 M108 140v-12 M134 140v-12 M160 140v-20 M186 140v-12 M212 140v-12 M238 140v-12 M264 140v-12 M290 140v-30\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><text x=\"26\" y=\"160\" font-size=\"13\" fill=\"currentColor\">3</text><text x=\"286\" y=\"160\" font-size=\"13\" fill=\"currentColor\">4</text><text x=\"98\" y=\"160\" font-size=\"13\" fill=\"currentColor\">3.3</text><text x=\"126\" y=\"160\" font-size=\"13\" fill=\"currentColor\">3.4</text><line x1=\"10\" y1=\"100\" x2=\"121\" y2=\"100\" stroke=\"var(--c)\" stroke-width=\"3\"/><line x1=\"121\" y1=\"92\" x2=\"121\" y2=\"140\" stroke=\"var(--s)\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><text x=\"132\" y=\"96\" font-size=\"13\" fill=\"currentColor\">ends half way: 3.35</text><text x=\"40\" y=\"190\" font-size=\"13\" fill=\"currentColor\">each small space = 0.1</text><text x=\"40\" y=\"208\" font-size=\"13\" fill=\"currentColor\">last digit (5) is estimated</text></svg>\n<h4>Worked example 1 (textbook Example 2.1)</h4>\n<p>Determine the length of the red line to two decimal places.</p>\n<ul><li>Step 1: Work out what each small mark is worth: 1 ÷ 10 spaces = 0.1.</li>\n<li>Step 2: The red line goes just past 3.3 but not quite to 3.4.</li>\n<li>Step 3: Estimate the second decimal place. The end looks roughly half way between 3.3 and 3.4.</li>\n<li>Answer: 3.35. The digits 3 and 3 are certain; the last digit 5 is estimated.</li></ul>\n<p>Today we also have <b>digital instruments</b> that show the measured value as a number with its unit. They are very easy to read compared with the usual analogue (needle or marked) instruments, and they give accurate measurements.</p>\n<h3>3. Four types of measurement scale</h3>\n<p>The unit summary lists four types of measurement scale: nominal, ordinal, interval and ratio. In physics most scales are ratio scales. The table explains each one.</p>\n<table><tr><th>Scale</th><th>What it does</th><th>Example</th></tr>\n<tr><td>Nominal</td><td>Only names or labels; no order</td><td>Numbers on football shirts</td></tr>\n<tr><td>Ordinal</td><td>Puts things in order, but the gaps are not equal</td><td>1st, 2nd and 3rd place in a race</td></tr>\n<tr><td>Interval</td><td>Equal steps, but no true zero; you can add and subtract</td><td>Temperature in °C (0 °C does not mean \"no temperature\")</td></tr>\n<tr><td>Ratio</td><td>Equal steps and a true zero; you can add, subtract, multiply and divide</td><td>Length, mass, time</td></tr></table>\n<p>On a ratio scale, 4 kg really is twice 2 kg. On an interval scale this is not true: 20 °C is not \"twice as hot\" as 10 °C. Textbook note: the unit summary and the end-of-unit questions ask about these four scales, but the body of the unit does not explain them, so they are explained here.</p>\n<h3>4. Traditional measures and the need for standards</h3>\n<p>People in different communities measure length, time, volume and mass with traditional units. However, each unit has different values at different times, places and conditions. In Ethiopia, for instance, people use the palm to measure an amount of cotton and footsteps to measure length. A person with a bigger palm collects more cotton than a person with a smaller palm. So the palm and the footstep have no standard. They make measured values inaccurate and create bias between people.</p>\n<h4>Worked example 2 (textbook Activity 2.3)</h4>\n<p>Six Grade 9 students in different parts of Ethiopia are given the same object and measure its mass \"in the same unit\". Their results are 1.6, 2.1, 2.5, 3.0, 1.1 and 3.5 units. Does this measurement have a standard?</p>\n<ul><li>Step 1: Find the range: largest − smallest = 3.5 − 1.1 = 2.4 units.</li>\n<li>Step 2: Compare with the values: the largest result is more than three times the smallest.</li>\n<li>Answer: No. The same object should give the same mass everywhere. Such a large spread, even apart from personal errors, shows the \"unit\" is not a standard.</li></ul>\n<p>If you report a measurement to someone who wants to repeat it, a standard must be defined. Whatever is chosen as a standard:</p>\n<ul><li>must be readily accessible and have some property that can be measured reliably;</li>\n<li>must give the same result when different people in different places measure with it.</li></ul>\n<div class=\"eq\"><b>Standard units</b> are conventional units used to measure physical quantities scientifically.</div>\n<h3>5. The SI system</h3>\n<p>The laws of physics are written in terms of basic quantities that need clear definitions. There are seven basic (fundamental) quantities: length (l), mass (m), time (t), temperature (T), current (I), amount of substance (n) and luminous intensity (I<sub>v</sub>). All other quantities in physics can be derived from these seven. In 2019 an international committee revised the standards for length, mass, time and the other basic quantities. The system is an adaptation of the metric system and is called the <b>SI system of units</b>.</p>\n<div class=\"eq\"><b>Metre (m):</b> the distance travelled by light in vacuum during a time of 1/299 792 458 s.<br><b>Second (s):</b> 9 192 631 770 times the period of vibration of radiation from the caesium-133 atom.<br><b>Kilogram (kg):</b> defined by fixing the Planck constant h = 6.626 070 15 × 10<sup>−34</sup> J s (J s = kg m<sup>2</sup>/s); the book writes 1 kg = 1.475 521 4 × 10<sup>40</sup> hΔf/c<sup>2</sup>.</div>\n<p>So light travels one metre in about 3.34 × 10<sup>−9</sup> s, just over three billionths of a second. Time is the interval between two events; besides the second people use the minute, hour, day, month and year. The book calls centimetre, millimetre, kilometre, gram and milligram \"non-SI units\". Textbook note: strictly, these are SI units too, formed from the metre and the gram with SI prefixes (Lesson 2.2); the tonne, minute and hour are the real non-SI units used alongside the SI.</p>\n<p><b>Why it matters:</b> A kilogram of coffee sold in Jimma must be the same as a kilogram in Addis Ababa, and a medicine dose must mean the same in every health post. Standards make trade fair and science repeatable all over the world.</p>\n<p><b>Common mistake:</b> reading a scale without first working out what each small mark is worth, or leaving out the estimated last digit. Another is thinking a traditional unit such as a palm or a footstep is a standard because everyone in the village uses it.</p>\n<p><b>Key terms:</b> physical quantity, scale, estimated digit, digital instrument, nominal, ordinal, interval and ratio scales, standard, standard unit, SI system, metre, second, kilogram</p>",
+ "qs": [
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "End of unit questions, Part I, question 1",
+   "q": "Which one of the following scales allows addition, subtraction, multiplication and division?",
+   "o": [
+    "Nominal scale",
+    "Ratio scale",
+    "Ordinal scale",
+    "Interval scale"
+   ],
+   "a": 1,
+   "hint": "Which scale has a true zero, so that 'twice as much' makes sense?",
+   "why": "A ratio scale has equal steps and a true zero, so all four operations are meaningful (4 kg is twice 2 kg). An interval scale such as °C allows only adding and subtracting differences."
+  },
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "End of unit questions, Part I, question 3",
+   "q": "The SI standard of time is based on:",
+   "o": [
+    "The daily rotation of the Earth",
+    "The yearly revolution of the Earth about the Sun",
+    "9 192 631 770 times the period of vibration of radiation from the caesium-133 atom",
+    "A precision pendulum clock"
+   ],
+   "a": 2,
+   "hint": "The 2019 SI uses an atom, not the Earth or a pendulum.",
+   "why": "The second is defined as 9 192 631 770 periods of the radiation from the caesium-133 atom. Atomic vibrations are far steadier than the Earth's motion or a pendulum."
+  },
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "End of unit questions, Part III, question 1 (as multiple choice)",
+   "q": "What is the difference between an interval scale and a ratio scale?",
+   "o": [
+    "A ratio scale has a true zero, so ratios such as 'twice as much' make sense; an interval scale has equal steps but no true zero",
+    "An interval scale only gives names; a ratio scale only puts things in order",
+    "A ratio scale has unequal steps; an interval scale has equal steps",
+    "There is no difference; the two names mean the same thing"
+   ],
+   "a": 0,
+   "hint": "Think of °C (interval) and mass in kg (ratio). What does zero mean on each?",
+   "why": "Both have equal steps, but only a ratio scale has a true zero. 0 kg means no mass, while 0 °C does not mean no temperature, so 20 °C is not twice as hot as 10 °C."
+  },
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "End of unit questions, Part III, question 4 (as multiple choice)",
+   "q": "What is the difference between traditional measuring units and scientific measuring units?",
+   "o": [
+    "Traditional units are always more precise than scientific units",
+    "Scientific units are only used in the laboratory, never in daily life",
+    "There is no difference if everyone in the village uses the same unit",
+    "Traditional units, such as a palm or a footstep, change from person to person and place to place; scientific units are standard and give the same result everywhere"
+   ],
+   "a": 3,
+   "hint": "Compare a big palm and a small palm measuring cotton.",
+   "why": "Traditional units have no standard, so they give inaccurate results and bias. Scientific (standard) units are defined so that different people in different places get the same result."
+  },
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "End of unit questions, Part III, question 5 (a) (as multiple choice)",
+   "q": "Which of these is the SI definition of the metre?",
+   "o": [
+    "The length of an average adult's footstep",
+    "One ten-millionth of the distance from the equator to the North Pole",
+    "The distance travelled by light in vacuum during a time of 1/299 792 458 s",
+    "The distance travelled by sound in air in one second"
+   ],
+   "a": 2,
+   "hint": "The 2019 SI defines the metre using the speed of light.",
+   "why": "Today the metre is the distance light travels in vacuum in 1/299 792 458 of a second. Light's speed in vacuum is the same everywhere, so this standard can be reproduced in any laboratory."
+  },
+  {
+   "t": "m",
+   "src": "ai",
+   "q": "On a ruler, the numbers 6 and 7 are separated by ten equal spaces. The end of a pencil lies past the 4th small mark after 6, about half way to the 5th mark. What is the best reading?",
+   "o": [
+    "6.4",
+    "6.45",
+    "6.5",
+    "6.04"
+   ],
+   "a": 1,
+   "hint": "First find what one small space is worth, then estimate one more digit.",
+   "why": "Each space is 1 ÷ 10 = 0.1, so the 4th mark is 6.4 and the 5th is 6.5. Half way between gives 6.45, with the last digit estimated."
+  }
+ ]
+}

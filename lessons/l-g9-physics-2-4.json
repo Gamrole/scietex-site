@@ -1,0 +1,95 @@
+{
+ "read": "<p>A minibus driver on the Addis–Adama road tells you, “We are going at 50 kilometres per hour.” A friend phones and asks, “Which way? Towards Adama or towards Addis?” The number and unit were not enough: your friend also wanted a direction. In physics, some quantities need only a number and a unit, while others also need a direction. In this lesson you will learn what a physical quantity is, how to classify physical quantities as fundamental or derived, how derived units are built from fundamental units, and how to tell scalar quantities from vector quantities.</p>\n<h3>1. Physical quantities</h3>\n<div class=\"eq\">A <b>physical quantity</b> is anything that you can measure and describe by a number and a unit. Examples are length, temperature, distance and time.</div>\n<p>Quantities that can be measured directly or indirectly are physical quantities. Each physical quantity and its unit have a symbol; for example, length has the symbol l and its unit, the metre, has the symbol m.</p>\n<p>In Activity 2.7 you measured the length and width of the blackboard directly with a tape. But you did not measure the area with a tape: you calculated it by multiplying the length by the width, A = l × w. So some quantities are measured directly, while others are found by combining two or more measured quantities. This gives two groups:</p>\n<ul><li>fundamental (basic) physical quantities;</li><li>derived physical quantities.</li></ul>\n<h3>2. Fundamental physical quantities</h3>\n<p><b>Fundamental or basic physical quantities</b> are physical quantities that cannot be described in terms of other physical quantities. The textbook also describes them as quantities that can be measured directly. The units used to measure them are called <b>fundamental units</b>; a fundamental unit does not depend on any other unit. There are seven fundamental quantities.</p>\n<table><tr><th>Basic quantity</th><th>Symbol</th><th>Basic unit</th><th>Unit symbol</th></tr>\n<tr><td>Length</td><td>l</td><td>metre</td><td>m</td></tr>\n<tr><td>Mass</td><td>m</td><td>kilogram</td><td>kg</td></tr>\n<tr><td>Time</td><td>t</td><td>second</td><td>s</td></tr>\n<tr><td>Temperature</td><td>T</td><td>kelvin</td><td>K</td></tr>\n<tr><td>Current</td><td>I</td><td>ampere</td><td>A</td></tr>\n<tr><td>Amount of substance</td><td>n</td><td>mole</td><td>mol</td></tr>\n<tr><td>Luminous intensity</td><td>I<sub>v</sub></td><td>candela</td><td>cd</td></tr></table>\n<p>Notice that the candela is a <b>unit</b>; the fundamental <b>quantity</b> it measures is luminous intensity.</p>\n<h3>3. Derived physical quantities</h3>\n<div class=\"eq\"><b>Derived physical quantities</b> depend on one or more fundamental quantities for their measurement. Their units, built from fundamental units, are called <b>derived units</b>.</div>\n<p>Area, volume, density and speed are examples of derived quantities. Table 2.4 of the textbook shows some more:</p>\n<table><tr><th>Quantity</th><th>Symbol</th><th>Formula</th><th>Unit</th></tr>\n<tr><td>Speed</td><td>v</td><td>distance ÷ time</td><td>m/s</td></tr>\n<tr><td>Density</td><td>ρ</td><td>mass ÷ volume</td><td>kg/m<sup>3</sup></td></tr>\n<tr><td>Acceleration</td><td>a</td><td>velocity ÷ time</td><td>m/s<sup>2</sup></td></tr>\n<tr><td>Force</td><td>F</td><td>mass × acceleration</td><td>newton (N) = kg m/s<sup>2</sup></td></tr>\n<tr><td>Work</td><td>W</td><td>force × displacement</td><td>joule (J) = kg m<sup>2</sup>/s<sup>2</sup></td></tr>\n<tr><td>Pressure</td><td>P</td><td>force ÷ area</td><td>pascal (Pa) = kg/(m s<sup>2</sup>)</td></tr></table>\n<h4>Worked example 1 (textbook Exercise 2.7)</h4>\n<p>Describe volume, density and speed as combinations of fundamental quantities, and find their units from the basic units.</p>\n<ul><li>Volume of a box = length × width × height, three lengths: unit m × m × m = m<sup>3</sup>.</li>\n<li>Density = mass ÷ volume: unit kg ÷ m<sup>3</sup> = kg/m<sup>3</sup>.</li>\n<li>Speed = distance (a length) ÷ time: unit m ÷ s = m/s.</li>\n<li>In the same way, force = mass × acceleration gives kg × m/s<sup>2</sup> = kg m/s<sup>2</sup>, which is named the newton (N). So the unit of force can be derived from the units of mass, length and time.</li></ul>\n<h4>Worked example 2 (textbook end-of-unit Part IV, question 6)</h4>\n<p>The area of a single ceramic tile is 0.25 m<sup>2</sup>. How many tiles cover a classroom floor of area 40 m<sup>2</sup>?</p>\n<ul><li>Area is a derived quantity (length × width), measured in m<sup>2</sup>.</li>\n<li>Number of tiles = floor area ÷ area of one tile = 40 m<sup>2</sup> ÷ 0.25 m<sup>2</sup> = 160.</li>\n<li>The units cancel, so the answer is just a number: 160 tiles.</li></ul>\n<h3>4. Scalar and vector quantities</h3>\n<p>Physical quantities can also be classified as scalars and vectors. Some are described completely by a number and a unit; a number with a unit is called a <b>magnitude</b>. Others also need a direction.</p>\n<div class=\"eq\">A <b>scalar quantity</b> has only magnitude and no direction.<br>A <b>vector quantity</b> has both magnitude and direction.</div>\n<svg class=\"fig\" viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"A scalar is a number and unit only, 50 km/h; a vector is a number, unit and direction, drawn as an arrow 50 km/h east\"><text x=\"20\" y=\"30\" font-size=\"13\" fill=\"currentColor\">Scalar: magnitude only</text><rect x=\"20\" y=\"42\" width=\"120\" height=\"34\" fill=\"none\" stroke=\"var(--m)\" stroke-width=\"2\"/><text x=\"44\" y=\"64\" font-size=\"13\" fill=\"currentColor\">50 km/h</text><text x=\"20\" y=\"112\" font-size=\"13\" fill=\"currentColor\">Vector: magnitude + direction</text><rect x=\"20\" y=\"132\" width=\"44\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"28\" y=\"149\" font-size=\"13\" fill=\"currentColor\">car</text><line x1=\"70\" y1=\"144\" x2=\"216\" y2=\"144\" stroke=\"var(--c)\" stroke-width=\"3\"/><polygon points=\"226,144 212,137 212,151\" fill=\"var(--c)\"/><text x=\"88\" y=\"136\" font-size=\"13\" fill=\"currentColor\">50 km/h east</text><line x1=\"276\" y1=\"150\" x2=\"276\" y2=\"112\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"276,104 271,114 281,114\" fill=\"currentColor\"/><text x=\"271\" y=\"100\" font-size=\"13\" fill=\"currentColor\">N</text><line x1=\"276\" y1=\"150\" x2=\"306\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"296\" y=\"168\" font-size=\"13\" fill=\"currentColor\">E</text><text x=\"20\" y=\"196\" font-size=\"13\" fill=\"currentColor\">Arrow length shows the size;</text><text x=\"20\" y=\"212\" font-size=\"13\" fill=\"currentColor\">arrow head shows the direction.</text></svg>\n<p>Saying that a car moves at 50 km/h to the east gives full information about its velocity: 50 km/h is the magnitude and east is the direction. So velocity is a vector quantity, while speed (just 50 km/h) is a scalar. A vector is written either as a single letter in bold, <b>S</b>, or as a letter with an arrow over it.</p>\n<table><tr><th>Scalar quantities</th><th>Vector quantities</th></tr>\n<tr><td>distance, length, mass, time, temperature, energy, work, speed, area, pressure, electric current</td><td>displacement, velocity, acceleration, force, momentum, current density</td></tr></table>\n<p><b>Why it matters:</b> A pilot or a driver needs to know not only how fast but in which direction to travel, and an engineer designing a building must know the size and direction of every force on it. Knowing whether a quantity is a vector tells you how to add it correctly.</p>\n<p><b>Common mistake:</b> thinking that every quantity with a unit is fundamental. Area, speed, density and force all have units, but they are derived from the seven fundamental quantities. Another mistake is treating speed and velocity as the same thing: velocity has a direction, speed does not.</p>\n<p><b>Key terms:</b> physical quantity, fundamental quantity, fundamental unit, derived quantity, derived unit, magnitude, scalar, vector, newton, joule</p>",
+ "qs": [
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "End of unit questions, Part I, question 2",
+   "q": "Which one of the following is NOT a fundamental physical quantity?",
+   "o": [
+    "Density",
+    "Temperature",
+    "Time",
+    "Mass"
+   ],
+   "a": 0,
+   "hint": "Which of these is calculated from two other quantities?",
+   "why": "Density = mass ÷ volume, so it is derived from mass and length. Temperature, time and mass are among the seven fundamental quantities."
+  },
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "End of unit questions, Part I, question 4",
+   "q": "Which one of the following is a derived SI unit?",
+   "o": [
+    "Kilogram",
+    "Kelvin",
+    "Second",
+    "Joule"
+   ],
+   "a": 3,
+   "hint": "Which unit can be written as a combination of kg, m and s?",
+   "why": "The joule is the unit of work: 1 J = 1 N × 1 m = 1 kg m<sup>2</sup>/s<sup>2</sup>, so it is derived. The kilogram, kelvin and second are fundamental units."
+  },
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "End of unit questions, Part I, question 7",
+   "q": "Which one of the following pairs of physical quantities has the same unit?",
+   "o": [
+    "Mass and force",
+    "Speed and acceleration",
+    "Displacement and distance",
+    "Volume and area"
+   ],
+   "a": 2,
+   "hint": "Write the SI unit of each quantity in the pair.",
+   "why": "Displacement and distance are both lengths, measured in metres. Mass (kg) and force (N), speed (m/s) and acceleration (m/s<sup>2</sup>), and volume (m<sup>3</sup>) and area (m<sup>2</sup>) have different units."
+  },
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "End of unit questions, Part I, question 12 (also covers Part III, question 9)",
+   "q": "Which quantity is a vector?",
+   "o": [
+    "Energy",
+    "Force",
+    "Speed",
+    "Time"
+   ],
+   "a": 1,
+   "hint": "Which of these needs a direction to describe it completely? Think of pushing a door.",
+   "why": "Force has magnitude and direction: a push to the left is different from a push to the right. Energy, speed and time have magnitude only, so they are scalars."
+  },
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "End of unit questions, Part I, question 13",
+   "q": "Which one of the following lists is a set of scalar quantities?",
+   "o": [
+    "length, force, time",
+    "length, force, acceleration",
+    "length, force, mass",
+    "length, mass, time"
+   ],
+   "a": 3,
+   "hint": "Remove any list that contains a vector.",
+   "why": "Force and acceleration are vectors, so every list containing them is wrong. Length, mass and time have magnitude only."
+  },
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "End of unit questions, Part II, questions 1, 2, 3 and 6 (combined)",
+   "q": "Which one of these statements is TRUE?",
+   "o": [
+    "The second is a device used to measure time.",
+    "Candela is a derived physical quantity.",
+    "The unit of force can be derived from the units of mass, length and time.",
+    "A scalar quantity is described by its magnitude and direction."
+   ],
+   "a": 2,
+   "hint": "Check each statement: unit or device? fundamental or derived? magnitude only or with direction?",
+   "why": "1 N = 1 kg m/s<sup>2</sup>, so the unit of force comes from kg, m and s: TRUE. The second is a unit, not a device; the candela is a fundamental unit (of luminous intensity), not a derived quantity; a scalar has magnitude only."
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "read": "<p>The radius of the Earth is 6 371 000 m. The distance from the Earth to the Sun is about 150 000 000 000 m. A single hair is a tiny fraction of a metre thick. Writing all those zeros is slow, and it is easy to lose one. When a long-distance runner like Kenenisa Bekele runs a 10 000 m race, we simply say 10 km. In this lesson you will learn three tools that physicists use to handle very large and very small numbers: scientific notation, significant figures and unit prefixes.</p>\n<h3>1. Scientific notation</h3>\n<p>In physics, <b>scientific notation</b> is a way of writing measured values that are too large or too small to be written conveniently as a decimal. The general form is:</p>\n<div class=\"eq\">d × 10<sup>n</sup><br>d is a number from 1 up to (but not including) 10; n is the <b>exponent</b>, a whole number (integer).</div>\n<p>If n &gt; 0, it tells you how many places to move the decimal point in d to the <b>right</b>. If n &lt; 0, it tells you how many places to move the decimal point to the <b>left</b>. For example, 3.24 × 10<sup>3</sup> represents 3240 (decimal point moved three places to the right) and 3.24 × 10<sup>−3</sup> represents 0.003 24 (decimal point moved three places to the left).</p>\n<p>Textbook note: on page 18 the book says d is \"between 0 and 10\", but its Key Concept on page 20 correctly says \"between 1 and 10\". A number such as 0.5 × 10<sup>4</sup> is not in scientific notation; write 5 × 10<sup>3</sup>.</p>\n<h4>Worked example 1 (textbook Exercise 2.3 and Exercise 2.5)</h4>\n<p>(a) Write 0.000 001 256 in scientific notation to 3 decimal places. (b) Write the radius of the Earth, 6 371 000 m, in scientific notation.</p>\n<ul><li>(a) Move the decimal point right until one non-zero digit is in front of it: 1.256. You moved it 6 places to the right, so the exponent is −6. Answer: 1.256 × 10<sup>−6</sup>.</li>\n<li>(b) Move the decimal point left until it sits after the 6: 6.371. You moved it 6 places to the left, so the exponent is +6. Answer: 6.371 × 10<sup>6</sup> m.</li>\n<li>Check: 1.256 × 10<sup>−6</sup> moved 6 places left gives back 0.000 001 256.</li></ul>\n<h3>2. Significant figures</h3>\n<p>The <b>significant figures</b> of a measured number are the digits that carry meaning about its precision. The textbook's rules are:</p>\n<ul><li>Each non-zero digit is a significant figure.</li>\n<li>Zeros between two non-zero digits are significant (3.05 has 3).</li>\n<li>Zeros at the end of the decimal part are significant (2000.0 has 5).</li>\n<li>Zeros at the front, before the first non-zero digit, are not significant (0.003 24 has 3).</li>\n<li>By the book's rule, zeros at the end of a whole number without a decimal point are not counted: 2000 has 1 significant figure and 7800 has 2.</li></ul>\n<table><tr><th>Number</th><th>Significant figures</th></tr>\n<tr><td>6.827</td><td>4</td></tr>\n<tr><td>3.05</td><td>3</td></tr>\n<tr><td>0.003 24</td><td>3</td></tr>\n<tr><td>2000</td><td>1</td></tr>\n<tr><td>2000.0</td><td>5</td></tr></table>\n<p>To round to fewer significant figures, remove digits from the right, rounding as you go. For example, 6.827 has 4 significant figures; to 3 significant figures it becomes 6.83 (the 7 is removed and the 2 rounds up to 3).</p>\n<h3>3. Adding and subtracting measured values</h3>\n<div class=\"eq\">When measured numbers are added or subtracted, the answer has the same number of <b>decimal places</b> as the term with the fewest decimal places.</div>\n<p>For example, 9.65 cm + 8.4 cm = 18.05 cm on a calculator. The value 8.4 has only one decimal place, so the answer is written 18.1 cm, not 18.05 cm. In the same way (Exercise 2.4), 1.513 + 27.3 = 28.813, which is written 28.8. The book words this rule using \"significant figure or digit\", but the rule counts decimal places.</p>\n<h3>4. Multiplying and dividing measured values</h3>\n<div class=\"eq\">When measured numbers are multiplied or divided, the answer has the same number of <b>significant figures</b> as the quantity with the fewest significant figures.</div>\n<h4>Worked example 2 (textbook example on page 19)</h4>\n<p>Multiply the measured values 8.65 and 2.035.</p>\n<ul><li>Step 1: The calculator gives 8.65 × 2.035 = 17.602 75.</li>\n<li>Step 2: 8.65 has 3 significant figures; 2.035 has 4. The smaller number is 3.</li>\n<li>Step 3: Round 17.602 75 to 3 significant figures: 17.6.</li></ul>\n<p>Textbook note: the book prints the calculator answer as 17.758 45 and the final answer as 17.8. Check it on your calculator: 8.65 × 2.035 = 17.602 75, so the correct answer is 17.6. The rule the book uses is right; only the arithmetic is wrong. Another example from Exercise 2.4: 138.0 ÷ 11.9 = 11.596…; 11.9 has 3 significant figures, so the answer is 11.6.</p>\n<h3>5. Prefixes</h3>\n<p>When a value is very small or very large, the unit can be changed by a <b>prefix</b>. A prefix is a letter or syllable written directly in front of a unit name, with no space. The kilogram is a simple example: 1 kg = 1000 g = 1 × 10<sup>3</sup> g, and the 10<sup>3</sup> is replaced by the prefix k (kilo).</p>\n<table><tr><th>Prefix</th><th>Symbol</th><th>Multiplier</th></tr>\n<tr><td>tera</td><td>T</td><td>10<sup>12</sup></td></tr>\n<tr><td>giga</td><td>G</td><td>10<sup>9</sup></td></tr>\n<tr><td>mega</td><td>M</td><td>10<sup>6</sup></td></tr>\n<tr><td>kilo</td><td>k</td><td>10<sup>3</sup></td></tr>\n<tr><td>hecto</td><td>h</td><td>10<sup>2</sup></td></tr>\n<tr><td>deka</td><td>da</td><td>10<sup>1</sup></td></tr>\n<tr><td>deci</td><td>d</td><td>10<sup>−1</sup></td></tr>\n<tr><td>centi</td><td>c</td><td>10<sup>−2</sup></td></tr>\n<tr><td>milli</td><td>m</td><td>10<sup>−3</sup></td></tr>\n<tr><td>micro</td><td>µ</td><td>10<sup>−6</sup></td></tr>\n<tr><td>nano</td><td>n</td><td>10<sup>−9</sup></td></tr>\n<tr><td>pico</td><td>p</td><td>10<sup>−12</sup></td></tr></table>\n<p>Using prefixes (Exercise 2.5): the radius of the Earth, 6 371 000 m = 6.371 × 10<sup>6</sup> m = 6.371 Mm (or 6371 km). The book gives the diameter of a hair as 0.000 007 5 m = 7.5 × 10<sup>−6</sup> m = 7.5 µm. Textbook note: a real human hair is thicker than this, roughly 0.02 to 0.1 mm (20 to 100 µm); the method of conversion is the same.</p>\n<p><b>Why it matters:</b> Your phone's memory is measured in gigabytes, a tablet at a health post may contain 500 mg of medicine, and road signs give distances in km. Reading prefixes correctly can prevent a dangerous dose or a wrong answer in the national exam.</p>\n<p><b>Common mistake:</b> mixing up m (milli, 10<sup>−3</sup>) and M (mega, 10<sup>6</sup>), which differ by a factor of a billion. Others are counting the leading zeros of 0.003 24 as significant, and copying every digit from the calculator instead of rounding.</p>\n<p><b>Key terms:</b> scientific notation, exponent, significant figures, rounding, decimal places, prefix, kilo, milli, micro, nano, mega, giga</p>",
+ "qs": [
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "End of unit questions, Part I, question 5",
+   "q": "A nanosecond is",
+   "o": [
+    "10<sup>9</sup> s",
+    "10<sup>−9</sup> s",
+    "10<sup>−6</sup> s",
+    "10<sup>−12</sup> s"
+   ],
+   "a": 1,
+   "hint": "Look up 'nano' in the prefix table. Is it a large or a small multiplier?",
+   "why": "Nano (n) means 10<sup>−9</sup>, so 1 ns = 10<sup>−9</sup> s, one billionth of a second. 10<sup>−6</sup> is micro and 10<sup>−12</sup> is pico."
+  },
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "End of unit questions, Part I, question 11",
+   "q": "Which of the following describes a length of 2.0 × 10<sup>−3</sup> of a metre?",
+   "o": [
+    "2.0 km",
+    "2.0 cm",
+    "2.0 mm",
+    "2.0 µm"
+   ],
+   "a": 2,
+   "hint": "Which prefix stands for 10<sup>−3</sup>?",
+   "why": "Milli (m) means 10<sup>−3</sup>, so 2.0 × 10<sup>−3</sup> m = 2.0 mm. A centimetre is 10<sup>−2</sup> m and a micrometre is 10<sup>−6</sup> m."
+  },
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "End of unit questions, Part IV, question 7 (as multiple choice)",
+   "q": "The distance between the Sun and the Earth is about 1.5 × 10<sup>11</sup> m. Which of these expresses it correctly using a prefix?",
+   "o": [
+    "150 Gm",
+    "15 Gm",
+    "150 Mm",
+    "1.5 Gm"
+   ],
+   "a": 0,
+   "hint": "Giga (G) is 10<sup>9</sup>. How many times 10<sup>9</sup> is 1.5 × 10<sup>11</sup>?",
+   "why": "1.5 × 10<sup>11</sup> m = 150 × 10<sup>9</sup> m = 150 Gm (gigametres). That is the same as 150 million kilometres."
+  },
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "End of unit questions, Part IV, question 9",
+   "q": "Which line writes 101 nanoseconds, 10 milligrams and 72 gigametres correctly, using the prefix symbol and the base unit?",
+   "o": [
+    "101 Ns, 10 Mg, 72 gm",
+    "101 ns, 10 mG, 72 GM",
+    "101 nS, 10 mg, 72 gM",
+    "101 ns, 10 mg, 72 Gm"
+   ],
+   "a": 3,
+   "hint": "Small and capital letters matter: compare the prefix table and the unit symbols s, g and m.",
+   "why": "Nano is n, milli is m and giga is G; the units are s, g and m. So 101 ns, 10 mg and 72 Gm. Capital M would mean mega, which is a billion times bigger than milli."
+  },
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "End of unit questions, Part IV, question 2",
+   "q": "For the symbols µg and mg, which gives the unit in full and the power of 10 it represents?",
+   "o": [
+    "µg = milligram (10<sup>−3</sup> g); mg = microgram (10<sup>−6</sup> g)",
+    "µg = microgram (10<sup>−6</sup> g); mg = milligram (10<sup>−3</sup> g)",
+    "µg = megagram (10<sup>6</sup> g); mg = milligram (10<sup>−3</sup> g)",
+    "µg = microgram (10<sup>−9</sup> g); mg = megagram (10<sup>6</sup> g)"
+   ],
+   "a": 1,
+   "hint": "µ is the Greek letter 'mu'. Find it and small m in the prefix table.",
+   "why": "µ is micro, 10<sup>−6</sup>, so µg is a microgram, a millionth of a gram. m is milli, 10<sup>−3</sup>, so mg is a milligram, a thousandth of a gram."
+  },
+  {
+   "t": "m",
+   "src": "ai",
+   "q": "How many significant figures are there in the measurement 0.040 50 m?",
+   "o": [
+    "3",
+    "5",
+    "4",
+    "2"
+   ],
+   "a": 2,
+   "hint": "Leading zeros are not counted; zeros between non-zero digits and at the end of the decimal part are.",
+   "why": "The first two zeros (0.0) are not significant. The digits 4, 0, 5 and the final 0 are significant, so there are 4 significant figures."
+  }
+ ]
+}

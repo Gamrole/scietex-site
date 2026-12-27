@@ -1,0 +1,94 @@
+{
+ "read": "<p>A tailor in Mekelle measures your waist with a tape. A shopkeeper puts a bag of sugar on a balance. A farmer looks at the shadow of a tree to guess the time to bring the cattle home. All three are measuring. Twenty-first century life is unthinkable without measuring tools, and modern society simply could not exist without measurement. In this lesson you will learn what measurement means, how we measure length, mass and time with scientific instruments, and the safety rules for working in a physics laboratory.</p>\n<h3>1. What is measurement?</h3>\n<div class=\"eq\"><b>Measurement</b> is the process of comparing an unknown quantity with another quantity of its kind, called the <b>unit of measurement</b>.</div>\n<p>The measurement process has three key elements:</p>\n<ul><li>the physical quantity to be measured;</li>\n<li>the necessary measuring tools;</li>\n<li>the units of measurement used (standard units).</li></ul>\n<p>Every physical quantity is represented by its <b>numerical value</b> and its <b>unit</b>. For example, \"the length of a table is 3 metres\". Here 3 is the magnitude (how many units) and metre is the standard (unit) of the quantity. A number without a unit tells us nothing: \"the table is 3\" could mean 3 m, 3 cm or 3 footsteps. Measurement of any physical quantity involves comparison with a basic, internationally accepted reference standard called a unit.</p>\n<h3>2. Measuring length</h3>\n<p><b>Length</b> is a fundamental physical quantity that describes the distance between two points. When you measure the length of an object, you compare it with the standard length. The SI unit of length is the metre (m); the millimetre (mm), centimetre (cm) and kilometre (km) are also used. The textbook's Figure 2.12 shows standard length measuring instruments. The common ones are:</p>\n<table><tr><th>Instrument</th><th>Smallest reading (usual school type)</th><th>Good for</th></tr>\n<tr><td>Tape measure</td><td>1 cm or 1 mm</td><td>a room, a football pitch, a plot of land</td></tr>\n<tr><td>Metre rule</td><td>1 mm</td><td>a desk, a blackboard, an exercise book</td></tr>\n<tr><td>Vernier caliper</td><td>0.1 mm</td><td>the diameter of a marble, a pipe or a bottle</td></tr>\n<tr><td>Micrometer screw gauge</td><td>0.01 mm</td><td>the thickness of a wire or a metal sheet</td></tr></table>\n<p>The smaller the length, the more precise the instrument you need. To measure the thickness of a sheet of metal or the diameter of a thin wire, use a micrometer screw gauge. To measure the diameter of a small marble, a vernier caliper is the usual choice. When you read a ruler, keep your eye directly above the mark so that you read the right value.</p>\n<h4>Worked example 1 (textbook Activity 2.6, one possible method)</h4>\n<p>A farmer wants the length of his plot in metres, but has only a long rope, a 50 cm ruler and a 6 m stick. How can he measure it easily?</p>\n<ul><li>Step 1: Lay the 6 m stick along the rope again and again, tying a knot every 6 m. Now the rope is a long measuring tape.</li>\n<li>Step 2: Stretch the rope along the plot and count the knots. Suppose there are 7 full 6 m lengths: 7 × 6 m = 42 m.</li>\n<li>Step 3: Measure the short piece left over with the 50 cm ruler, for example 3 lengths of the ruler and a bit more: about 1.6 m.</li>\n<li>Answer: length ≈ 42 m + 1.6 m = 43.6 m. Using the long stick for most of the length means fewer steps and fewer errors.</li></ul>\n<h4>Worked example 2 (textbook Activity 2.7)</h4>\n<p>Suppose a group measures the blackboard as 3.60 m long and 1.20 m wide. Find its area.</p>\n<ul><li>Area = length × width = 3.60 m × 1.20 m = 4.32 m<sup>2</sup>.</li>\n<li>Both measurements have 3 significant figures, so the answer 4.32 m<sup>2</sup> keeps 3.</li>\n<li>Compare with other groups: small differences come from how carefully each group reads the tape.</li></ul>\n<h3>3. Measuring mass</h3>\n<div class=\"eq\"><b>Mass</b> is a basic physical quantity. It is the amount of matter contained in a body. The SI unit of mass is the kilogram (kg).</div>\n<p>Measuring mass is a day-to-day activity. People in various parts of the world, and in your own locality, measure mass in different ways, for example by holding an object in the hand or by counting tins. In the scientific way, mass is measured with a <b>beam balance</b>: the unknown object is placed in one pan and standard masses are placed in the other pan until the beam is level. Then the two masses are equal. Shops also use spring and digital balances. The textbook's Figure 2.13 shows different scientific mass measuring instruments. In Activity 2.9 you measure the masses of a duster, an exercise book and a stick of chalk and compare your results with other groups.</p>\n<h3>4. Measuring time</h3>\n<p>Some people in rural parts of Ethiopia traditionally use the position of the Sun, or the shadows of their house or of trees, to estimate the time. A traditional clock that shows the time of day by the shadow of an upright object falling on a flat surface marked with hours is called a <b>sundial</b>. However, this way of measuring time has no standard and is not accurate; it does not work on a cloudy day or at night.</p>\n<div class=\"eq\"><b>Time</b> is a basic physical quantity. It describes the duration between the beginning and the end of an event. The SI unit of time is the second (s).</div>\n<p>Common non-SI units of time are the minute, hour, day, week, month and year. Scientific time measuring devices (Figure 2.14) include the stopwatch, the digital watch and clocks; a mobile phone also has a stopwatch. A digital watch gives a far more reliable time than the shadow of a tree. Activity 2.10 asks you to record what you do from sunrise to sunset and to discuss the wise use of time for the development of our country.</p>\n<h3>5. Laboratory safety rules</h3>\n<p>Careful laboratory work is an essential part of any science programme, but the equipment you use involves safety hazards, just as it does for working physicists. Follow these general safety rules so that working in the physics laboratory is a safe and enjoyable process of discovery:</p>\n<ul><li>Always wear lab safety goggles.</li>\n<li>Avoid baggy clothing, bulky jewellery, dangling bracelets, open-toed shoes or sandals.</li>\n<li>NEVER work alone in the laboratory.</li>\n<li>Only books and notebooks needed for the experiment should be in the lab.</li>\n<li>Read about the experiment before entering the lab.</li>\n<li>Do not eat, drink, apply cosmetics or chew gum in the laboratory.</li>\n<li>NEVER taste chemicals. Do not touch them.</li>\n<li>Report all accidents to the teacher immediately, no matter how minor.</li>\n<li>Take care when working with electrical equipment.</li>\n<li>Perform only those experiments authorised by the teacher.</li>\n<li>Wash your hands thoroughly after any laboratory activity.</li></ul>\n<p><b>Why it matters:</b> Engineers building roads and dams, nurses timing a pulse and traders weighing coffee all depend on accurate measuring instruments. Safe habits in the school laboratory are the same habits used in hospitals, factories and research laboratories.</p>\n<p><b>Common mistake:</b> writing a measurement without its unit, or confusing the unit with the instrument. The second is a unit of time; a stopwatch is the device that measures it. Another mistake is choosing a ruler for something very thin, such as a wire, when a micrometer screw gauge is needed.</p>\n<p><b>Key terms:</b> measurement, unit, magnitude, length, metre rule, vernier caliper, micrometer screw gauge, mass, beam balance, time, sundial, stopwatch, laboratory safety</p>",
+ "qs": [
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "End of unit questions, Part I, question 6",
+   "q": "Which one of the following methods provides a more reliable measurement of time in daily life activities?",
+   "o": [
+    "Looking at the rotation of the stars in the sky",
+    "Using a digital watch",
+    "Looking at the position of the shadows of trees",
+    "Looking at the position of the Sun in the sky"
+   ],
+   "a": 1,
+   "hint": "Which method has a standard and works at night and on cloudy days?",
+   "why": "A digital watch is a scientific time measuring device based on standard units. Shadows, the Sun and the stars have no standard, are not accurate and cannot always be seen."
+  },
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "End of unit questions, Part III, question 3 (as multiple choice)",
+   "q": "What is measurement?",
+   "o": [
+    "Guessing the size of an object by looking at it",
+    "Writing a number without a unit",
+    "Using a traditional unit such as a palm or a footstep",
+    "Comparing an unknown quantity with a known standard quantity of the same kind, called the unit"
+   ],
+   "a": 3,
+   "hint": "Think of the three key elements: the quantity, the tool and the unit.",
+   "why": "Measurement is the comparison of an unknown quantity with a known fixed unit quantity of its kind. The result is a number (how many units) and the unit."
+  },
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "End of unit questions, Part III, question 7 (as multiple choice)",
+   "q": "Which instrument is used to measure the thickness of a sheet of metal?",
+   "o": [
+    "Metre rule",
+    "Tape measure",
+    "Micrometer screw gauge",
+    "Beam balance"
+   ],
+   "a": 2,
+   "hint": "A metal sheet is only a fraction of a millimetre thick. Which instrument reads to 0.01 mm?",
+   "why": "A micrometer screw gauge reads to about 0.01 mm, so it can measure very small thicknesses. A metre rule only reads to 1 mm, and a beam balance measures mass, not length."
+  },
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "End of unit questions, Part III, question 6 (as multiple choice)",
+   "q": "Which SI units would you use for (a) the length of a swimming pool, (b) the mass of the water in the pool and (c) the time it takes a swimmer to swim a lap?",
+   "o": [
+    "(a) metre, (b) kilogram, (c) second",
+    "(a) kilometre, (b) gram, (c) hour",
+    "(a) metre, (b) litre, (c) minute",
+    "(a) centimetre, (b) newton, (c) second"
+   ],
+   "a": 0,
+   "hint": "Use the SI base units of length, mass and time.",
+   "why": "The SI units are the metre (m) for length, the kilogram (kg) for mass and the second (s) for time. The litre is a unit of volume and the newton is a unit of force."
+  },
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "End of unit questions, Part III, question 8 (as multiple choice)",
+   "q": "Which of the following is NOT one of the laboratory safety rules in the textbook?",
+   "o": [
+    "Always wear lab safety goggles",
+    "Report all accidents to the teacher immediately, no matter how minor",
+    "Read about the experiment before entering the lab",
+    "Work alone so that other students do not distract you"
+   ],
+   "a": 3,
+   "hint": "One of the rules is written in capital letters: NEVER ...",
+   "why": "The textbook says NEVER work alone in the laboratory, so that someone can help if there is an accident. The other three are rules from the list."
+  },
+  {
+   "t": "m",
+   "src": "ai",
+   "q": "A student writes in a report: “The length of the table is 3.” What is missing?",
+   "o": [
+    "The direction of the table",
+    "The unit",
+    "The name of the instrument",
+    "Nothing; the measurement is complete"
+   ],
+   "a": 1,
+   "hint": "A measured value has two parts.",
+   "why": "A measurement needs a number and a unit. Without the unit, 3 could mean 3 m, 3 cm or 3 footsteps."
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "read": "<p>At the market your mother buys a quintal of teff, the shopkeeper weighs sugar in grams, and a road sign says Adama is so many kilometres away. Haile Gebrselassie's famous 10 000 m race is the same as 10 km. The same quantity can be written in different units, and you must be able to move from one unit to another without making a mistake. In this lesson you will learn how to convert units of length, mass and time, and also units of area and volume, using conversion factors.</p>\n<h3>1. What is unit conversion?</h3>\n<div class=\"eq\"><b>Conversion of units</b> is the conversion between different units of measurement for the same physical quantity, usually by multiplying by a <b>conversion factor</b>.</div>\n<p>A conversion factor is a fraction whose top and bottom are equal, such as (100 cm)/(1 m). Because 100 cm and 1 m are the same length, the fraction equals 1, so multiplying by it does not change the quantity, only its unit. Write the factor so that the old unit is on the bottom and cancels. The ladder below shows the rule for length: going from a bigger unit to a smaller unit, you multiply (you get more of the smaller units); going from a smaller unit to a bigger one, you divide.</p>\n<svg class=\"fig\" viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"Length ladder: km to m multiply by 1000, m to cm by 100, cm to mm by 10; going back, divide\"><rect x=\"8\" y=\"84\" width=\"40\" height=\"28\" fill=\"none\" stroke=\"var(--m)\" stroke-width=\"2\"/><text x=\"20\" y=\"103\" font-size=\"13\" fill=\"currentColor\">km</text><rect x=\"96\" y=\"84\" width=\"40\" height=\"28\" fill=\"none\" stroke=\"var(--m)\" stroke-width=\"2\"/><text x=\"112\" y=\"103\" font-size=\"13\" fill=\"currentColor\">m</text><rect x=\"184\" y=\"84\" width=\"40\" height=\"28\" fill=\"none\" stroke=\"var(--m)\" stroke-width=\"2\"/><text x=\"196\" y=\"103\" font-size=\"13\" fill=\"currentColor\">cm</text><rect x=\"272\" y=\"84\" width=\"40\" height=\"28\" fill=\"none\" stroke=\"var(--m)\" stroke-width=\"2\"/><text x=\"284\" y=\"103\" font-size=\"13\" fill=\"currentColor\">mm</text><path d=\"M52 98H92M86 93L92 98L86 103\" stroke=\"var(--c)\" stroke-width=\"2\" fill=\"none\"/><text x=\"52\" y=\"78\" font-size=\"13\" fill=\"currentColor\">×1000</text><text x=\"52\" y=\"128\" font-size=\"13\" fill=\"currentColor\">÷1000</text><path d=\"M140 98H180M174 93L180 98L174 103\" stroke=\"var(--c)\" stroke-width=\"2\" fill=\"none\"/><text x=\"144\" y=\"78\" font-size=\"13\" fill=\"currentColor\">×100</text><text x=\"144\" y=\"128\" font-size=\"13\" fill=\"currentColor\">÷100</text><path d=\"M228 98H268M262 93L268 98L262 103\" stroke=\"var(--c)\" stroke-width=\"2\" fill=\"none\"/><text x=\"236\" y=\"78\" font-size=\"13\" fill=\"currentColor\">×10</text><text x=\"236\" y=\"128\" font-size=\"13\" fill=\"currentColor\">÷10</text><text x=\"8\" y=\"40\" font-size=\"13\" fill=\"currentColor\">bigger unit to smaller unit: multiply (top)</text><text x=\"8\" y=\"160\" font-size=\"13\" fill=\"currentColor\">smaller unit to bigger unit: divide (bottom)</text><text x=\"8\" y=\"196\" font-size=\"13\" fill=\"currentColor\">e.g. 200 m = 200 × 100 cm = 20 000 cm</text></svg>\n<h3>2. Converting length</h3>\n<table><tr><th>Unit</th><th>Equals</th></tr>\n<tr><td>1 kilometre (km)</td><td>1000 metres (m)</td></tr>\n<tr><td>1 metre (m)</td><td>100 centimetres (cm)</td></tr>\n<tr><td>1 metre (m)</td><td>1000 millimetres (mm)</td></tr>\n<tr><td>1 centimetre (cm)</td><td>10 millimetres (mm)</td></tr>\n<tr><td>1 metre (m)</td><td>0.001 kilometre (km)</td></tr>\n<tr><td>1 centimetre (cm)</td><td>0.01 metre (m)</td></tr>\n<tr><td>1 millimetre (mm)</td><td>0.001 metre (m)</td></tr></table>\n<h4>Worked example 1 (textbook Example 2.3)</h4>\n<p>The distance between two houses is 200 m. What is this distance in (a) centimetres, (b) kilometres, (c) millimetres?</p>\n<ul><li>(a) 1 m = 100 cm, so l = 200 m × (100 cm)/(1 m) = 20 000 cm.</li>\n<li>(b) 1 m = 0.001 km, so l = 200 m × (0.001 km)/(1 m) = 0.2 km.</li>\n<li>(c) 1 m = 1000 mm, so l = 200 m × (1000 mm)/(1 m) = 200 000 mm = 2 × 10<sup>5</sup> mm.</li></ul>\n<p>Mixed units are added after converting to one unit. A tape reads 8 m and 40 cm (end-of-unit Part IV, question 4): 8 m = 800 cm, so the classroom is 800 cm + 40 cm = 840 cm long. Choose a sensible unit too (Exercise 2.8): the distance between the Earth and the Moon is best given in km, and the diameter of an electric wire in mm.</p>\n<p>Exercise 2.8 also asks you to express a diameter of 10 nm in other units. Since 1 nm = 10<sup>−9</sup> m: 10 nm = 1 × 10<sup>−8</sup> m = 1 × 10<sup>−5</sup> mm = 0.01 µm. Textbook note: the book calls this the diameter of a hydrogen atom, but a hydrogen atom is about 0.1 nm (1 × 10<sup>−10</sup> m) across, about a hundred times smaller.</p>\n<h3>3. Converting mass</h3>\n<table><tr><th>Unit</th><th>Equals</th></tr>\n<tr><td>1 kilogram (kg)</td><td>1000 grams (g)</td></tr>\n<tr><td>1 gram (g)</td><td>0.001 kilogram (kg)</td></tr>\n<tr><td>1 milligram (mg)</td><td>0.001 gram (g)</td></tr>\n<tr><td>1 quintal</td><td>100 kilograms (kg)</td></tr>\n<tr><td>1 tonne</td><td>1000 kilograms (kg)</td></tr></table>\n<h4>Worked example 2 (textbook Example 2.4)</h4>\n<p>On one pan of a beam balance the masses 1.5 kg, 500 g, 250 g, 25 g and 0.8 g balance an unknown object. What is its mass in grams and in kilograms?</p>\n<ul><li>Step 1: Put everything in grams: 1.5 kg = 1.5 × 1000 g = 1500 g.</li>\n<li>Step 2: Add: 1500 g + 500 g + 250 g + 25 g + 0.8 g = 2275.8 g.</li>\n<li>Step 3: Convert to kg: 2275.8 g × (1 kg)/(1000 g) = 2.2758 kg.</li>\n<li>Because the pans balance, the object's mass is 2275.8 g = 2.2758 kg.</li></ul>\n<h3>4. Converting time</h3>\n<table><tr><th>Unit</th><th>Equals</th></tr>\n<tr><td>1 minute (min)</td><td>60 seconds (s)</td></tr>\n<tr><td>1 hour (h)</td><td>60 minutes = 3600 s</td></tr>\n<tr><td>1 day</td><td>24 hours</td></tr>\n<tr><td>1 week</td><td>7 days</td></tr>\n<tr><td>1 month</td><td>30 days (approximately)</td></tr>\n<tr><td>1 year</td><td>365.25 days</td></tr></table>\n<p>Textbook Example 2.5 expresses times in seconds using 1 h = 3600 s: 2 h = 2 × 3600 s = 7200 s; 0.5 h = 1800 s; 3/5 h = (3/5) × 3600 s = 2160 s. In the same way, one day = 24 h = 24 × 60 min = 1440 min = 1440 × 60 s = 86 400 s (Exercise 2.9), and 12 hours = 12 × 3600 s = 43 200 s (end-of-unit Part III, question 2). For 0.25 h (Exercise 2.9): 0.25 × 60 = 15 min = 900 s. And 3 days (end-of-unit Part IV, question 5) = 3 × 24 h × 60 min/h = 4320 min.</p>\n<h3>5. Converting area and volume</h3>\n<p>Be careful with squared and cubed units. Since 1 m = 100 cm, a square 1 m by 1 m is 100 cm by 100 cm, so 1 m<sup>2</sup> = 100 × 100 cm<sup>2</sup> = 10<sup>4</sup> cm<sup>2</sup>. A cube 1 m on each side holds 100 × 100 × 100 = 10<sup>6</sup> cm<sup>3</sup>. In the same way, 1 km = 10<sup>3</sup> m, so 1 km<sup>3</sup> = (10<sup>3</sup>)<sup>3</sup> m<sup>3</sup> = 10<sup>9</sup> m<sup>3</sup>.</p>\n<div class=\"eq\">1 m<sup>2</sup> = 10<sup>4</sup> cm<sup>2</sup>; 1 m<sup>3</sup> = 10<sup>6</sup> cm<sup>3</sup>; 1 km<sup>3</sup> = 10<sup>9</sup> m<sup>3</sup></div>\n<p><b>Why it matters:</b> Traders convert quintals and kilograms every market day, nurses convert milligrams and grams for medicine, and drivers convert kilometres and hours. A wrong conversion can cost money or health, and in the national exam it costs marks.</p>\n<p><b>Common mistake:</b> multiplying when you should divide. Ask yourself: am I going to a smaller unit (the number gets bigger) or a bigger unit (the number gets smaller)? Remember that 1 km is 1000 m, not 100 m, and that for area and volume the factor must be squared or cubed.</p>\n<p><b>Key terms:</b> unit conversion, conversion factor, kilometre, centimetre, millimetre, gram, quintal, tonne, minute, hour, cubic metre</p>",
+ "qs": [
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "End of unit questions, Part I, question 8",
+   "q": "How many minutes is 3 hours + 10 minutes + 120 s?",
+   "o": [
+    "182 min",
+    "202 min",
+    "212 min",
+    "192 min"
+   ],
+   "a": 3,
+   "hint": "Change hours and seconds into minutes first, then add.",
+   "why": "3 h = 3 × 60 = 180 min and 120 s = 120 ÷ 60 = 2 min. Total = 180 + 10 + 2 = 192 min."
+  },
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "End of unit questions, Part I, question 9",
+   "q": "The masses of bodies A, B and C are 2 tonnes, 100 kg and 1 kg. What is the total mass of the bodies?",
+   "o": [
+    "221 kg",
+    "2101 kg",
+    "2011 kg",
+    "2001 kg"
+   ],
+   "a": 1,
+   "hint": "1 tonne = 1000 kg. Put all three masses in kg before adding.",
+   "why": "2 tonnes = 2 × 1000 = 2000 kg. Total = 2000 + 100 + 1 = 2101 kg. (The textbook writes 'ton' for tonne.)"
+  },
+  {
+   "t": "n",
+   "src": "tb",
+   "from": "End of unit questions, Part IV, question 1",
+   "q": "On one pan of a beam balance the masses 3 kg, 900 g, 90 g and 5 g are placed. What mass must be placed on the other pan to balance it? Give your answer in g.",
+   "a": 3995,
+   "tol": 1,
+   "hint": "Change 3 kg into grams, then add all the masses.",
+   "why": "3 kg = 3000 g. Total = 3000 + 900 + 90 + 5 = 3995 g (= 3.995 kg)."
+  },
+  {
+   "t": "n",
+   "src": "tb",
+   "from": "End of unit questions, Part IV, question 3",
+   "q": "A patient tells the doctor that he is 25½ years old. What is his age in months? Give your answer in months.",
+   "a": 306,
+   "tol": 0.5,
+   "hint": "1 year = 12 months.",
+   "why": "25.5 years × 12 months/year = 306 months."
+  },
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "End of unit questions, Part II, question 4",
+   "q": "True or false: one kilometre is 100 metres.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "hint": "What does the prefix kilo mean?",
+   "why": "False. Kilo means 1000, so 1 km = 1000 m. A hectometre (hm) is 100 m."
+  },
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "End of unit questions, Part IV, question 8 (as multiple choice)",
+   "q": "The volume of the Earth is of the order of 10<sup>21</sup> m<sup>3</sup>. What is this in cubic kilometres and in cubic centimetres?",
+   "o": [
+    "10<sup>18</sup> km<sup>3</sup> and 10<sup>23</sup> cm<sup>3</sup>",
+    "10<sup>18</sup> km<sup>3</sup> and 10<sup>27</sup> cm<sup>3</sup>",
+    "10<sup>12</sup> km<sup>3</sup> and 10<sup>27</sup> cm<sup>3</sup>",
+    "10<sup>12</sup> km<sup>3</sup> and 10<sup>23</sup> cm<sup>3</sup>"
+   ],
+   "a": 2,
+   "hint": "1 km<sup>3</sup> = 10<sup>9</sup> m<sup>3</sup> and 1 m<sup>3</sup> = 10<sup>6</sup> cm<sup>3</sup>. Cube the length factor.",
+   "why": "10<sup>21</sup> m<sup>3</sup> ÷ 10<sup>9</sup> = 10<sup>12</sup> km<sup>3</sup>, and 10<sup>21</sup> m<sup>3</sup> × 10<sup>6</sup> = 10<sup>27</sup> cm<sup>3</sup>."
+  }
+ ]
+}
