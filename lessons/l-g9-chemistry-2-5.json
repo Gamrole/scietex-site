@@ -1,0 +1,91 @@
+{
+ "read": "<p>Look up at the corrugated iron roofs in your town. Some are shiny, and some are brown with rust. Why do some roofs rust faster than others? A scientist would not just guess. A scientist would observe, ask a clear question, suggest a possible answer, and then test it. That careful way of finding out is called the <b>scientific method</b>. In this lesson you learn why chemistry is called an experimental science, what the scientific method is, its four main steps, and the meaning of the words <b>hypothesis</b>, <b>experiment</b>, <b>theory</b> and <b>law</b>.</p>\n<h3>1. Chemistry as an experimental science</h3>\n<p>Chemistry is largely an experimental science, and a great deal of knowledge comes from laboratory research. Today's chemist may also use a computer to study the microscopic structure and chemical properties of substances, or use sophisticated electronic equipment to analyze pollutants from car exhausts or toxic substances in soil.</p>\n<p>Chemists take part in the development of new drugs and in agricultural research. They are seeking solutions to environmental pollution and replacements for energy sources. Most industries, whatever their products, have a basis in chemistry. For example, chemists developed <b>polymers</b> (very large molecules) that manufacturers use to make clothing, cooking utensils, artificial organs and toys.</p>\n<div class=\"eq\">Chemistry is <b>evidence based</b>: all chemical statements are based on experiment. Because chemistry gives tools to biology, geology and the other sciences, it is often called the <b>“central science”</b>.</div>\n<h3>2. What is the scientific method?</h3>\n<div class=\"eq\">The <b>scientific method</b> is a process with the help of which scientists try to investigate, verify, or construct an accurate and reliable version of any natural phenomenon.</div>\n<p>Scientists create an objective framework for their inquiry. Objective means based on facts and measurements, not on personal feelings. They then analyze the results scientifically to come to a conclusion that either supports or contradicts the observation made at the beginning.</p>\n<h3>3. The steps of the scientific method</h3>\n<p>The steps can change to suit a particular problem, but there is a generally accepted sequence. The textbook shows the four main steps and how they are related in Figure 2.6; the diagram below shows the same cycle.</p>\n<svg class=\"fig\" viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"Cycle of four steps: observation and question, data and hypothesis, testing by experiment, analysis and conclusion, with an arrow back to modify the hypothesis\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"10\" y=\"10\" width=\"130\" height=\"50\"/><rect x=\"180\" y=\"10\" width=\"130\" height=\"50\"/><rect x=\"180\" y=\"150\" width=\"130\" height=\"50\"/><rect x=\"10\" y=\"150\" width=\"130\" height=\"50\"/><path d=\"M140 35H174M168 29l6 6-6 6M245 60V144M239 138l6 6 6-6M180 175H146M152 169l-6 6 6 6\"/><path d=\"M75 150V100H200V66M194 72l6-6 6 6\" stroke=\"var(--s)\"/></g><g fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\"><text x=\"75\" y=\"32\">1. Observation</text><text x=\"75\" y=\"50\">and question</text><text x=\"245\" y=\"32\">2. Data and</text><text x=\"245\" y=\"50\">hypothesis</text><text x=\"245\" y=\"172\">3. Testing</text><text x=\"245\" y=\"190\">(experiment)</text><text x=\"75\" y=\"172\">4. Analysis and</text><text x=\"75\" y=\"190\">conclusion</text><text x=\"140\" y=\"93\">if rejected: modify</text></g></svg>\n<ol>\n<li><b>Observation and formulation of a question.</b> This is the first step. An observation is made of any observable aspect of the universe, and a question is asked about it. For example, “Why is the sky black at night?” or “Why is air invisible?”</li>\n<li><b>Data collection and hypothesis.</b> Collect all related data and form a <b>hypothesis</b> based on the observation. The hypothesis could be the cause of the phenomenon, its effect, or its relation to another phenomenon.</li>\n<li><b>Testing the hypothesis.</b> Scientists test the hypothesis by doing <b>experiments</b>. The aim is to find out whether the hypothesis agrees with or contradicts what happens in the real world. Confidence in the hypothesis increases or decreases with the results.</li>\n<li><b>Analysis and conclusion.</b> Mathematical and other scientific procedures are used to work out the results. If the data are consistent with the hypothesis, it is accepted. If not, it is rejected or modified and tested again.</li>\n</ol>\n<div class=\"eq\">A <b>hypothesis</b> is a possible explanation or answer to a question that can be tested by experiment.<br>An <b>experiment</b> is a test done under controlled conditions to check a hypothesis.</div>\n<p>A hypothesis needs to be tested repeatedly, until there are no discrepancies (differences) between the data and the result. A hypothesis that has passed many tests is accepted as a <b>theory</b>.</p>\n<p><b>Textbook note:</b> the textbook says the hypothesis is then “proved beyond any doubt”. Scientists are more careful: a theory is very well supported by many experiments, but it can still be changed if new evidence disagrees with it. You will see this in Unit 3, where models of the atom changed as new experiments were done.</p>\n<h3>4. Theory and law</h3>\n<p>The unit summary says that in the scientific method, “hypotheses, laws, and theories are devised and tested.” The table compares the key words.</p>\n<table>\n<tr><th>Term</th><th>Meaning</th><th>Example</th></tr>\n<tr><td>Observation</td><td>Something noticed with the senses or measured with an instrument</td><td>An iron roof turns brown in the rainy season</td></tr>\n<tr><td>Hypothesis</td><td>A testable, possible explanation</td><td>Iron rusts only when both air and water are present</td></tr>\n<tr><td>Theory</td><td>A well-tested explanation of <i>why</i> things happen</td><td>Dalton's atomic theory (Unit 3)</td></tr>\n<tr><td>Law</td><td>A statement, often a short sentence or equation, that describes <i>what</i> always happens</td><td>The law of conservation of mass (Unit 3)</td></tr>\n</table>\n<h4>Worked example: thinking through the rusting roof</h4>\n<p>Here is how a scientist could think through the question from the start of this lesson, step by step.</p>\n<ol>\n<li>Observation and question: iron roofs rust, especially in wet seasons. Does iron need both air and water to rust?</li>\n<li>Hypothesis: iron rusts only when both air and water are present.</li>\n<li>Testing: the plan would compare iron nails kept in three set-ups that differ in one thing only: dry air only, water with no air, and both air and water. Everything else is kept the same, so the test is fair.</li>\n<li>Analysis and conclusion: if only the nail with both air and water rusts, the data agree with the hypothesis, and it is accepted. If a nail in dry air also rusted, the hypothesis would be rejected or modified and tested again.</li>\n</ol>\n<p>Changing only one thing at a time is what makes an experiment fair. If two things change together, you cannot tell which one caused the result.</p>\n<h4>Activity 2.4: the mystery bag</h4>\n<p>In the textbook's activity, each group gets a closed plastic bag of items. You (a) collect the bag, (b) decide on a question about it and write it down without opening the bag, (c) guess the answer and write it down, (d) open the bag and answer the question, and (e) count the total number of items. Step (b) is asking a question, step (c) is making a hypothesis, and steps (d) and (e) are experimentation and data collection.</p>\n<p><b>Why it matters:</b> Farmers testing a new fertilizer on teff, doctors testing a new medicine and factories checking product quality all use these steps. The scientific method helps us trust results because anyone can repeat the test.</p>\n<p><b>Common mistake:</b> thinking a hypothesis is just a wild guess or that one experiment proves it. A hypothesis must be testable, and it needs repeated tests before it is accepted.</p>\n<p><b>Key terms:</b> experimental science, scientific method, observation, hypothesis, experiment, data, conclusion, theory, law</p>",
+ "qs": [
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "Activity 2.4 (as multiple choice)",
+   "q": "In the mystery bag activity, which step introduces the idea of a hypothesis?",
+   "o": [
+    "(a) Collect a bag filled with different items",
+    "(b) Decide on the question you would like to answer about your bag",
+    "(c) Guess what the answer to your question might be, without opening the bag",
+    "(e) Count the total number of items"
+   ],
+   "a": 2,
+   "hint": "A hypothesis is a possible answer that you then test.",
+   "why": "Guessing the answer before opening the bag is making a hypothesis; opening the bag in step (d) tests it."
+  },
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "Activity 2.4 (as multiple choice)",
+   "q": "In the same activity, which steps are experimentation and data collection?",
+   "o": [
+    "(a) and (b)",
+    "(b) and (c)",
+    "(d) and (e)",
+    "(a) only"
+   ],
+   "a": 2,
+   "hint": "Which steps happen after the bag is opened?",
+   "why": "Opening the bag to answer the question (d) is the experiment, and counting the items (e) is collecting data."
+  },
+  {
+   "t": "m",
+   "src": "ai",
+   "q": "What is the correct order of the four main steps of the scientific method in the textbook?",
+   "o": [
+    "Hypothesis → observation → analysis → testing",
+    "Observation and question → data collection and hypothesis → testing the hypothesis → analysis and conclusion",
+    "Testing → observation → hypothesis → conclusion",
+    "Analysis → hypothesis → observation → testing"
+   ],
+   "a": 1,
+   "hint": "You cannot form a hypothesis before you have noticed something and asked a question.",
+   "why": "The textbook's sequence is (i) observation and question, (ii) data collection and hypothesis, (iii) testing the hypothesis, (iv) analysis and conclusion."
+  },
+  {
+   "t": "m",
+   "src": "ai",
+   "q": "After careful experiments, a student's data do not agree with the hypothesis. What should the student do?",
+   "o": [
+    "Change the data so they agree",
+    "Reject or modify the hypothesis and test again",
+    "Call the hypothesis a law",
+    "Stop and accept the hypothesis anyway"
+   ],
+   "a": 1,
+   "hint": "Look at step (iv), analysis and conclusion.",
+   "why": "If the data are not consistent with the hypothesis, it is rejected or modified and tested again. Data must never be changed to fit an idea."
+  },
+  {
+   "t": "m",
+   "src": "ai",
+   "q": "Which statement best describes the difference between a scientific law and a theory?",
+   "o": [
+    "A law describes what always happens; a theory explains why it happens",
+    "A law is a guess; a theory is a proven fact that can never change",
+    "They mean exactly the same thing",
+    "A theory comes before any experiments are done"
+   ],
+   "a": 0,
+   "hint": "Think of the law of conservation of mass and Dalton's atomic theory.",
+   "why": "A law, such as the law of conservation of mass, states what always happens. A theory, such as Dalton's atomic theory, is a well-tested explanation of why, and it can be changed by new evidence."
+  },
+  {
+   "t": "m",
+   "src": "ai",
+   "q": "Why is chemistry often called the “central science”?",
+   "o": [
+    "Because it is taught in the middle of the school day",
+    "Because it does not need experiments",
+    "Because it studies only the center of atoms",
+    "Because it provides theoretical and experimental tools to other sciences such as biology and geology"
+   ],
+   "a": 3,
+   "hint": "Think about which other sciences depend on chemistry.",
+   "why": "Biology and geology cannot be studied without understanding chemical phenomena, and chemistry gives both theoretical and experimental tools to other sciences, so it is called the central science."
+  }
+ ]
+}

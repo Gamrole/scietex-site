@@ -1,0 +1,84 @@
+{
+ "read": "<p>Weigh the same bag of coffee on two different market scales and you may get two slightly different readings. Measure the same amount of water twice with a measuring jug and the readings may not match exactly. Which one is right? Whenever you measure something, there is always some <b>uncertainty</b>. In this lesson you learn the two kinds of uncertainty, how to report a measurement with its uncertainty, how to calculate absolute and percent uncertainty, and the difference between <b>precision</b> and <b>accuracy</b>.</p>\n<h3>1. Uncertainty in measurements</h3>\n<p>There are two categories of uncertainty: systematic and random.</p>\n<ol>\n<li><b>Systematic uncertainties</b> are those which consistently cause the value to be too large or too small. They include reaction time, inaccurate meter sticks, optical parallax (reading a scale from an angle) and miscalibrated balances. In principle, systematic uncertainties can be eliminated if you know they exist.</li>\n<li><b>Random uncertainties</b> are variations in the measurements that occur without a predictable pattern. They arise from the estimated part of the measurement. Random uncertainty can be reduced, but never eliminated.</li>\n</ol>\n<p>Except when all the numbers are integers (for example, counting the students in a class), obtaining the exact value of a quantity is often impossible. So we show the margin of error by writing the correct number of <b>significant figures</b>, the meaningful digits in a measured or calculated quantity. The last digit is understood to be uncertain.</p>\n<div class=\"eq\">A measurement is reported as: value ± uncertainty, with its unit.<br>Example: (6.0 ± 0.1) mL means the true volume is somewhere between 5.9 mL and 6.1 mL.</div>\n<p>Suppose a graduated (measuring) cylinder has a scale with an uncertainty of 1 mL. If the volume is found to be 6 mL, the actual volume is in the range 5 mL to 7 mL, written (6 ± 1) mL. With a cylinder that has finer divisions, the uncertainty is only 0.1 mL, and a reading of 6.0 mL is written (6.0 ± 0.1) mL. In every case the last digit is uncertain. How uncertain depends on the measuring device and the user's ability.</p>\n<h3>2. Calculating uncertainties</h3>\n<p>Any suitable value that shows half the range of the readings is an acceptable estimate of the uncertainty in the mean.</p>\n<h4>Worked example 1: diameter of a canister (textbook Example 2.2)</h4>\n<p>A student measures the diameter of a metal canister with a ruler graduated in mm: 66 mm, 65 mm and 61 mm. The mean is (66 + 65 + 61) ÷ 3 = 64 mm.</p>\n<ul>\n<li><b>a. Using the half range:</b> uncertainty = (66 mm − 61 mm) ÷ 2 = 2.5 mm, so the diameter is 64 mm ± 2.5 mm.</li>\n<li><b>b. Using the reading furthest from the mean:</b> 61 mm is furthest from 64 mm, so uncertainty = 64 mm − 61 mm = 3 mm, and the diameter is 64 mm ± 3 mm.</li>\n<li><b>c. Using the resolution of the instrument:</b> used when only one reading is taken or all readings are the same. If all three readings were 64 mm, the true value lies between 63.5 mm and 64.5 mm, because a meter rule can be read to half a millimeter. The diameter is 64 mm ± 0.5 mm.</li>\n</ul>\n<p>This also applies to digital instruments. An ammeter that shows currents to 0.1 A displays both 0.36 A and 0.44 A as 0.4 A. Its resolution is 0.1 A, but the uncertainty in a reading is 0.05 A.</p>\n<h4>Worked example 2: absolute and percent uncertainty</h4>\n<p>The typical uncertainty of a top loading balance is 0.05 g. A sample weighs 23.25 g. Report the result.</p>\n<div class=\"eq\">% uncertainty = (absolute uncertainty ÷ measurement) × 100</div>\n<p>Absolute uncertainty: <b>23.25 g ± 0.05 g</b> (the correct reading lies between 23.20 g and 23.30 g).<br>% uncertainty = (0.05 g ÷ 23.25 g) × 100 = 0.215… % ≈ <b>0.2%</b>, so the result is 23.25 g ± 0.2%.</p>\n<h3>3. Precision and accuracy</h3>\n<p>If you repeat a measurement, you usually do not get exactly the same result, because each measurement is subject to experimental error.</p>\n<div class=\"eq\"><b>Precision</b> refers to the closeness of the set of values obtained from identical measurements of a quantity (reproducible results).<br><b>Accuracy</b> refers to the closeness of a single measurement to its true value.</div>\n<p>Measurements may be accurate, precise, both, or neither. The goal of scientists is to obtain measured values that are both accurate and precise. The textbook shows this with darts on a target board (Figure 2.5), drawn below.</p>\n<svg class=\"fig\" viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"Four targets: a precise but not accurate, b accurate but not precise, c precise and accurate, d neither\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"40\" cy=\"80\" r=\"34\"/><circle cx=\"40\" cy=\"80\" r=\"10\"/><circle cx=\"120\" cy=\"80\" r=\"34\"/><circle cx=\"120\" cy=\"80\" r=\"10\"/><circle cx=\"200\" cy=\"80\" r=\"34\"/><circle cx=\"200\" cy=\"80\" r=\"10\"/><circle cx=\"280\" cy=\"80\" r=\"34\"/><circle cx=\"280\" cy=\"80\" r=\"10\"/></g><g fill=\"var(--m)\"><circle cx=\"54\" cy=\"64\" r=\"3\"/><circle cx=\"59\" cy=\"61\" r=\"3\"/><circle cx=\"57\" cy=\"68\" r=\"3\"/><circle cx=\"102\" cy=\"68\" r=\"3\"/><circle cx=\"138\" cy=\"92\" r=\"3\"/><circle cx=\"106\" cy=\"98\" r=\"3\"/><circle cx=\"135\" cy=\"65\" r=\"3\"/><circle cx=\"198\" cy=\"79\" r=\"3\"/><circle cx=\"203\" cy=\"82\" r=\"3\"/><circle cx=\"200\" cy=\"75\" r=\"3\"/><circle cx=\"251\" cy=\"62\" r=\"3\"/><circle cx=\"274\" cy=\"50\" r=\"3\"/><circle cx=\"257\" cy=\"92\" r=\"3\"/></g><g fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\"><text x=\"40\" y=\"140\">a</text><text x=\"40\" y=\"158\">precise</text><text x=\"40\" y=\"174\">inaccurate</text><text x=\"120\" y=\"140\">b</text><text x=\"120\" y=\"158\">accurate</text><text x=\"120\" y=\"174\">imprecise</text><text x=\"200\" y=\"140\">c</text><text x=\"200\" y=\"158\">precise</text><text x=\"200\" y=\"174\">accurate</text><text x=\"280\" y=\"140\">d</text><text x=\"280\" y=\"158\">neither</text></g></svg>\n<table>\n<tr><th>Target</th><th>Darts close together? (precise)</th><th>Darts near the center? (accurate)</th></tr>\n<tr><td>a</td><td>Yes</td><td>No</td></tr>\n<tr><td>b</td><td>No</td><td>Yes, on average</td></tr>\n<tr><td>c</td><td>Yes</td><td>Yes</td></tr>\n<tr><td>d</td><td>No</td><td>No</td></tr>\n</table>\n<h4>Example: Mohammed's gold sample (Activity 2.3)</h4>\n<p>Careful measurements, including on a calibrated balance, showed a gold sample to have a mass of 1.895 g. Mohammed weighed it three times on each of three balances:</p>\n<table>\n<tr><th>Balance 1</th><th>Balance 2</th><th>Balance 3</th></tr>\n<tr><td>1.896 g</td><td>1.125 g</td><td>1.893 g</td></tr>\n<tr><td>1.895 g</td><td>1.158 g</td><td>1.895 g</td></tr>\n<tr><td>1.894 g</td><td>1.067 g</td><td>1.895 g</td></tr>\n</table>\n<p>Balances 1 and 3 give readings that are close together (precise) and close to 1.895 g (accurate). Balance 2 gives readings that spread over about 0.09 g and are all far from 1.895 g, so it is neither precise nor accurate. It probably needs calibrating, which is a systematic error.</p>\n<p>The textbook's review exercise also uses <b>percent error</b> to measure accuracy: percent error = (|true value − experimental value| ÷ true value) × 100. For example, if the density of ethanol is found to be 0.802 g/mL and the true value is 0.798 g/mL, the percent error = (0.004 ÷ 0.798) × 100 = 0.5%.</p>\n<p><b>Why it matters:</b> A pharmacist weighing medicine or a trader weighing gold needs readings that are both precise and accurate. Calibrating a scale removes systematic error, and repeating a measurement shows how precise it is.</p>\n<p><b>Common mistake:</b> thinking that precise means accurate. Readings can agree closely with each other (precise) and still all be wrong (inaccurate), like the darts on target a or a scale that is not set to zero.</p>\n<p><b>Key terms:</b> uncertainty, systematic uncertainty, random uncertainty, absolute uncertainty, percent uncertainty, resolution, precision, accuracy, percent error</p>",
+ "qs": [
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "Review Exercise, Part I, questions 1 and 5 (true or false; combined as multiple choice)",
+   "q": "Statement 1: \"There is always a degree of uncertainty involved with every measurement.\" Statement 2: \"The significant figures in a number include all of the certain digits plus one doubtful digit.\" Which is correct?",
+   "o": [
+    "Only statement 1 is true",
+    "Only statement 2 is true",
+    "Both statements are true",
+    "Both statements are false"
+   ],
+   "a": 2,
+   "hint": "Think about the measuring cylinder read as 6.0 mL: which digit is uncertain?",
+   "why": "Every measurement has some uncertainty, and when we write significant figures, all digits are certain except the last one, which is uncertain (doubtful). Both are true."
+  },
+  {
+   "t": "n",
+   "src": "tb",
+   "from": "Exercise 2.3, part e (as a numeric question)",
+   "q": "A volume of 18.6 mL is measured in a 100 mL graduated cylinder. The absolute uncertainty is 0.4 mL. What is the percent uncertainty? Give your answer in percent.",
+   "a": 2.2,
+   "tol": 0.05,
+   "hint": "% uncertainty = (absolute uncertainty ÷ measurement) × 100.",
+   "why": "(0.4 mL ÷ 18.6 mL) × 100 = 2.15%, about 2.2%. So the result is 18.6 mL ± 0.4 mL, or 18.6 mL ± 2.2%."
+  },
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "Exercise 2.4, question b",
+   "q": "A single penny was tested three times. The analyses gave 93.2%, 92.9% and 93.5% zinc. The actual zinc content was 97.6%. Were the results accurate? Were they precise?",
+   "o": [
+    "Accurate and precise",
+    "Accurate but not precise",
+    "Precise but not accurate",
+    "Neither precise nor accurate"
+   ],
+   "a": 2,
+   "hint": "Compare the three results with each other, then with the true value.",
+   "why": "The three results agree within 0.6% of each other, so they are precise. But all are about 4% below the true value of 97.6%, so they are not accurate."
+  },
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "Activity 2.3 (as multiple choice)",
+   "q": "The true mass of Mohammed's gold sample is 1.895 g. Balance 1 read 1.896, 1.895, 1.894 g; balance 2 read 1.125, 1.158, 1.067 g; balance 3 read 1.893, 1.895, 1.895 g. Which balance was neither precise nor accurate?",
+   "o": [
+    "Balance 1",
+    "Balance 2",
+    "Balance 3",
+    "None of them"
+   ],
+   "a": 1,
+   "hint": "Look for readings that are far from each other and far from 1.895 g.",
+   "why": "Balance 2's readings spread over about 0.09 g and are all about 0.7 to 0.8 g below the true mass, so they are neither precise nor accurate. Balances 1 and 3 are both precise and accurate."
+  },
+  {
+   "t": "n",
+   "src": "tb",
+   "from": "Review Exercise, Part III, question 28b (as a numeric question)",
+   "q": "The mass of gold in an earring is analyzed to be 0.837 g. The true value is 0.864 g. Calculate the percent error. Give your answer in percent.",
+   "a": 3.13,
+   "tol": 0.05,
+   "hint": "Percent error = (|true value − experimental value| ÷ true value) × 100.",
+   "why": "|0.864 − 0.837| = 0.027 g. (0.027 ÷ 0.864) × 100 = 3.125%, about 3.13%."
+  },
+  {
+   "t": "m",
+   "src": "ai",
+   "q": "A balance always reads 0.20 g too high because it was not set to zero. What kind of uncertainty is this, and can it be removed?",
+   "o": [
+    "Random uncertainty; it can never be removed",
+    "Systematic uncertainty; it can be removed by calibrating (zeroing) the balance",
+    "Random uncertainty; it can be removed by calibrating the balance",
+    "Systematic uncertainty; it can never be removed"
+   ],
+   "a": 1,
+   "hint": "Does the error always push the reading the same way, or does it change without a pattern?",
+   "why": "An error that always makes the value too large is systematic. Systematic uncertainties can be eliminated once you know they exist, here by zeroing (calibrating) the balance."
+  }
+ ]
+}

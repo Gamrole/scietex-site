@@ -1,0 +1,97 @@
+{
+ "read": "<p>A shopkeeper's digital scale shows that a bag of sugar weighs 2.35 kg. Your calculator divides two measured numbers and shows 0.0611388789. Should you copy all those digits into your answer? No. A measured number can only be as exact as the instrument that measured it. In this lesson you learn the rules for <b>significant figures</b>, how to use them in addition, subtraction, multiplication and division, how to round off, and how <b>scientific notation</b> helps us write very large and very small numbers.</p>\n<h3>1. Significant figures</h3>\n<div class=\"eq\"><b>Significant figures</b> are the meaningful digits in a measured or calculated quantity. All of them are certain except the last digit, which is uncertain.</div>\n<p>We must always be careful in scientific work to write the proper number of significant figures. Use these rules from the textbook:</p>\n<table>\n<tr><th>Rule</th><th>Examples (significant figures)</th></tr>\n<tr><td>1. Any digit that is not zero is significant.</td><td>845 cm (3); 1.234 kg (4)</td></tr>\n<tr><td>2. Zeros between nonzero digits are significant.</td><td>606 m (3); 40,501 kg (5)</td></tr>\n<tr><td>3. Zeros to the left of the first nonzero digit are not significant. They only show the position of the decimal point.</td><td>0.08 L (1); 0.0000349 g (3)</td></tr>\n<tr><td>4. In a number greater than 1, all zeros to the right of the decimal point are significant. In a number less than 1, only zeros at the end and zeros between nonzero digits are significant.</td><td>2.0 mg (2); 40.062 mL (5); 3.040 dm (4); 0.090 kg (2); 0.3005 L (4); 0.00420 min (3)</td></tr>\n<tr><td>5. In numbers with no decimal point, trailing zeros may or may not be significant.</td><td>400 cm (1, 2 or 3)</td></tr>\n</table>\n<p>Scientific notation removes the doubt in rule 5: 400 is written 4 × 10<sup>2</sup> for one significant figure, 4.0 × 10<sup>2</sup> for two, or 4.00 × 10<sup>2</sup> for three.</p>\n<h4>Worked example 1: counting significant figures (textbook Example 2.5)</h4>\n<ul>\n<li>(a) 394 cm: <b>three</b>, because each digit is nonzero.</li>\n<li>(b) 5.03 g: <b>three</b>, because zeros between nonzero digits are significant.</li>\n<li>(c) 0.714 m: <b>three</b>, because zeros to the left of the first nonzero digit do not count.</li>\n<li>(d) 0.052 kg: <b>two</b>, for the same reason as (c).</li>\n<li>(e) 2.720 × 10<sup>22</sup> atoms: <b>four</b>, because in a number greater than one, zeros to the right of the decimal point count.</li>\n<li>(f) 3000 mL: <b>ambiguous</b>. It may be four (3.000 × 10<sup>3</sup>), three (3.00 × 10<sup>3</sup>), two (3.0 × 10<sup>3</sup>) or one (3 × 10<sup>3</sup>). This is why scientific notation must be used to show the proper number of significant figures.</li>\n</ul>\n<h3>2. Significant figures in calculations</h3>\n<div class=\"eq\"><b>Addition and subtraction:</b> the answer cannot have more digits to the right of the decimal point than either of the original numbers.<br><b>Multiplication and division:</b> the number of significant figures in the answer is set by the original number with the smallest number of significant figures.<br><b>Exact numbers</b> (from definitions, such as 12 in = 1 ft, or from counting objects) have an infinite number of significant figures.</div>\n<h4>Rounding off</h4>\n<p>To round off at a certain point, drop the digits that follow if the first of them is less than 5. So 8.724 rounds off to 8.72 (two decimal places). If the first digit after the rounding point is 5 or more, add 1 to the digit before it. So 8.727 rounds off to 8.73, and 0.425 rounds off to 0.43.</p>\n<h4>Worked example 2: calculations from the textbook</h4>\n<p><b>Addition:</b> 89.332 + 1.1 = 90.432. The number 1.1 has only one digit after the decimal point, so round to <b>90.4</b>.<br><b>Subtraction:</b> 2.097 − 0.12 = 1.977. The number 0.12 has two digits after the decimal point, so round to <b>1.98</b>.<br><b>Multiplication:</b> 2.8 × 4.5039 = 12.61092. The number 2.8 has two significant figures, so round to <b>13</b>.<br><b>Division:</b> 6.85 ÷ 112.04 = 0.0611388789. The number 6.85 has three significant figures, so round to <b>0.0611</b>.</p>\n<p>Notice the difference: for adding and subtracting you count <b>decimal places</b> (digits after the point); for multiplying and dividing you count <b>significant figures</b>.</p>\n<h3>3. Scientific notation and decimal places</h3>\n<p>We use <b>scientific notation</b> when we deal with very large and very small numbers. For example, 197 grams of gold contains approximately 602,000,000,000,000,000,000,000 gold atoms, and the mass of one gold atom is approximately 0.000 000 000 000 000 000 000 327 gram. Writing all these zeros is inconvenient.</p>\n<div class=\"eq\">In scientific (exponential) notation, we place one nonzero digit to the left of the decimal point and multiply by a power of ten: N × 10<sup>n</sup>, where N is between 1 and 10.<br>Moving the decimal point to the left gives a positive exponent; moving it to the right gives a negative exponent.</div>\n<table>\n<tr><th>Decimal form</th><th>Decimal point moves</th><th>Scientific notation</th></tr>\n<tr><td>602,000,000,000,000,000,000,000</td><td>23 places to the left</td><td>6.02 × 10<sup>23</sup></td></tr>\n<tr><td>0.000 000 000 000 000 000 000 327</td><td>22 places to the right</td><td>3.27 × 10<sup>−22</sup></td></tr>\n</table>\n<p>The reverse process converts numbers from exponential to decimal form: 4.5 × 10<sup>3</sup> = 4500 and 2.1 × 10<sup>−2</sup> = 0.021.</p>\n<h4>Worked example 3: unit conversion with scientific notation (textbook Example 2.6)</h4>\n<p>The ångstrom (Å) is a unit of length equal to 1 × 10<sup>−10</sup> m. The radius of a phosphorus atom is 1.10 Å. Express it in centimeters and nanometers.</p>\n<p>Use 1 Å = 1 × 10<sup>−10</sup> m, 1 cm = 1 × 10<sup>−2</sup> m and 1 nm = 1 × 10<sup>−9</sup> m as unit factors.</p>\n<p>In cm: 1.10 Å × (1 × 10<sup>−10</sup> m / 1 Å) × (1 cm / 1 × 10<sup>−2</sup> m) = <b>1.10 × 10<sup>−8</sup> cm</b><br>In nm: 1.10 Å × (1 × 10<sup>−10</sup> m / 1 Å) × (1 nm / 1 × 10<sup>−9</sup> m) = <b>1.10 × 10<sup>−1</sup> nm</b> (= 0.110 nm)</p>\n<p>The answers keep three significant figures, like 1.10, because the conversion factors are exact definitions.</p>\n<h4>Worked example 4: adding numbers in scientific notation (Review Exercise, question 23e)</h4><p>Add 5.21 × 10<sup>3</sup> cm + 2.92 × 10<sup>2</sup> cm.</p><p>Step 1: write both in decimal form: 5210 cm + 292 cm = 5502 cm.<br>Step 2: find the last significant place in each number. In 5.21 × 10<sup>3</sup> = 5210, the last significant digit (1) is in the tens place. In 2.92 × 10<sup>2</sup> = 292, it is in the ones place.<br>Step 3: an answer to an addition can be no more exact than the least exact number, so round to the tens place: 5502 → 5500 cm.<br>Step 4: write it in scientific notation to show three significant figures: <b>5.50 × 10<sup>3</sup> cm</b>.</p><p><b>Why it matters:</b> Every result you write in the laboratory, from the mass of a salt sample to a density, should show how exact it really is. Exam questions on significant figures are very common, and scientists everywhere use scientific notation for atoms and molecules.</p>\n<p><b>Common mistake:</b> counting leading zeros as significant, for example saying 0.052 has four significant figures (it has two). Another mistake is using the multiplication rule for addition: for adding and subtracting, look at decimal places, not significant figures.</p>\n<p><b>Key terms:</b> significant figures, leading zeros, trailing zeros, exact number, rounding off, decimal places, scientific notation, exponent</p>",
+ "qs": [
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "Review Exercise, Part I, questions 2, 3 and 4 (true or false; combined as multiple choice)",
+   "q": "Which ONE of these statements is FALSE?",
+   "o": [
+    "There are four significant figures in 70.03.",
+    "Multiplication of 36,000 and 52.00 gives the significant value 1872.000.",
+    "While adding or subtracting, the answer contains no more decimal places than the least accurate measurement.",
+    "Zeros between nonzero digits are significant."
+   ],
+   "a": 1,
+   "hint": "Work out 36,000 × 52.00 yourself, and think about how many significant figures the answer can have.",
+   "why": "36,000 × 52.00 = 1,872,000, not 1872.000, and the answer cannot have more significant figures than 36,000 (which has at most 5, and probably 2). The other statements are true: 70.03 has four significant figures, and the addition rule is about decimal places."
+  },
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "Review Exercise, Part II, question 8",
+   "q": "Calculate (20.035 × 0.03120) ÷ (4 × 0.333) using the proper number of significant figures. (Treat 4 as an exact number.)",
+   "o": [
+    "0.47",
+    "0.40",
+    "0.469",
+    "0.4692"
+   ],
+   "a": 2,
+   "hint": "Find the measured number with the fewest significant figures.",
+   "why": "20.035 × 0.03120 = 0.625092 and 4 × 0.333 = 1.332, so the result is 0.46929… The fewest significant figures is three (0.333), so the answer is 0.469."
+  },
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "Review Exercise, Part II, question 15 (option added)",
+   "q": "What is the sum of 22.82 + 2.2457 with the correct number of significant figures?",
+   "o": [
+    "25.065",
+    "25.09",
+    "25.06",
+    "25.0651",
+    "25.07"
+   ],
+   "a": 4,
+   "hint": "22.82 has two digits after the decimal point. Add, then round carefully.",
+   "why": "22.82 + 2.2457 = 25.0657. Round to two decimal places: the next digit is 5, so round up to 25.07. The textbook question has no correct option (25.06 drops the digit instead of rounding up), so 25.07 has been added."
+  },
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "Review Exercise, Part II, question 16 (option added)",
+   "q": "The masses of sodium chloride in three petri dishes are 99.99 g, 100.13 g and 100.23 g. What is the average mass, with the correct number of significant figures?",
+   "o": [
+    "100.1166 g",
+    "100.116 g",
+    "100.11 g",
+    "100.1 g",
+    "100.12 g"
+   ],
+   "a": 4,
+   "hint": "Add first (keep two decimal places), then divide by 3, which is an exact counting number.",
+   "why": "Sum = 300.35 g (two decimal places, five significant figures). 300.35 ÷ 3 = 100.1166…, and 3 is exact, so keep five significant figures: 100.12 g. The textbook question has no correct option (100.11 cuts off instead of rounding), so 100.12 g has been added."
+  },
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "Review Exercise, Part II, questions 12 and 17 (combined)",
+   "q": "Fill in both blanks: \"When a number is written as 7.5 × 10<sup>4</sup>, its significant figures are ___. One millionth written to three significant figures is ___.\"",
+   "o": [
+    "7.5; 1.00 × 10<sup>−6</sup>",
+    "7.05; 0.10 × 10<sup>6</sup>",
+    "7.5; 0.001 × 10<sup>−6</sup>",
+    "75,000; 1.00 × 10<sup>6</sup>"
+   ],
+   "a": 0,
+   "hint": "In scientific notation, only the digits in front of × 10 are significant. A millionth is a very small number.",
+   "why": "In 7.5 × 10<sup>4</sup> only 7 and 5 are significant (two significant figures). One millionth = 10<sup>−6</sup>, and to show three significant figures it is written 1.00 × 10<sup>−6</sup>."
+  },
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "Review Exercise, Part II, questions 13 and 18 (combined)",
+   "q": "(i) The mass of an element is 0.007502 × 10<sup>−26</sup> g. How many significant figures does it have when it is converted to mg? (ii) To how many significant figures should (2.36 × 0.07251) ÷ 2.103 be expressed?",
+   "o": [
+    "(i) 7; (ii) 4",
+    "(i) 3; (ii) 3",
+    "(i) 4; (ii) 2",
+    "(i) 4; (ii) 3"
+   ],
+   "a": 3,
+   "hint": "Leading zeros are never significant, and changing the unit does not change the number of significant figures. For (ii), find the number with the fewest significant figures.",
+   "why": "(i) In 0.007502 only 7, 5, 0 and 2 are significant, so 4; in mg it is 7.502 × 10<sup>−26</sup> mg, still 4. (ii) 2.36 has three significant figures, the fewest, so the answer (0.0814) has 3."
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "read": "<p>Walk through any market in Ethiopia. A seller weighs coffee beans on a scale in kilograms and sells cooking oil by the liter. A plot of land for teff is measured by its area, and a minibus driver talks about speed. The kilogram is one of the seven SI base units you met in the last lesson. But where do the liter, the unit of area and the unit of speed come from? They are built from base units. In this lesson you learn about <b>derived units</b>, two very useful derived quantities, <b>volume</b> and <b>density</b>, and the <b>SI prefixes</b> that make units bigger or smaller by powers of ten.</p>\n<h3>1. Derived units</h3>\n<p>All other SI units of measurement can be derived from the base units. These are called <b>derived units</b>. Once the base units have been defined, you derive other units from them by using the base units in the equations that define other physical quantities.</p>\n<p>For example, area is defined as length times width. Therefore:</p>\n<div class=\"eq\">SI unit of area = (SI unit of length) × (SI unit of width) = m × m = m<sup>2</sup><br>Speed = distance ÷ time, so SI unit of speed = m ÷ s = m/s (also written m s<sup>−1</sup>)<br>An <b>SI derived unit</b> is a unit derived by combining SI base units.</div>\n<p>Table 2.2 of the textbook shows some common derived units.</p>\n<table>\n<tr><th>Quantity</th><th>Definition of quantity</th><th>SI unit</th></tr>\n<tr><td>Area</td><td>Length squared</td><td>m<sup>2</sup></td></tr>\n<tr><td>Volume</td><td>Length cubed</td><td>m<sup>3</sup></td></tr>\n<tr><td>Density</td><td>Mass per unit volume</td><td>kg/m<sup>3</sup></td></tr>\n<tr><td>Speed</td><td>Distance traveled per unit time</td><td>m/s</td></tr>\n<tr><td>Acceleration</td><td>Speed changed per unit time</td><td>m/s<sup>2</sup></td></tr>\n<tr><td>Force</td><td>Mass times acceleration of object</td><td>kg·m/s<sup>2</sup> (= newton, N)</td></tr>\n<tr><td>Pressure</td><td>Force per unit area</td><td>kg/(m·s<sup>2</sup>) (= pascal, Pa)</td></tr>\n<tr><td>Energy</td><td>Force times distance traveled</td><td>kg·m<sup>2</sup>/s<sup>2</sup> (= joule, J)</td></tr>\n</table>\n<p>Look at how each unit follows from its definition. Force is mass × acceleration, so its unit is kg × m/s<sup>2</sup> = kg·m/s<sup>2</sup>, which is given the special name <b>newton (N)</b>. Energy is force × distance, so its unit is kg·m/s<sup>2</sup> × m = kg·m<sup>2</sup>/s<sup>2</sup>, the <b>joule (J)</b>.</p>\n<h3>2. Volume</h3>\n<p><b>Volume</b> is defined as length cubed and has the SI unit of cubic meter (m<sup>3</sup>). This is too large a unit for normal laboratory work, so we use either cubic decimeters (dm<sup>3</sup>) or cubic centimeters (cm<sup>3</sup>, also written cc). Traditionally, chemists have used the <b>liter (L)</b>, which is a unit of volume equal to a cubic decimeter. Most laboratory glassware is calibrated in liters or milliliters.</p>\n<p>Because 1 dm equals 10 cm, a cubic decimeter, or one liter, equals (10 cm)<sup>3</sup> = 1000 cm<sup>3</sup>. Therefore, a milliliter equals a cubic centimeter.</p>\n<div class=\"eq\">1 L = 1 dm<sup>3</sup> = 1000 cm<sup>3</sup><br>1000 mL = 1 L<br>1 mL = 1 cm<sup>3</sup></div>\n<svg class=\"fig\" viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"A cube with 10 cm edges holds 1 cubic decimeter, which is 1 liter or 1000 cubic centimeters; a tiny 1 cm cube is 1 milliliter\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"30\" y=\"70\" width=\"120\" height=\"120\"/><polyline points=\"30,70 70,30 190,30 190,150 150,190\"/><line x1=\"150\" y1=\"70\" x2=\"190\" y2=\"30\"/><rect x=\"240\" y=\"150\" width=\"12\" height=\"12\" stroke=\"var(--s)\"/></g><g fill=\"currentColor\" font-size=\"13\"><text x=\"70\" y=\"208\">10 cm</text><text x=\"2\" y=\"134\">10</text><text x=\"0\" y=\"148\">cm</text><text x=\"4\" y=\"46\">10 cm</text><text x=\"205\" y=\"60\">1 dm³ = 1 L</text><text x=\"205\" y=\"80\">= 1000 cm³</text><text x=\"205\" y=\"185\">1 cm³ = 1 mL</text></g></svg>\n<p>The big cube in the drawing has edges of 10 cm (1 dm). It holds 1 L. One thousand of the small 1 cm cubes would fill it, and each small cube is 1 mL.</p>\n<h3>3. Density</h3>\n<div class=\"eq\">The <b>density</b> of an object is its mass per unit volume: d = m/V<br>where d is the density, m is the mass and V is the volume. Common units are g/cm<sup>3</sup> or g/mL for solids and liquids, and g/L for gases. The SI unit is kg/m<sup>3</sup>.</div>\n<p>Suppose an object has a mass of 15.0 g and a volume of 10.0 cm<sup>3</sup>. Its density is d = 15.0 g ÷ 10.0 cm<sup>3</sup> = 1.50 g/cm<sup>3</sup>.</p>\n<p>Density is an important characteristic property of a material. Water has a density of 1.000 g/cm<sup>3</sup> at 4 °C and 0.998 g/cm<sup>3</sup> at 20 °C. Lead has a density of 11.3 g/cm<sup>3</sup> at 20 °C. Density can also show whether a substance is pure. The metals likely to be mixed with gold, such as silver or copper, have lower densities than gold, so an adulterated (impure) gold bar is less dense than pure gold.</p>\n<h4>Worked example 1: identifying a liquid (textbook example, pages 25 to 26)</h4>\n<p>A colorless liquid used as a solvent is believed to be n-butyl alcohol (0.810 g/mL), ethylene glycol (1.114 g/mL), isopropyl alcohol (0.785 g/mL) or toluene (0.866 g/mL). Chaltu poured a sample into a graduated cylinder and found the volume was 35.1 mL. The sample weighed 30.5 g. What is the density, and what is the liquid?</p>\n<p>Step 1: write the formula: d = m/V.<br>Step 2: substitute: d = 30.5 g ÷ 35.1 mL.<br>Step 3: calculate: d = <b>0.869 g/mL</b>.<br>Step 4: compare: 0.869 g/mL is closest to toluene (0.866 g/mL). The density equals that of toluene within experimental error.</p>\n<p>Always report the density in the units used in the calculation. Here they are g/mL.</p>\n<h4>Worked example 2: which metal? (Exercise 2.2)</h4>\n<p>A piece of metal wire has a volume of 20.2 cm<sup>3</sup> and a mass of 159 g. The metal is manganese (7.21 g/cm<sup>3</sup>), iron (7.87 g/cm<sup>3</sup>) or nickel (8.90 g/cm<sup>3</sup>).</p>\n<p>d = 159 g ÷ 20.2 cm<sup>3</sup> = <b>7.87 g/cm<sup>3</sup></b>. This matches iron, so the wire is made of iron.</p>\n<h3>4. Common prefixes used in SI units</h3>\n<p>Like metric units, SI units are modified in decimal fashion by a series of <b>prefixes</b>. Each prefix stands for a power of ten and is easy to add to a basic unit.</p>\n<table>\n<tr><th>Factor</th><th>Prefix</th><th>Symbol</th><th>Example</th></tr>\n<tr><td>10<sup>12</sup></td><td>tera</td><td>T</td><td>1 Tm = 1 × 10<sup>12</sup> m</td></tr>\n<tr><td>10<sup>9</sup></td><td>giga</td><td>G</td><td>1 Gm = 1 × 10<sup>9</sup> m</td></tr>\n<tr><td>10<sup>6</sup></td><td>mega</td><td>M</td><td>1 Mm = 1 × 10<sup>6</sup> m</td></tr>\n<tr><td>10<sup>3</sup></td><td>kilo</td><td>k</td><td>1 km = 1 × 10<sup>3</sup> m = 1000 m</td></tr>\n<tr><td>10<sup>2</sup></td><td>hecto</td><td>h</td><td>1 hm = 100 m</td></tr>\n<tr><td>10<sup>1</sup></td><td>deca</td><td>da</td><td>1 dam = 10 m</td></tr>\n<tr><td>10<sup>−1</sup></td><td>deci</td><td>d</td><td>1 dm = 0.1 m</td></tr>\n<tr><td>10<sup>−2</sup></td><td>centi</td><td>c</td><td>1 cm = 0.01 m</td></tr>\n<tr><td>10<sup>−3</sup></td><td>milli</td><td>m</td><td>1 mm = 0.001 m</td></tr>\n<tr><td>10<sup>−6</sup></td><td>micro</td><td>µ</td><td>1 µm = 1 × 10<sup>−6</sup> m</td></tr>\n<tr><td>10<sup>−9</sup></td><td>nano</td><td>n</td><td>1 nm = 1 × 10<sup>−9</sup> m</td></tr>\n<tr><td>10<sup>−12</sup></td><td>pico</td><td>p</td><td>1 pm = 1 × 10<sup>−12</sup> m</td></tr>\n</table>\n<p>For example, 1 megawatt = 1,000,000 watts, 1 kilogram = 1000 grams and 1 µF (microfarad) = 1/1,000,000 farad. The symbols are used in the same way: kV for kilovolts, kW for kilowatts and km for kilometers.</p>\n<h4>Worked example 3: converting with prefixes (Review Exercise, question 25 a and d)</h4>\n<p>To convert, multiply by a <b>unit factor</b>: a fraction equal to 1, such as 1 km/1000 m, written so the old unit cancels.</p>\n<p>a) 18.5 m to km: 18.5 m × (1 km / 1000 m) = <b>0.0185 km</b><br>d) 4.32 L to mL: 4.32 L × (1000 mL / 1 L) = <b>4320 mL</b></p>\n<p>Check: a kilometer is a big unit, so you need fewer of them (the number gets smaller). A milliliter is a small unit, so you need more of them (the number gets bigger).</p>\n<p><b>Why it matters:</b> A nurse measures medicine in milliliters and milligrams, a power station is rated in megawatts, and a gold buyer can test purity with density. Using the right unit and prefix keeps these measurements safe and fair.</p>\n<p><b>Common mistake:</b> multiplying by 1000 the wrong way, for example writing 18.5 m = 18,500 km. Always write the unit factor and check that the old unit cancels. Also remember that 1 mL and 1 cm<sup>3</sup> are the same volume.</p>\n<p><b>Key terms:</b> derived unit, area, volume, liter, density, newton, joule, prefix, unit factor</p>",
+ "qs": [
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "Review Exercise, Part II, question 10",
+   "q": "The mass of a piece of copper is 0.063546 kg and its density is 8.940 g/cm<sup>3</sup>. What is its volume, using significant figures correctly?",
+   "o": [
+    "7.10 cm<sup>3</sup>",
+    "7.108 cm<sup>3</sup>",
+    "7.1080 cm<sup>3</sup>",
+    "7.1 cm<sup>3</sup>"
+   ],
+   "a": 1,
+   "hint": "First change kg to g, then use V = m/d. Keep as many significant figures as the least precise value.",
+   "why": "0.063546 kg = 63.546 g. V = 63.546 g ÷ 8.940 g/cm<sup>3</sup> = 7.108 cm<sup>3</sup>; 8.940 has four significant figures, so the answer has four."
+  },
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "Review Exercise, Part III, question 21 (as multiple choice)",
+   "q": "Which statement correctly defines density and gives the units chemists normally use?",
+   "o": [
+    "Density is mass times volume; units g·cm<sup>3</sup>",
+    "Density is volume per unit mass; units cm<sup>3</sup>/g",
+    "Density is mass per unit volume; units g/cm<sup>3</sup> (or g/mL), and g/L for gases",
+    "Density is weight per unit area; units N/m<sup>2</sup>"
+   ],
+   "a": 2,
+   "hint": "Look at the formula d = m/V.",
+   "why": "Density is mass per unit volume, d = m/V. Chemists usually use g/cm<sup>3</sup> or g/mL for solids and liquids and g/L for gases; the SI unit is kg/m<sup>3</sup>."
+  },
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "Review Exercise, Part III, question 19 f and g (as multiple choice)",
+   "q": "Which line gives the correct SI units for force and energy?",
+   "o": [
+    "Force: kg·m<sup>2</sup>/s<sup>2</sup> (joule); energy: kg·m/s<sup>2</sup> (newton)",
+    "Force: kg·m/s<sup>2</sup> (newton); energy: kg·m<sup>2</sup>/s<sup>2</sup> (joule)",
+    "Force: kg/(m·s<sup>2</sup>) (pascal); energy: kg·m/s (newton)",
+    "Force: m/s<sup>2</sup>; energy: kg·m<sup>3</sup>"
+   ],
+   "a": 1,
+   "hint": "Force = mass × acceleration; energy = force × distance.",
+   "why": "Force = kg × m/s<sup>2</sup> = kg·m/s<sup>2</sup>, the newton (N). Energy = force × distance = kg·m/s<sup>2</sup> × m = kg·m<sup>2</sup>/s<sup>2</sup>, the joule (J)."
+  },
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "Review Exercise, Part III, question 20 (as multiple choice)",
+   "q": "Which line gives the correct numbers for the prefixes mega, centi, micro and nano?",
+   "o": [
+    "mega 10<sup>3</sup>, centi 10<sup>−1</sup>, micro 10<sup>−9</sup>, nano 10<sup>−6</sup>",
+    "mega 10<sup>9</sup>, centi 10<sup>−3</sup>, micro 10<sup>−6</sup>, nano 10<sup>−12</sup>",
+    "mega 10<sup>6</sup>, centi 10<sup>−2</sup>, micro 10<sup>−6</sup>, nano 10<sup>−9</sup>",
+    "mega 10<sup>6</sup>, centi 10<sup>2</sup>, micro 10<sup>6</sup>, nano 10<sup>9</sup>"
+   ],
+   "a": 2,
+   "hint": "Kilo is 10<sup>3</sup> and milli is 10<sup>−3</sup>. Mega is a thousand times bigger than kilo; micro is a thousand times smaller than milli.",
+   "why": "Mega = 10<sup>6</sup>, centi = 10<sup>−2</sup>, micro = 10<sup>−6</sup>, nano = 10<sup>−9</sup> (Table 2.4). The others in the list: kilo 10<sup>3</sup>, deci 10<sup>−1</sup>, milli 10<sup>−3</sup>, pico 10<sup>−12</sup>."
+  },
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "Review Exercise, Part II, question 9",
+   "q": "A sample of nickel weighs 7.5425 g and has a density of 8.8 g/cm<sup>3</sup>. What is its volume with the correct number of significant figures?",
+   "o": [
+    "1.33 cm<sup>3</sup>",
+    "9.2 cm<sup>3</sup>",
+    "0.86 cm<sup>3</sup>",
+    "None of the above"
+   ],
+   "a": 2,
+   "hint": "V = m/d. Which number has fewer significant figures, 7.5425 or 8.8?",
+   "why": "V = 7.5425 g ÷ 8.8 g/cm<sup>3</sup> = 0.857 cm<sup>3</sup>. 8.8 has two significant figures, so V = 0.86 cm<sup>3</sup>."
+  },
+  {
+   "t": "n",
+   "src": "tb",
+   "from": "Review Exercise, Part II, question 14 (as a numeric question)",
+   "q": "A cube-like crystal has a length of 6.000 cm, a width of 6.00 cm and a height of 0.0600 m. What is its volume? Give your answer in cm<sup>3</sup>.",
+   "a": 216,
+   "tol": 2,
+   "hint": "First change the height from m to cm (1 m = 100 cm). Volume = length × width × height.",
+   "why": "0.0600 m × 100 cm/m = 6.00 cm. V = 6.000 cm × 6.00 cm × 6.00 cm = 216 cm<sup>3</sup> (three significant figures, set by 6.00)."
+  }
+ ]
+}
