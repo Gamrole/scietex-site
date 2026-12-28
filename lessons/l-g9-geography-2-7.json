@@ -1,0 +1,78 @@
+{
+ "read": "<p>Many schools in Ethiopia have a small weather station in the compound: a white box with thermometers, a rain gauge standing in the grass, and a wind vane turning on a pole. Ethiopia’s national weather service uses the same kinds of instruments at stations all over the country. In this lesson you learn how to <b>measure and record</b> temperature, rainfall, air pressure, wind speed and wind direction, and how to work out the averages and ranges that describe a place’s weather and climate.</p>\n<h3>1. Measuring and recording air temperature</h3>\n<p>Temperature is a very important element of weather and climate. It is measured with a <b>thermometer</b>: a narrow glass tube filled with <b>mercury or alcohol</b>. It works because mercury <b>expands when heated</b> and <b>contracts when cooled</b>, so the liquid rises and falls along a marked scale.</p>\n<p>Temperatures are marked on one of two scales. On the <b>Fahrenheit (°F)</b> scale water freezes at 32 °F and boils at 212 °F. For most scientific purposes the <b>Centigrade (Celsius, °C)</b> scale is preferred: water freezes at 0 °C and boils at 100 °C. The two scales can be converted. (The formula is lost in our copy of the textbook; these are the standard formulas.)</p>\n<div class=\"eq\">°F = (°C × 9 ÷ 5) + 32<br>°C = (°F − 32) × 5 ÷ 9</div>\n<p>Weather records are summarised with these calculations:</p>\n<div class=\"eq\"><b>Mean daily temperature</b> = (maximum + minimum temperature of the day) ÷ 2<br><b>Daily (diurnal) range</b> = daily maximum − daily minimum<br><b>Mean monthly temperature</b> = sum of the daily means ÷ number of days in the month<br><b>Mean annual temperature</b> = sum of the 12 mean monthly temperatures ÷ 12<br><b>Annual range of temperature</b> = temperature of the hottest month − temperature of the coldest month</div>\n<h4>Worked example: Addis Ababa’s annual range (Table 2.3)</h4>\n<p>Table 2.3 of the textbook gives the average minimum and maximum temperature of each month in Addis Ababa for 1991–2020 (source: NASA Climate Data Service, as the textbook gives it). First find each month’s mean: (min + max) ÷ 2.</p>\n<table>\n<tr><th>Month</th><th>J</th><th>F</th><th>M</th><th>A</th><th>M</th><th>J</th><th>J</th><th>A</th><th>S</th><th>O</th><th>N</th><th>D</th></tr>\n<tr><td>Min (°C)</td><td>9</td><td>10</td><td>12</td><td>13</td><td>13</td><td>12</td><td>12</td><td>12</td><td>12</td><td>10</td><td>9</td><td>8</td></tr>\n<tr><td>Max (°C)</td><td>24</td><td>25</td><td>25</td><td>25</td><td>25</td><td>23</td><td>21</td><td>20</td><td>21</td><td>23</td><td>23</td><td>23</td></tr>\n<tr><td>Mean (°C)</td><td>16.5</td><td>17.5</td><td>18.5</td><td>19</td><td>19</td><td>17.5</td><td>16.5</td><td>16</td><td>16.5</td><td>16.5</td><td>16</td><td>15.5</td></tr>\n</table>\n<ol>\n<li>Hottest months: April and May, mean 19 °C. Coldest month: December, mean 15.5 °C.</li>\n<li>Annual range = 19 − 15.5 = <b>3.5 °C</b>. Addis Ababa has a small annual range, as most tropical places do.</li>\n<li>Conversion practice (Activity 2.5): 70 °F = (70 − 32) × 5 ÷ 9 ≈ <b>21.1 °C</b>; 25 °C = 25 × 9 ÷ 5 + 32 = <b>77 °F</b>.</li>\n</ol>\n<p><b>Textbook note:</b> in Tables 2.3 and 2.4 the ninth month is printed as “A”; it is September (S). The rows called “Annual Min./Max. Temperature” are really the average minimum and maximum of each month.</p>\n<h3>2. Measuring and recording rainfall</h3>\n<p>Rainfall is measured with a <b>rain gauge</b>. It is anchored in the ground with its top about <b>30 cm above the ground</b>, so that rain splashing off the ground does not affect the result. The depth of rain in <b>millimetres</b> is read from the side of the container at least once a day, usually at <b>9:00 a.m.</b>, and the amount that fell in the past 24 hours is recorded.</p>\n<ul>\n<li><b>Monthly total:</b> add the daily amounts for the month.</li>\n<li><b>Total annual rainfall:</b> add the amounts of the 12 months.</li>\n<li><b>Mean annual rainfall:</b> add the annual amounts for 30–35 years and divide by the number of years.</li>\n</ul>\n<p><b>Textbook note:</b> the textbook says mean monthly rainfall is found by adding the daily amounts of a month and dividing by the number of days. That gives the average rain <i>per day</i> in that month. The usual mean monthly rainfall is the average of one month’s totals over many years (for example, all the Julys from 1991 to 2020).</p>\n<p>Table 2.4 gives Addis Ababa’s rainfall in 2020: from 7 mm in November and December to 290 mm in August. Kiremt (June to August) gave 140 + 280 + 290 = 710 mm, so it was the wettest season; Bega (December to February) gave only 7 + 13 + 30 = 50 mm, the driest.</p>\n<h3>3. Measuring and recording air pressure</h3>\n<p>Air is a mixture of gases and has <b>weight</b>, so it presses on the earth’s surface. This pressure changes from place to place and from time to time. It is measured with a <b>barometer</b>, in <b>millibars</b> or in <b>millimetres</b> of mercury. At sea level, normal air pressure is <b>1,013.25 millibars</b>, which holds up a mercury column <b>760 mm</b> high.</p>\n<h3>4. Measuring wind speed and wind direction</h3>\n<p>Wind speed is measured with an <b>anemometer</b>, which has cups that spin in the wind. A hand-held anemometer should be held at arm’s length above the head so the cups can rotate freely.</p>\n<p>Wind direction is observed with a <b>wind vane</b>. It is reported as the compass direction the wind blows <b>from</b>. A wind blowing from the west travels eastwards, so it is called a <b>westerly</b> wind, not an easterly wind.</p>\n<svg class=\"fig\" viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"Sketch of a wind vane: wind blows from the west towards the east and the vane's pointer points west, into the wind, so it is a westerly wind\"><g stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"170\"/><line x1=\"95\" y1=\"105\" x2=\"225\" y2=\"105\"/><circle cx=\"160\" cy=\"105\" r=\"5\"/></g><g stroke=\"var(--s)\" stroke-width=\"3\" fill=\"none\"><line x1=\"122\" y1=\"105\" x2=\"205\" y2=\"105\"/><polygon points=\"112,105 126,97 126,113\"/><polygon points=\"196,105 212,93 212,117\"/></g><g stroke=\"var(--m)\" stroke-width=\"3\" fill=\"none\"><line x1=\"15\" y1=\"70\" x2=\"75\" y2=\"70\"/><polyline points=\"66,63 75,70 66,77\"/><line x1=\"15\" y1=\"140\" x2=\"75\" y2=\"140\"/><polyline points=\"66,133 75,140 66,147\"/></g><g fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\"><text x=\"160\" y=\"33\">N</text><text x=\"160\" y=\"185\">S</text><text x=\"85\" y=\"110\">W</text><text x=\"236\" y=\"110\">E</text><text x=\"45\" y=\"60\">wind</text><text x=\"45\" y=\"130\">wind</text><text x=\"118\" y=\"90\">pointer</text><text x=\"262\" y=\"100\">tail</text><text x=\"160\" y=\"198\">The pointer faces into the wind</text><text x=\"160\" y=\"212\">Wind from the west = a westerly wind</text></g></svg>\n<table>\n<tr><th>Instrument</th><th>Measures</th><th>Unit or how it is read</th></tr>\n<tr><td>Thermometer</td><td>Air temperature</td><td>°C (or °F)</td></tr>\n<tr><td>Rain gauge</td><td>Rainfall</td><td>Depth in mm, read daily at 9:00 a.m.</td></tr>\n<tr><td>Barometer</td><td>Air pressure</td><td>Millibars or mm of mercury</td></tr>\n<tr><td>Anemometer</td><td>Wind speed</td><td>Spinning cups</td></tr>\n<tr><td>Wind vane</td><td>Wind direction</td><td>The direction the wind blows from</td></tr>\n</table>\n<p><b>Why it matters:</b> Farmers, airports such as Bole International Airport, and water and disaster planners all depend on careful daily readings. Thirty years of such records are what allow us to describe a place’s climate.</p>\n<p><b>Common mistake:</b> Naming a wind by the direction it is going. A wind is named by where it comes <b>from</b>: a wind that blows from the north-east towards the south-west is a north-easterly. A second mistake is finding the annual range from the highest maximum and the lowest minimum; use the mean temperatures of the hottest and coldest months.</p>\n<p><b>Key terms:</b> thermometer, Fahrenheit, Celsius (Centigrade), mean daily temperature, diurnal range, annual range of temperature, rain gauge, barometer, anemometer, wind vane</p>",
+ "qs": [
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "Review Exercises, Part III (completion), question 15 (as multiple choice)",
+   "q": "_______ is the instrument used to measure air pressure.",
+   "o": [
+    "Anemometer",
+    "Rain gauge",
+    "Barometer",
+    "Wind vane"
+   ],
+   "a": 2,
+   "hint": "Its readings are given in millibars.",
+   "why": "A barometer measures air pressure, in millibars or millimetres of mercury. At sea level the pressure is 1,013.25 millibars (760 mm)."
+  },
+  {
+   "t": "m",
+   "src": "tb",
+   "from": "Review Exercises, Part III (short answer), question 20 (as multiple choice)",
+   "q": "Which list correctly matches the main weather instruments with what they measure?",
+   "o": [
+    "Thermometer: temperature; rain gauge: rainfall; barometer: air pressure; anemometer: wind speed; wind vane: wind direction",
+    "Thermometer: rainfall; rain gauge: temperature; barometer: wind speed; anemometer: air pressure; wind vane: wind direction",
+    "Thermometer: temperature; rain gauge: rainfall; barometer: wind direction; anemometer: air pressure; wind vane: wind speed",
+    "Thermometer: temperature; rain gauge: air pressure; barometer: rainfall; anemometer: wind direction; wind vane: wind speed"
+   ],
+   "a": 0,
+   "hint": "“Anemo-” is about wind; a vane turns to show direction.",
+   "why": "The thermometer measures temperature, the rain gauge rainfall, the barometer air pressure, the anemometer wind speed and the wind vane wind direction."
+  },
+  {
+   "t": "n",
+   "src": "tb",
+   "from": "Activity 2.5, question 2(b)",
+   "q": "Using Table 2.3 (Addis Ababa, 1991–2020), the mean monthly temperatures are: 16.5, 17.5, 18.5, 19, 19, 17.5, 16.5, 16, 16.5, 16.5, 16 and 15.5 °C. Calculate the mean annual temperature. Give your answer in °C to one decimal place.",
+   "a": 17.1,
+   "tol": 0.1,
+   "hint": "Add the 12 mean monthly temperatures, then divide by 12.",
+   "why": "Sum = 205 °C. Mean annual temperature = 205 ÷ 12 ≈ 17.1 °C."
+  },
+  {
+   "t": "n",
+   "src": "tb",
+   "from": "Activity 2.5, question 3(a)",
+   "q": "Table 2.4 gives Addis Ababa’s rainfall for 2020 in mm: Jan 13, Feb 30, Mar 60, Apr 80, May 85, Jun 140, Jul 280, Aug 290, Sep 150, Oct 25, Nov 7, Dec 7. Calculate the total annual rainfall. Give your answer in mm.",
+   "a": 1167,
+   "tol": 0,
+   "hint": "Total annual rainfall is the sum of the 12 monthly amounts.",
+   "why": "13 + 30 + 60 + 80 + 85 + 140 + 280 + 290 + 150 + 25 + 7 + 7 = 1,167 mm."
+  },
+  {
+   "t": "n",
+   "src": "ai",
+   "q": "A school weather station in a Kolla area recorded 30 °C one afternoon. Convert this temperature to degrees Fahrenheit. Give your answer in °F.",
+   "a": 86,
+   "tol": 0.5,
+   "hint": "Multiply by 9, divide by 5, then add 32.",
+   "why": "°F = 30 × 9 ÷ 5 + 32 = 54 + 32 = 86 °F."
+  },
+  {
+   "t": "m",
+   "src": "ai",
+   "q": "A wind vane shows that the wind is blowing from the east towards the west. What is this wind called?",
+   "o": [
+    "A westerly wind",
+    "A southerly wind",
+    "A northerly wind",
+    "An easterly wind"
+   ],
+   "a": 3,
+   "hint": "Winds are named by the direction they come from.",
+   "why": "It comes from the east, so it is an easterly wind, even though it travels westwards."
+  }
+ ]
+}
