@@ -24,7 +24,7 @@ Only change the "@" A/AAAA/CNAME records and "www". Note the old values first so
 - Fonts are served from fonts/ (no Google Fonts requests). lexend.woff2 is Lexend's Latin set, weights 400 to 800 only.
 - Each lesson's reading and quiz are in lessons/<id>.json and load only when that lesson opens. index.html keeps a short entry per lesson in `const LES` (video, textbook line, rf, nq = number of questions).
 - YouTube loads only when the student taps the video; until then the page shows the video's thumbnail.
-- An Amharic font, when added, should be a subset of only the Ethiopic letters used, served from fonts/ with a unicode-range so English pages never download it.
+- fonts/noto-ethiopic.woff2 is Noto Sans Ethiopic cut down to the letters Amharic uses (weights 400 to 700, 25 KB). The browser fetches it only when Amharic text is on the page. noto-ethiopic-menu.woff2 holds just the four letters of the language button.
 
 ## Logo
 - img/s-icon.webp (1x) and img/s-icon@2x.webp: the blue S cut out of "Scietex Logo.png" with a transparent background, used in the header and footer (about 2 to 5 KB).
