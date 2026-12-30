@@ -1695,7 +1695,8 @@ const GNOTE={"am": "የ9ኛ እስከ 12ኛ ክፍል ገጾች በእንግሊ�
    Who sees a course (Gamrole, Dec 30: Afaan Oromoo books only in the Afaan Oromoo section, Amharic has its own books): a course marked
    'om' opens only with Afaan Oromoo chosen, one marked 'am' only with Amharic. 'en' or no mark opens in both. To show an 'om' or 'am'
    course in both, add its id to CBOTH. In the other language its subject keeps a "lessons coming soon" card (card()), it is left out of
-   search, and a direct link shows lowPage(). A subject with only:'om' in SUB (a language subject) shows no card there at all. */
+   search, and a direct link shows lowPage(). A subject with only:'om' in SUB (a language subject) shows no card there at all.
+   A subject can have a book in each language: give the second course the same label and a key ending in -am (or -om), e.g. g8-general-science-am. */
 const CBOTH=[];
 const CLANG={'g5-math':'om','g7-general-science':'om','g7-it':'en','g8-general-science':'om','g8-it':'en','g8-afaan-oromoo':'om'};
 const CNOTE={'g5-math':'Lessons in this course are in Afaan Oromoo, from the Oromia Education Bureau Grade 5 textbook. Choose Afaan Oromoo in the language menu at the top to see the whole page in Afaan Oromoo.','g7-general-science':'Lessons in this course are in Afaan Oromoo, from the Oromia Education Bureau Grade 7 textbook. Choose Afaan Oromoo in the language menu at the top to see the whole page in Afaan Oromoo.',om:'Lessons in this course are in Afaan Oromoo, from the Oromia Education Bureau Grade 8 textbook. Choose Afaan Oromoo in the language menu at the top to see the whole page in Afaan Oromoo.',en:'Lessons in this course are in English, from the Ministry of Education Grade 8 textbook.','g7-it':'Lessons in this course are in English, from the Ministry of Education Grade 7 textbook.'},CTAG={om:'Lessons in Afaan Oromoo',en:'Lessons in English'};
@@ -1705,7 +1706,7 @@ const LOCAL=/^(grades$|grade-[5-8]$|c-g[5-8]-|l-g[5-8]-)/;let LOC='en';
 const gOpen=g=>LANG!=='en'||g>=EN_FROM;
 const cLang=c=>{const l=c&&CLANG[c.id];return l&&l!=='en'&&!CBOTH.includes(c.id)?l:''}; // the one language a course is kept to, or ''
 const cOpen=c=>gOpen(c.gr[0])&&(!cLang(c)||cLang(c)===LANG);
-const cShow=c=>cOpen(c)||gOpen(c.gr[0])&&!c.sub.only;
+const cShow=c=>cOpen(c)||gOpen(c.gr[0])&&!c.sub.only&&!Object.values(C).some(d=>d!==c&&d.sub===c.sub&&d.label===c.label&&d.gr[0]===c.gr[0]&&cOpen(d));
 const hC=h=>h.startsWith('c-')?C[h.slice(2)]:h.startsWith('l-')?parseL(h).c:null;
 const hGr=h=>{const m=/^(?:grade-|[cl]-g)(\d+)/.exec(h);return m?+m[1]:99};
 const span=s=>LANG!=='en'?s.replace('9 to 12','7 to 12'):s; // English-text pages opened with Amharic or Afaan Oromoo chosen still cover 7 to 12
@@ -1778,7 +1779,7 @@ function pGrade(g){
  return `<section class="band" style="background:var(--hi);color:var(--hiink)"><div class="wrap"><div class="crumb"><a href="#home">${t('Home')}</a>›<a href="#grades">${t('Grades')}</a></div><h1>${tf('Grade {n}',{n:g})}</h1><p style="margin-top:10px;font-size:18px">${pf(X.hero,{n:L.length})}</p>${gPick(g)}</div></section>
  <section class="band"><div class="wrap">${pBody(g)}<p class="stub" style="margin-top:28px">${pf(gc(g).some(cOpen)?X.note2:X.note,{g})}</p></div></section>`}
 const PCID={Mathematics:'math'}; // PSUB subject -> course key, for Grade 5 and 6 subjects that have a course
-function pBody(g){const X=PTXT[LANG];return `<div class="row">${PSUB[LANG].map(([n,en,v])=>{const c=C['g'+g+'-'+PCID[en]];return c&&cOpen(c)?card(c,1).replace(/<span class="tag">.*?<\/span>/,'').replace(/<h3>.*?<\/h3>/,`<h3>${n}</h3><div class="gr" lang="en">(${en})</div>`):`<div class="cc" style="--c:var(${v})"><h3>${n}</h3><div class="gr" lang="en">(${en})</div><div class="gr" style="margin-top:6px">${X.soon}</div></div>`}).join('')}</div>`}
+function pBody(g){const X=PTXT[LANG];return `<div class="row">${PSUB[LANG].map(([n,en,v])=>{const c=['','-am','-om'].map(x=>C['g'+g+'-'+PCID[en]+x]).find(c=>c&&cOpen(c));return c?card(c,1).replace(/<span class="tag">.*?<\/span>/,'').replace(/<h3>.*?<\/h3>/,`<h3>${n}</h3><div class="gr" lang="en">(${en})</div>`):`<div class="cc" style="--c:var(${v})"><h3>${n}</h3><div class="gr" lang="en">(${en})</div><div class="gr" style="margin-top:6px">${X.soon}</div></div>`}).join('')}</div>`}
 function grades(){if(LOC!=='en')return lGrades();return `<section class="band" style="background:var(--hi);color:var(--hiink)"><div class="wrap"><div class="crumb"><a href="#home">Home</a></div><h1>Grades 9 to 12</h1><p style="margin-top:10px;font-size:18px">Every grade with all of its subjects together. <a href="#subjects" style="color:inherit">Browse by subject instead</a></p>${gPick(0)}</div></section>
  <section class="band"><div class="wrap">${vG().map(g=>`<div class="gsec"><h2 style="margin-bottom:6px"><a href="#grade-${g}">Grade ${g}</a></h2><p class="mute" style="margin-bottom:12px">${gc(g).length} courses: ${gSubs(g).join(', ')}</p>${gBody(g)}</div>`).join('')}</div></section>`}
 function lGrades(){return `<section class="band" style="background:var(--hi);color:var(--hiink)"><div class="wrap"><div class="crumb"><a href="#home">${t('Home')}</a></div><h1>${t('Grades 5 to 8')}</h1><p style="margin-top:10px;font-size:18px">${t('Every grade with all of its subjects together.')}</p>${gPick(0)}</div></section>
