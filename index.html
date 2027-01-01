@@ -15,7 +15,7 @@
 /* VOICE everyday learning for 11 to 18 year olds: bright, clear, never childish
    IDEA a student's notebook and desk: dark blue fields with white type, graph paper, four objects for four subjects
    PICTURE the desk strip: graph card, flask, book stack and globe, each a door into its subject
-   COLOUR white ground, dark blue title bands with white text (--navy, used by --hi/--desk), dark blue titles (--title, lighter in dark mode), black footer, chips and play button (--blk), ink black; subject colours blue, orange, pink, violet
+   COLOUR white ground, dark blue title bands with white text (--navy, used by --hi/--desk), dark blue titles (--title, lighter in dark mode), footer in the same dark blue, black chips and play button (--blk), ink black; subject colours blue, orange, pink, violet
    TYPE Lexend (a typeface designed for reading fluency) for display and text
    LAYOUT title and grade picker over the full-width desk; phones stack title, desk, picker */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#121319);--ink:light-dark(#15161d,#eef0f6);--mute:light-dark(#585c6b,#a7acba);--line:light-dark(#e2e4eb,#2b2d38);--card:light-dark(#f5f6f9,#1b1d26);--navy:#0b2265;--title:light-dark(var(--navy),#a9bfff);--tile:var(--title);--hi:var(--navy);--hiink:#ffffff;--desk:var(--navy);--blk:#000000;--m:light-dark(#2f54eb,#8aa2ff);--s:light-dark(#d9480f,#ff9a62);--e:light-dark(#c2255c,#f783ac);--h:light-dark(#6741d9,#a891ff);--t:light-dark(#0b7285,#3bc9db);--ok:light-dark(#2b8a3e,#69db7c);--bad:light-dark(#c92a2a,#ff8787)}
@@ -199,7 +199,7 @@ input[type=range]{width:100%;accent-color:var(--c);height:32px}
 
 .stub{border:2px dashed var(--line);border-radius:14px;padding:20px;color:var(--mute)}
 /* footer, notes */
-footer{background:var(--blk);color:var(--hiink);margin-top:40px}
+footer{background:var(--navy);color:var(--hiink);margin-top:40px}
 footer .wrap{display:grid;grid-template-columns:1.4fr repeat(3,minmax(0,1fr));gap:24px}
 footer a{display:block;text-decoration:none;padding:3px 0;font-size:15px}
 footer a:hover{text-decoration:underline}
