@@ -13,12 +13,12 @@
 @font-face{font-family:"Amharic Text";font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/noto-ethiopic.woff2) format("woff2");unicode-range:U+1200-137F}
 @font-face{font-family:"Noto Sans Ethiopic";font-style:normal;font-weight:500 700;font-display:swap;src:url(fonts/noto-ethiopic-menu.woff2) format("woff2");unicode-range:U+121B,U+122D,U+129B,U+12A0}
 /* VOICE everyday learning for 11 to 18 year olds: bright, clear, never childish
-   IDEA a student's notebook and desk: black fields with white type, graph paper, four objects for four subjects
+   IDEA a student's notebook and desk: dark blue fields with white type, graph paper, four objects for four subjects
    PICTURE the desk strip: graph card, flask, book stack and globe, each a door into its subject
-   COLOUR white ground, black fields with white text (--hi/--hiink/--desk), ink black; subject colours blue, orange, pink, violet
+   COLOUR white ground, dark blue title bands with white text (--navy, used by --hi/--desk), dark blue titles (--title, lighter in dark mode), black footer, chips and play button (--blk), ink black; subject colours blue, orange, pink, violet
    TYPE Lexend (a typeface designed for reading fluency) for display and text
    LAYOUT title and grade picker over the full-width desk; phones stack title, desk, picker */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121319);--ink:light-dark(#15161d,#eef0f6);--mute:light-dark(#585c6b,#a7acba);--line:light-dark(#e2e4eb,#2b2d38);--card:light-dark(#f5f6f9,#1b1d26);--hi:#000000;--hiink:#ffffff;--desk:#000000;--m:light-dark(#2f54eb,#8aa2ff);--s:light-dark(#d9480f,#ff9a62);--e:light-dark(#c2255c,#f783ac);--h:light-dark(#6741d9,#a891ff);--t:light-dark(#0b7285,#3bc9db);--ok:light-dark(#2b8a3e,#69db7c);--bad:light-dark(#c92a2a,#ff8787)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121319);--ink:light-dark(#15161d,#eef0f6);--mute:light-dark(#585c6b,#a7acba);--line:light-dark(#e2e4eb,#2b2d38);--card:light-dark(#f5f6f9,#1b1d26);--navy:#14388f;--title:light-dark(var(--navy),#a9bfff);--tile:var(--title);--hi:var(--navy);--hiink:#ffffff;--desk:var(--navy);--blk:#000000;--m:light-dark(#2f54eb,#8aa2ff);--s:light-dark(#d9480f,#ff9a62);--e:light-dark(#c2255c,#f783ac);--h:light-dark(#6741d9,#a891ff);--t:light-dark(#0b7285,#3bc9db);--ok:light-dark(#2b8a3e,#69db7c);--bad:light-dark(#c92a2a,#ff8787)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:80px}
@@ -32,6 +32,10 @@ h1,h2,h3{line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
 h1{font-size:clamp(32px,5vw,52px);font-weight:800}
 h2{font-size:clamp(24px,3vw,32px);font-weight:700}
 h3{font-size:19px;font-weight:700}
+/* titles are dark blue; on coloured or black areas they keep that area's own text colour */
+h1,h2,h3,h4,.obj b,.unit summary b{color:var(--title)}
+.gt b{color:var(--tile)}
+.hero,.subhead,.vid,footer,[style*="--hiink"]{--title:currentColor}
 p{margin:0 0 12px}
 .mute{color:var(--mute)}
 .small{font-size:14px}
@@ -143,7 +147,7 @@ footer .logo .brand{color:#ff5c5c}
 .lwrap{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:36px;align-items:start}
 .vid{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#0e1020;color:#fff}
 .vid svg.po{position:absolute;inset:0;width:100%;height:100%}
-.play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:76px;height:76px;border-radius:50%;border:0;background:var(--hi);cursor:pointer;box-shadow:0 6px 20px #0006}
+.play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:76px;height:76px;border-radius:50%;border:0;background:var(--blk);cursor:pointer;box-shadow:0 6px 20px #0006}
 .play::after{content:"";position:absolute;left:31px;top:24px;border-left:22px solid var(--hiink);border-top:14px solid transparent;border-bottom:14px solid transparent}
 .vbar{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;padding:10px 14px;background:linear-gradient(transparent,#000a);font-size:14px}
 .vmsg{position:absolute;inset:0;display:none;place-items:center;text-align:center;padding:24px;background:#0e1020ee}
@@ -195,7 +199,7 @@ input[type=range]{width:100%;accent-color:var(--c);height:32px}
 
 .stub{border:2px dashed var(--line);border-radius:14px;padding:20px;color:var(--mute)}
 /* footer, notes */
-footer{background:var(--hi);color:var(--hiink);margin-top:40px}
+footer{background:var(--blk);color:var(--hiink);margin-top:40px}
 footer .wrap{display:grid;grid-template-columns:1.4fr repeat(3,minmax(0,1fr));gap:24px}
 footer a{display:block;text-decoration:none;padding:3px 0;font-size:15px}
 footer a:hover{text-decoration:underline}
@@ -204,7 +208,7 @@ footer a:hover{text-decoration:underline}
 .gpan.show{display:block}
 .gpan ol{padding-left:20px;margin:8px 0;font-size:15px}
 .gpan li{margin-bottom:8px}
-.chip{display:inline-block;font-size:13px;font-weight:700;padding:1px 8px;border-radius:10px;background:var(--hi);color:var(--hiink);vertical-align:middle}
+.chip{display:inline-block;font-size:13px;font-weight:700;padding:1px 8px;border-radius:10px;background:var(--blk);color:var(--hiink);vertical-align:middle}
 .toast{position:fixed;left:50%;top:76px;transform:translateX(-50%);z-index:40;background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:12px;display:none;max-width:90vw}
 .toast.show{display:block}
 @media(max-width:900px){.cwrap,.lwrap{grid-template-columns:minmax(0,1fr)}.side{position:static}.tool{grid-template-columns:minmax(0,1fr)}}
